@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "L01-001",
+    "livro": "Gênesis",
+    "historia": "A criação do mundo",
+    "pergunta": "No dia sexto, como viu Deus tudo quanto tinha feito?",
+    "opcoes": [
+      "Era sem forma e vazio",
+      "Faltava ainda a luz",
+      "Era muito bom",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Gênesis 1:31",
+    "texto": "E viu Deus tudo quanto tinha feito, e eis que era muito bom: e foi a tarde, e a manhã, o dia sexto.",
+    "aprendizado": "Tudo quanto Deus fez era muito bom. Leia Gênesis 1:1-31."
+  },
+  {
+    "id": "L01-002",
+    "livro": "Gênesis",
+    "historia": "Abraão e Isaque no monte Moriá",
+    "pergunta": "Quando Isaque perguntou pelo cordeiro, que respondeu Abraão?",
+    "opcoes": [
+      "Não temos cordeiro, meu filho",
+      "Deus proverá para si o cordeiro",
+      "Volta, e traze um do rebanho",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Gênesis 22:8",
+    "texto": "E disse Abraão: Deus proverá para si o cordeiro para o holocausto, meu filho. Assim caminharam ambos juntos.",
+    "aprendizado": "Abraão confiou em Deus: Deus proverá. Leia Gênesis 22:1-19."
+  },
+  {
+    "id": "L01-003",
+    "livro": "Gênesis",
+    "historia": "José diante de Faraó",
+    "pergunta": "Quando Faraó pediu a interpretação do sonho, a quem José deu a honra?",
+    "opcoes": [
+      "Aos magos do Egito",
+      "À sua própria sabedoria",
+      "A Deus",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Gênesis 41:16",
+    "texto": "E respondeu José a Faraó, dizendo: Sem mim é isso: Deus responderá paz a Faraó.",
+    "aprendizado": "José não tomou a glória para si: Deus é quem responde. Leia Gênesis 41:1-57."
+  },
+  {
+    "id": "L01-004",
+    "livro": "Gênesis",
+    "historia": "\"Deus o tornou em bem\"",
+    "pergunta": "Que disse José a seus irmãos sobre o mal que lhe fizeram?",
+    "opcoes": [
+      "Deus o intentou para bem",
+      "Nunca vos perdoarei",
+      "Foi castigo dos meus pecados",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Gênesis 50:20",
+    "texto": "Vós bem intentastes mal contra mim, porém Deus o intentou para bem, para fazer como está neste dia, para conservar em vida a um povo grande:",
+    "aprendizado": "Deus pode tornar em bem o mal que intentam contra nós. Leia Gênesis 50:15-26."
+  },
+  {
+    "id": "L01-005",
+    "livro": "Êxodo",
+    "historia": "O menino na arca de juncos",
+    "pergunta": "Quem viu a arca no meio dos juncos e tomou o menino?",
+    "opcoes": [
+      "Rebeca",
+      "A filha de Faraó",
+      "Raquel",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Êxodo 2:5-6",
+    "texto": "5 E a filha de Faraó desceu a lavar-se no rio, e as suas donzelas passeavam, pela borda do rio: e ela viu a arca no meio dos juncos, e enviou a sua criada, e a tomou. 6 E abrindo-a, viu ao menino, e eis que o menino chorava; e moveu-se de compaixão dele, e disse: Dos meninos dos hebreus é este.",
+    "aprendizado": "A filha de Faraó moveu-se de compaixão do menino. Leia Êxodo 2:1-10."
+  },
+  {
+    "id": "L01-006",
+    "livro": "Êxodo",
+    "historia": "A sarça que ardia e não se consumia",
+    "pergunta": "Que viu Moisés de admirável na sarça?",
+    "opcoes": [
+      "Ardia no fogo e não se consumia",
+      "Estava cheia de frutos",
+      "Secou de repente",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Êxodo 3:2",
+    "texto": "E apareceu-lhe o anjo do Senhor em uma chama de fogo do meio de uma sarça: e olhou, e eis que a sarça ardia no fogo, e a sarça não se consumia.",
+    "aprendizado": "O anjo do Senhor apareceu a Moisés numa chama de fogo. Leia Êxodo 3:1-12."
+  },
+  {
+    "id": "L01-007",
+    "livro": "Êxodo",
+    "historia": "A travessia do Mar Vermelho",
+    "pergunta": "Com que fez o Senhor retirar o mar?",
+    "opcoes": [
+      "Com um terremoto",
+      "Com fogo do céu",
+      "Com um forte vento oriental",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Êxodo 14:21",
+    "texto": "Então Moisés estendeu a sua mão sobre o mar, e o Senhor fez retirar o mar por um forte vento oriental toda aquela noite; e o mar tornou-se em seco, e as águas foram partidas.",
+    "aprendizado": "O Senhor tornou o mar em seco, e as águas foram partidas. Leia Êxodo 14:1-31."
+  },
+  {
+    "id": "L01-008",
+    "livro": "Êxodo",
+    "historia": "O maná e as codornizes",
+    "pergunta": "Como era o sabor do maná?",
+    "opcoes": [
+      "Como sal",
+      "Como leite",
+      "Como uvas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Êxodo 16:31",
+    "texto": "E chamou a casa de Israel o seu nome maná; e era como semente de coentro branco, e o seu sabor como bolos de mel.",
+    "aprendizado": "O maná era branco, e o seu sabor como bolos de mel. Leia Êxodo 16:1-36."
+  },
+  {
+    "id": "L01-009",
+    "livro": "Êxodo",
+    "historia": "As mãos levantadas de Moisés",
+    "pergunta": "Quem sustentou as mãos de Moisés?",
+    "opcoes": [
+      "Aarão e Hur",
+      "Josué e Calebe",
+      "Nadabe e Abihu",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Êxodo 17:12",
+    "texto": "Porém as mãos de Moisés eram pesadas, por isso tomaram uma pedra, e a puseram debaixo dele, para assentar-se sobre ela: e Aarão e Hur sustentaram as suas mãos, um de uma banda, e o outro da outra: assim ficaram as suas mãos firmes até que o sol se pôs.",
+    "aprendizado": "As mãos de Moisés ficaram firmes porque outros as sustentaram. Leia Êxodo 17:8-16."
+  },
+  {
+    "id": "L01-010",
+    "livro": "Levítico",
+    "historia": "Deixar espigas para o pobre e o estrangeiro",
+    "pergunta": "Para quem deviam ficar as espigas caídas da sega?",
+    "opcoes": [
+      "Para os sacerdotes",
+      "Para o rei",
+      "Para o pobre e para o estrangeiro",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Levítico 23:22",
+    "texto": "E, quando segardes a sega da vossa terra, não acabarás de segar os cantos do teu campo, nem colhereis as espigas caídas da tua sega; para o pobre e para o estrangeiro as deixarás: Eu sou o Senhor vosso Deus.",
+    "aprendizado": "O Senhor manda lembrar do pobre e do estrangeiro. Leia Levítico 23:22."
+  },
+  {
+    "id": "L01-011",
+    "livro": "Números",
+    "historia": "A bênção sacerdotal",
+    "pergunta": "Como começa a bênção sacerdotal?",
+    "opcoes": [
+      "Ouve, Israel",
+      "O Senhor te abençoe e te guarde",
+      "O Senhor é o meu pastor",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Números 6:24-26",
+    "texto": "24 O Senhor te abençoe e te guarde: 25 O Senhor faça resplandecer o seu rosto sobre ti, e tenha misericórdia de ti: 26 O Senhor sobre ti levante o seu rosto, e te dê a paz.",
+    "aprendizado": "O Senhor abençoa, guarda e dá a paz. Leia Números 6:22-27."
+  },
+  {
+    "id": "L01-012",
+    "livro": "Números",
+    "historia": "A serpente de metal",
+    "pergunta": "Que acontecia ao mordido que atentava para a serpente de metal?",
+    "opcoes": [
+      "Ficava cego",
+      "Era lançado fora do arraial",
+      "Ficava vivo",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Números 21:9",
+    "texto": "E Moisés fez uma serpente de metal, e pô-la sobre uma haste; e era que, mordendo alguma serpente a alguém, atentava para a serpente de metal, e ficava vivo.",
+    "aprendizado": "Quem atentava para a serpente de metal ficava vivo. Leia Números 21:4-9."
+  },
+  {
+    "id": "L01-013",
+    "livro": "Deuteronômio",
+    "historia": "\"Ouve, Israel\"",
+    "pergunta": "A quem deviam ser ensinadas estas palavras do Senhor?",
+    "opcoes": [
+      "Só aos sacerdotes",
+      "Aos filhos",
+      "Só aos reis",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Deuteronômio 6:6-7",
+    "texto": "6 E estas palavras, que hoje te ordeno, estarão no teu coração; 7 E as intimarás a teus filhos, e delas falarás assentado em tua casa, e andando pelo caminho, e deitando-te e levantando-te.",
+    "aprendizado": "A palavra do Senhor fica no coração e se ensina aos filhos. Leia Deuteronômio 6:1-9."
+  },
+  {
+    "id": "L01-014",
+    "livro": "Josué",
+    "historia": "Esforça-te e tem bom ânimo",
+    "pergunta": "Por que Josué não devia pasmar nem se espantar?",
+    "opcoes": [
+      "Porque o Senhor seu Deus era com ele",
+      "Porque tinha um grande exército",
+      "Porque os inimigos eram poucos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Josué 1:9",
+    "texto": "Não to mandei eu? esforça-te, e tem bom ânimo; não pasmes, nem te espantes: porque o Senhor teu Deus é contigo, por onde quer que andares.",
+    "aprendizado": "O Senhor é com os seus por onde quer que andarem. Leia Josué 1:1-9."
+  },
+  {
+    "id": "L01-015",
+    "livro": "Josué",
+    "historia": "As doze pedras do memorial",
+    "pergunta": "Para que serviriam as pedras tiradas do Jordão?",
+    "opcoes": [
+      "Para fazer um muro",
+      "Por memorial aos filhos de Israel",
+      "Para marcar o termo das tribos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Josué 4:6-7",
+    "texto": "6 Para que isto seja por sinal entre vós; e quando vossos filhos no futuro perguntarem, dizendo: Que vos significam estas pedras? 7 Então lhes direis que as águas do Jordão se separaram diante da arca do concerto do Senhor; passando ela pelo Jordão, separaram-se as águas do Jordão: assim que estas pedras serão para sempre por memorial aos filhos de Israel.",
+    "aprendizado": "Devemos contar aos filhos as obras do Senhor. Leia Josué 4:1-24."
+  },
+  {
+    "id": "L01-016",
+    "livro": "Juízes",
+    "historia": "Os 300 de Gideão",
+    "pergunta": "Por que o Senhor diminuiu o povo que estava com Gideão?",
+    "opcoes": [
+      "Porque faltava comida",
+      "Porque muitos estavam doentes",
+      "Para que Israel se não glorie contra o Senhor",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Juízes 7:2",
+    "texto": "E disse o Senhor a Gideão: Muito é o povo que está contigo, para eu dar aos midianitas em sua mão; a fim de que Israel se não glorie contra mim, dizendo: A minha mão me livrou.",
+    "aprendizado": "O livramento vem do Senhor, e não da nossa mão. Leia Juízes 7:1-25."
+  },
+  {
+    "id": "L01-017",
+    "livro": "Rute",
+    "historia": "\"O teu povo é o meu povo, o teu Deus é o meu Deus\"",
+    "pergunta": "Que disse Rute a Noemi?",
+    "opcoes": [
+      "Volto para a casa de minha mãe",
+      "O teu povo é o meu povo, o teu Deus é o meu Deus",
+      "Não te posso seguir",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Rute 1:16",
+    "texto": "Disse porém Rute: Não me instes para que te deixe, e me torne de detrás de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares à noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus;",
+    "aprendizado": "Rute não deixou Noemi: o Deus de Noemi seria o seu Deus. Leia Rute 1:8-18."
+  },
+  {
+    "id": "L01-018",
+    "livro": "1 Samuel",
+    "historia": "\"Fala, Senhor, porque o teu servo ouve\"",
+    "pergunta": "Quando o Senhor chamou: Samuel, Samuel, que respondeu ele?",
+    "opcoes": [
+      "Fala, porque o teu servo ouve",
+      "Espera até amanhã",
+      "Não sou digno",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "1 Samuel 3:10",
+    "texto": "Então veio o Senhor, e pôs-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Fala, porque o teu servo ouve.",
+    "aprendizado": "O servo do Senhor está pronto para ouvir. Leia 1 Samuel 3:1-21."
+  },
+  {
+    "id": "L01-019",
+    "livro": "1 Samuel",
+    "historia": "O Senhor olha para o coração: Davi é ungido",
+    "pergunta": "Para onde olha o Senhor?",
+    "opcoes": [
+      "Para a aparência",
+      "Para a altura da estatura",
+      "Para o coração",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "1 Samuel 16:7",
+    "texto": "Porém o Senhor disse a Samuel: Não atentes para a sua aparência, nem para a altura da sua estatura, porque o tenho rejeitado, porque o Senhor não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o Senhor olha para o coração.",
+    "aprendizado": "O homem vê o que está diante dos olhos; o Senhor olha para o coração. Leia 1 Samuel 16:1-13."
+  },
+  {
+    "id": "L01-020",
+    "livro": "1 Samuel",
+    "historia": "Davi poupa Saul na caverna",
+    "pergunta": "Por que Davi não estendeu a sua mão contra Saul?",
+    "opcoes": [
+      "Porque Saul era o ungido do Senhor",
+      "Porque tinha medo dos seus homens",
+      "Porque Samuel o proibiu",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "1 Samuel 24:6",
+    "texto": "E disse aos seus homens: O Senhor me guarde de que eu faça tal coisa ao meu senhor, ao ungido do Senhor, estendendo eu a minha mão contra ele; pois é o ungido do Senhor.",
+    "aprendizado": "Davi respeitou o ungido do Senhor e não se vingou. Leia 1 Samuel 24:1-22."
+  },
+  {
+    "id": "L01-021",
+    "livro": "2 Samuel",
+    "historia": "Davi e Mefibosete: bondade por amor de Jônatas",
+    "pergunta": "Por amor de quem Davi usou de beneficência com Mefibosete?",
+    "opcoes": [
+      "Por amor de Absalão",
+      "Por amor de Jônatas, seu pai",
+      "Por amor de Natã",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "2 Samuel 9:7",
+    "texto": "E disse-lhe Davi: Não temas, porque decerto usarei contigo de beneficência por amor de Jônatas, teu pai, e te restituirei todas as terras de Saul, teu pai, e tu de contínuo comerás pão à minha mesa.",
+    "aprendizado": "Davi usou de beneficência por amor do seu amigo Jônatas. Leia 2 Samuel 9:1-13."
+  },
+  {
+    "id": "L01-022",
+    "livro": "1 Reis",
+    "historia": "Salomão pede um coração entendido",
+    "pergunta": "Que pediu Salomão ao Senhor?",
+    "opcoes": [
+      "Riquezas",
+      "Longa vida",
+      "Um coração entendido para julgar o povo",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "1 Reis 3:9",
+    "texto": "A teu servo pois dá um coração entendido para julgar a teu povo, para que prudentemente discerna entre o bem e o mal: porque quem poderia julgar a este teu tão grande povo?",
+    "aprendizado": "Salomão pediu entendimento para discernir entre o bem e o mal. Leia 1 Reis 3:3-15."
+  },
+  {
+    "id": "L01-023",
+    "livro": "1 Reis",
+    "historia": "Elias e os corvos",
+    "pergunta": "Que traziam os corvos a Elias?",
+    "opcoes": [
+      "Pão e carne",
+      "Mel e leite",
+      "Frutos e água",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "1 Reis 17:6",
+    "texto": "E os corvos lhe traziam pão e carne pela manhã; como também pão e carne à noite: e bebia do ribeiro.",
+    "aprendizado": "Pela palavra do Senhor, os corvos sustentavam Elias. Leia 1 Reis 17:1-7."
+  },
+  {
+    "id": "L01-024",
+    "livro": "1 Reis",
+    "historia": "A voz mansa e delicada no monte",
+    "pergunta": "Elias viu o vento, o terremoto e o fogo. Em qual deles estava o Senhor?",
+    "opcoes": [
+      "No vento",
+      "No terremoto",
+      "No fogo",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "1 Reis 19:11-12",
+    "texto": "11 E ele lhe disse: Sai para fora, e põe-te neste monte perante a face do Senhor. E eis que passava o Senhor, como também um grande e forte vento que fendia os montes e quebrava as penhas diante da face do Senhor; porém o Senhor não estava no vento: e depois do vento um terremoto: também o Senhor não estava no terremoto: 12 E depois do terremoto um fogo; porém também o Senhor não estava no fogo: e depois do fogo uma voz mansa e delicada.",
+    "aprendizado": "Depois do fogo veio uma voz mansa e delicada. Leia 1 Reis 19:9-18."
+  },
+  {
+    "id": "L01-025",
+    "livro": "2 Reis",
+    "historia": "Naamã e a menina de Israel",
+    "pergunta": "Quantas vezes Naamã mergulhou no Jordão?",
+    "opcoes": [
+      "Uma vez",
+      "Três vezes",
+      "Doze vezes",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "2 Reis 5:14",
+    "texto": "Então desceu, e mergulhou no Jordão sete vezes, conforme a palavra do homem de Deus: e a sua carne tornou, como a carne de um menino, e ficou purificado.",
+    "aprendizado": "Naamã ficou purificado ao obedecer à palavra do homem de Deus. Leia 2 Reis 5:1-14."
+  },
+  {
+    "id": "L01-026",
+    "livro": "2 Reis",
+    "historia": "\"Mais são os que estão conosco\"",
+    "pergunta": "Quando o Senhor abriu os olhos do moço, que viu ele?",
+    "opcoes": [
+      "O monte cheio de cavalos e carros de fogo",
+      "Um grande mar",
+      "Uma escada até o céu",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "2 Reis 6:16-17",
+    "texto": "16 E ele disse: Não temas; porque mais são os que estão conosco do que os que estão com eles. 17 E orou Eliseu, e disse: Senhor, peço-te que lhe abras os olhos, para que veja. E o Senhor abriu os olhos do moço, e viu; e eis que o monte estava cheio de cavalos e carros de fogo, em redor de Eliseu.",
+    "aprendizado": "Mais são os que estão conosco do que os que estão com eles. Leia 2 Reis 6:8-17."
+  },
+  {
+    "id": "L01-027",
+    "livro": "2 Reis",
+    "historia": "Josias acha o livro da lei",
+    "pergunta": "Que idade tinha Josias quando começou a reinar?",
+    "opcoes": [
+      "Doze anos",
+      "Dezesseis anos",
+      "Vinte anos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "2 Reis 22:1",
+    "texto": "Tinha Josias oito anos de idade quando começou a reinar, e reinou trinta e um anos em Jerusalém: e era o nome de sua mãe, Jedida, filha de Adais, de Boscate.",
+    "aprendizado": "Josias começou a reinar com oito anos de idade. Leia 2 Reis 22:1-13."
+  },
+  {
+    "id": "L01-028",
+    "livro": "1 Crônicas",
+    "historia": "A oração de Jabez",
+    "pergunta": "Que fez Deus com o pedido de Jabes?",
+    "opcoes": [
+      "Não lhe respondeu",
+      "Concedeu-lhe o que tinha pedido",
+      "Mandou-o esperar sete anos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "1 Crônicas 4:10",
+    "texto": "Porque Jabes invocou o Deus de Israel, dizendo: Se me abençoares muitíssimo, e meus termos amplificares, e a tua mão for comigo, e fizeres que do mal não seja aflito! E Deus lhe concedeu o que lhe tinha pedido.",
+    "aprendizado": "Jabes invocou o Deus de Israel, e Deus lhe concedeu o que pediu. Leia 1 Crônicas 4:9-10."
+  },
+  {
+    "id": "L01-029",
+    "livro": "2 Crônicas",
+    "historia": "Fogo do céu e a promessa de 7:14",
+    "pergunta": "Que deve fazer o povo para que o Senhor sare a sua terra?",
+    "opcoes": [
+      "Edificar muros altos",
+      "Fazer aliança com o Egito",
+      "Humilhar-se, orar, buscar a face do Senhor e converter-se",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "2 Crônicas 7:14",
+    "texto": "E se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e buscar a minha face e se converter dos seus maus caminhos, então eu ouvirei dos céus, e perdoarei os seus pecados, e sararei a sua terra.",
+    "aprendizado": "O Senhor ouve, perdoa e sara quando o seu povo se humilha e ora. Leia 2 Crônicas 7:1-3, 12-16."
+  },
+  {
+    "id": "L01-030",
+    "livro": "Esdras",
+    "historia": "Esdras prepara o coração",
+    "pergunta": "Para que tinha Esdras preparado o seu coração?",
+    "opcoes": [
+      "Para ser rei em Jerusalém",
+      "Para buscar a lei do Senhor, fazê-la e ensiná-la",
+      "Para ajuntar riquezas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Esdras 7:10",
+    "texto": "Porque Esdras tinha preparado o seu coração para buscar a lei do Senhor e para fazê-la e para ensinar em Israel os seus estatutos e os seus direitos.",
+    "aprendizado": "Primeiro buscar e fazer a lei do Senhor; depois ensinar. Leia Esdras 7:1-28."
+  },
+  {
+    "id": "L01-031",
+    "livro": "Neemias",
+    "historia": "O muro acabado em 52 dias",
+    "pergunta": "Em quantos dias se acabou o muro?",
+    "opcoes": [
+      "Quarenta dias",
+      "Setenta dias",
+      "Cem dias",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Neemias 6:15",
+    "texto": "Acabou-se pois o muro aos vinte e cinco de elul: em cinquenta e dois dias.",
+    "aprendizado": "O muro acabou-se em cinquenta e dois dias. Leia Neemias 6:15-19."
+  },
+  {
+    "id": "L01-032",
+    "livro": "Neemias",
+    "historia": "A leitura da lei e a alegria do Senhor",
+    "pergunta": "Segundo Neemias 8:10, qual é a força do povo?",
+    "opcoes": [
+      "A alegria do Senhor",
+      "O seu exército",
+      "O ouro do templo",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Neemias 8:10",
+    "texto": "Disse-lhes mais: Ide, comei as gorduras, e bebei as doçuras, e enviai porções aos que não têm nada preparado para si; porque este dia é consagrado ao nosso Senhor: portanto não vos entristeçais: porque a alegria do Senhor é a vossa força.",
+    "aprendizado": "A alegria do Senhor é a vossa força. Leia Neemias 8:1-12."
+  },
+  {
+    "id": "L01-033",
+    "livro": "Ester",
+    "historia": "\"Para tal tempo como este\"",
+    "pergunta": "Por quantos dias Ester pediu que os judeus jejuassem por ela?",
+    "opcoes": [
+      "Um dia",
+      "Sete dias",
+      "Quarenta dias",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Ester 4:16",
+    "texto": "Vai, ajunta a todos os judeus que se acharem em Susan, e jejuai por mim, e não comais nem bebais por três dias, nem de dia nem de noite, e eu e as minhas moças também assim jejuaremos: e assim entrarei a ter com o rei, ainda que não é segundo a lei; e, perecendo, pereça.",
+    "aprendizado": "Antes de entrar ao rei, Ester buscou jejum com o seu povo. Leia Ester 4:1-17."
+  },
+  {
+    "id": "L01-034",
+    "livro": "Jó",
+    "historia": "Jó perde tudo e adora",
+    "pergunta": "Depois de perder tudo, que disse Jó?",
+    "opcoes": [
+      "Deus se esqueceu de mim",
+      "O Senhor o deu, e o Senhor o tomou: bendito seja o nome do Senhor",
+      "Buscarei outro deus",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Jó 1:21",
+    "texto": "E disse: Nu saí do ventre de minha mãe, e nu tornarei para lá; o Senhor o deu, e o Senhor o tomou: bendito seja o nome do Senhor.",
+    "aprendizado": "Jó bendisse o nome do Senhor mesmo na perda. Leia Jó 1:1-22."
+  },
+  {
+    "id": "L01-035",
+    "livro": "Jó",
+    "historia": "Jó ora pelos amigos e é restaurado em dobro",
+    "pergunta": "Quanto acrescentou o Senhor a Jó?",
+    "opcoes": [
+      "A metade do que tinha",
+      "O mesmo que tinha",
+      "Três vezes mais",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Jó 42:10",
+    "texto": "E o Senhor virou o cativeiro de Jó, quando orava pelos seus amigos: e o Senhor acrescentou a Jó outro tanto em dobro, a tudo quanto de antes possuía.",
+    "aprendizado": "O Senhor virou o cativeiro de Jó quando orava pelos seus amigos. Leia Jó 42:7-17."
+  },
+  {
+    "id": "L01-036",
+    "livro": "Salmos",
+    "historia": "O Senhor é o meu pastor",
+    "pergunta": "Complete: O Senhor é o meu pastor, ...",
+    "opcoes": [
+      "a quem temerei?",
+      "ele é a minha força",
+      "nada me faltará",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Salmos 23:1",
+    "texto": "O Senhor é o meu pastor, nada me faltará.",
+    "aprendizado": "Quem tem o Senhor por pastor, nada lhe faltará. Leia Salmos 23:1-6."
+  },
+  {
+    "id": "L01-037",
+    "livro": "Salmos",
+    "historia": "A árvore plantada junto aos ribeiros",
+    "pergunta": "No Salmo 1, a que é comparado o homem bem-aventurado?",
+    "opcoes": [
+      "À palha que o vento espalha",
+      "À árvore plantada junto a ribeiros de águas",
+      "À areia do mar",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Salmos 1:3",
+    "texto": "Pois será como a árvore plantada junto a ribeiros de águas, que dá o seu fruto no seu tempo; as suas folhas não cairão, e tudo quanto fizer prosperará.",
+    "aprendizado": "O bem-aventurado dá o seu fruto no seu tempo. Leia Salmos 1:1-6."
+  },
+  {
+    "id": "L01-038",
+    "livro": "Salmos",
+    "historia": "Lâmpada para os meus pés",
+    "pergunta": "Que é a palavra do Senhor para os meus pés?",
+    "opcoes": [
+      "Uma lâmpada",
+      "Uma pedra de tropeço",
+      "Um laço",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Salmos 119:105",
+    "texto": "A tua palavra é uma lâmpada para os meus pés e uma luz para o meu caminho.",
+    "aprendizado": "A palavra do Senhor alumia o nosso caminho. Leia Salmos 119:105-112."
+  },
+  {
+    "id": "L01-039",
+    "livro": "Provérbios",
+    "historia": "Vá à formiga",
+    "pergunta": "A quem é mandado o preguiçoso para aprender?",
+    "opcoes": [
+      "Ao leão",
+      "À formiga",
+      "À águia",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Provérbios 6:6",
+    "texto": "Vai-te à formiga, ó preguiçoso: olha para os seus caminhos, e sê sábio.",
+    "aprendizado": "Olhar os caminhos da formiga ensina o preguiçoso a ser sábio. Leia Provérbios 6:6-11."
+  },
+  {
+    "id": "L01-040",
+    "livro": "Provérbios",
+    "historia": "A resposta branda",
+    "pergunta": "Que desvia o furor?",
+    "opcoes": [
+      "A palavra de dor",
+      "A voz alta",
+      "A resposta branda",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Provérbios 15:1",
+    "texto": "A resposta branda desvia o furor, mas a palavra de dor suscita a ira.",
+    "aprendizado": "A resposta branda desvia o furor. Leia Provérbios 15:1-4."
+  },
+  {
+    "id": "L01-041",
+    "livro": "Eclesiastes",
+    "historia": "Tudo tem o seu tempo",
+    "pergunta": "Segundo Eclesiastes 3:1, que tem o seu tempo determinado?",
+    "opcoes": [
+      "Só as colheitas",
+      "Tudo",
+      "Só as festas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Eclesiastes 3:1",
+    "texto": "Tudo tem o seu tempo determinado, e todo o propósito debaixo do céu tem o seu tempo:",
+    "aprendizado": "Tudo tem o seu tempo determinado debaixo do céu. Leia Eclesiastes 3:1-8."
+  },
+  {
+    "id": "L01-042",
+    "livro": "Isaías",
+    "historia": "Os que esperam no Senhor renovam as forças",
+    "pergunta": "Que acontece aos que esperam no Senhor?",
+    "opcoes": [
+      "Ficarão ricos",
+      "Nunca terão lutas",
+      "Renovarão as forças",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Isaías 40:31",
+    "texto": "Mas os que esperam no Senhor renovarão as forças, subirão com asas como águias: correrão, e não se cansarão; caminharão, e não se fatigarão.",
+    "aprendizado": "Os que esperam no Senhor correrão, e não se cansarão. Leia Isaías 40:27-31."
+  },
+  {
+    "id": "L01-043",
+    "livro": "Jeremias",
+    "historia": "O chamado do jovem Jeremias",
+    "pergunta": "Que disse Jeremias quando o Senhor o chamou?",
+    "opcoes": [
+      "Sou já muito velho",
+      "Não sei falar; porque ainda sou um menino",
+      "Estou doente",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Jeremias 1:6-7",
+    "texto": "6 Então disse eu: Ah Senhor JEOVÁ! Eis que não sei falar; porque ainda sou um menino. 7 Porém disse-me o Senhor: Não digas que és um menino; porque aonde quer que eu te enviar, irás; e tudo quanto te mandar falarás.",
+    "aprendizado": "Aonde o Senhor enviar, irás; e tudo quanto mandar falarás. Leia Jeremias 1:4-10."
+  },
+  {
+    "id": "L01-044",
+    "livro": "Lamentações",
+    "historia": "As misericórdias do Senhor não têm fim",
+    "pergunta": "Quando são novas as misericórdias do Senhor?",
+    "opcoes": [
+      "Uma vez no ano",
+      "Só no sábado",
+      "Cada manhã",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Lamentações 3:22-23",
+    "texto": "22 As misericórdias do Senhor são a causa de não sermos consumidos; porque as suas misericórdias não têm fim. 23 Novas são cada manhã; grande é a tua fidelidade.",
+    "aprendizado": "As misericórdias do Senhor não têm fim; grande é a sua fidelidade. Leia Lamentações 3:19-27."
+  },
+  {
+    "id": "L01-045",
+    "livro": "Ezequiel",
+    "historia": "O vale de ossos secos",
+    "pergunta": "Que mandou o Senhor dizer aos ossos secos?",
+    "opcoes": [
+      "Voltai ao pó",
+      "Ficai como estais",
+      "Ossos secos, ouvi a palavra do Senhor",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Ezequiel 37:4-5",
+    "texto": "4 Então me disse: Profetiza sobre estes ossos, e dize-lhes: Ossos secos, ouvi a palavra do Senhor. 5 Assim diz o Senhor JEOVÁ a estes ossos: Eis que farei entrar em vós o espírito, e vivereis.",
+    "aprendizado": "O Senhor diz: farei entrar em vós o espírito, e vivereis. Leia Ezequiel 37:1-14."
+  },
+  {
+    "id": "L01-046",
+    "livro": "Daniel",
+    "historia": "Daniel decide não se contaminar",
+    "pergunta": "Que pediu Daniel para comer e beber por dez dias?",
+    "opcoes": [
+      "Carne e vinho da mesa do rei",
+      "Pão e mel",
+      "Peixe e leite",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Daniel 1:12",
+    "texto": "Experimenta, peço-te, os teus servos dez dias, e que se nos deem legumes a comer, e água a beber.",
+    "aprendizado": "Daniel pediu legumes a comer, e água a beber. Leia Daniel 1:1-21."
+  },
+  {
+    "id": "L01-047",
+    "livro": "Daniel",
+    "historia": "Daniel na cova dos leões",
+    "pergunta": "Que fez o anjo enviado por Deus na cova?",
+    "opcoes": [
+      "Fechou a boca dos leões",
+      "Tirou os leões da cova",
+      "Fez Daniel dormir",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Daniel 6:22",
+    "texto": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano, porque foi achada em mim inocência diante dele; e também contra ti, ó rei, não tenho cometido delito algum.",
+    "aprendizado": "Deus guardou Daniel, porque foi achada nele inocência. Leia Daniel 6:1-28."
+  },
+  {
+    "id": "L01-048",
+    "livro": "Joel",
+    "historia": "\"Rasgai o vosso coração\"",
+    "pergunta": "Que manda o Senhor rasgar?",
+    "opcoes": [
+      "Os vestidos",
+      "O vosso coração",
+      "As tendas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Joel 2:13",
+    "texto": "E rasgai o vosso coração, e não os vossos vestidos, e convertei-vos ao Senhor vosso Deus; porque ele é misericordioso, e é clemente, e tardio em irar-se, e grande em beneficência, e se arrepende do mal.",
+    "aprendizado": "O Senhor quer o coração convertido, porque é misericordioso. Leia Joel 2:12-14."
+  },
+  {
+    "id": "L01-049",
+    "livro": "Amós",
+    "historia": "Amós e Amazia: \"o Senhor me tomou de detrás do gado\"",
+    "pergunta": "Que fazia Amós antes que o Senhor o tomasse?",
+    "opcoes": [
+      "Era pescador",
+      "Era sacerdote",
+      "Era soldado",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Amós 7:14-15",
+    "texto": "14 E respondeu Amós, e disse a Amazia: Eu não era profeta, nem filho de profeta, mas boieiro, e colhia figos bravos. 15 Porém o Senhor me tomou de detrás do gado, e o Senhor me disse: Vai-te, e profetiza ao meu povo Israel.",
+    "aprendizado": "Amós era boieiro, e o Senhor o tomou para profetizar. Leia Amós 7:10-17."
+  },
+  {
+    "id": "L01-050",
+    "livro": "Jonas",
+    "historia": "O grande peixe",
+    "pergunta": "Quanto tempo esteve Jonas nas entranhas do peixe?",
+    "opcoes": [
+      "Um dia",
+      "Sete dias",
+      "Quarenta dias",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Jonas 1:17",
+    "texto": "Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe.",
+    "aprendizado": "O Senhor preparou um grande peixe que tragasse a Jonas. Leia Jonas 1:17."
+  },
+  {
+    "id": "L01-051",
+    "livro": "Miqueias",
+    "historia": "O governante que sairá de Belém",
+    "pergunta": "De que lugar sairia o que seria Senhor em Israel?",
+    "opcoes": [
+      "Jerusalém",
+      "Samaria",
+      "Belém Efrata",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Miqueias 5:2",
+    "texto": "E tu, Belém Efrata, ainda que és pequena entre os milhares de Judá, de ti me sairá o que será Senhor em Israel, e cujas saídas são desde os tempos antigos, desde os dias da eternidade.",
+    "aprendizado": "Ainda que pequena entre os milhares de Judá, de Belém sairia o Senhor em Israel. Leia Miqueias 5:2-5."
+  },
+  {
+    "id": "L01-052",
+    "livro": "Habacuque",
+    "historia": "\"Todavia eu me alegrarei no Senhor\"",
+    "pergunta": "Ainda que não houvesse fruto na vide, que faria Habacuque?",
+    "opcoes": [
+      "Alegrar-se no Senhor",
+      "Deixar de orar",
+      "Descer ao Egito",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Habacuque 3:17-18",
+    "texto": "17 Porque ainda que a figueira não floresça, nem haja fruto na vide; o produto da oliveira minta, e os campos não produzam mantimento; as ovelhas da malhada sejam arrebatadas, e nos currais não haja vacas: 18 Todavia eu me alegrarei no Senhor: gozar-me-ei no Deus da minha salvação.",
+    "aprendizado": "Mesmo na falta, Habacuque se alegrou no Deus da sua salvação. Leia Habacuque 3:16-19."
+  },
+  {
+    "id": "L01-053",
+    "livro": "Ageu",
+    "historia": "\"Esforça-te, e obra; eu sou convosco\"",
+    "pergunta": "Por que deviam Zorobabel e o povo esforçar-se e obrar?",
+    "opcoes": [
+      "Porque o rei mandou",
+      "Porque o Senhor disse: Eu sou convosco",
+      "Porque tinham muito ouro",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Ageu 2:4",
+    "texto": "Ora, pois, esforça-te, Zorobabel, diz o Senhor, e esforça-te, Josué, filho de Josadaque, sumo sacerdote, e esforça-te, todo o povo da terra, diz o Senhor, e obra; porque eu sou convosco, diz o Senhor dos Exércitos,",
+    "aprendizado": "Esforça-te, e obra, porque o Senhor é convosco. Leia Ageu 2:1-9."
+  },
+  {
+    "id": "L01-054",
+    "livro": "Zacarias",
+    "historia": "\"Não por força nem por violência, mas pelo meu Espírito\"",
+    "pergunta": "Segundo a palavra a Zorobabel, por que meio se faria a obra?",
+    "opcoes": [
+      "Por força",
+      "Por violência",
+      "Pelo Espírito do Senhor",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Zacarias 4:6",
+    "texto": "E respondeu, e me falou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violência, mas sim pelo meu Espírito, diz o Senhor dos Exércitos.",
+    "aprendizado": "A obra de Deus se faz pelo seu Espírito. Leia Zacarias 4:1-14."
+  },
+  {
+    "id": "L01-055",
+    "livro": "Malaquias",
+    "historia": "Elias e o coração dos pais aos filhos",
+    "pergunta": "Segundo Malaquias 4:6, que seria convertido?",
+    "opcoes": [
+      "O coração dos pais aos filhos, e dos filhos a seus pais",
+      "As espadas em enxadas",
+      "O mar em terra seca",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Malaquias 4:6",
+    "texto": "E converterá o coração dos pais aos filhos, e o coração dos filhos a seus pais; para que eu não venha, e fira a terra com maldição.",
+    "aprendizado": "O Senhor converte o coração dos pais aos filhos. Leia Malaquias 4:4-6."
+  },
+  {
+    "id": "L01-056",
+    "livro": "Mateus",
+    "historia": "Os magos e a estrela",
+    "pergunta": "Que dádivas os magos ofertaram ao menino?",
+    "opcoes": [
+      "Prata, pão e vinho",
+      "Linho, azeite e trigo",
+      "Lã, mel e frutos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Mateus 2:11",
+    "texto": "E, entrando na casa, acharam o menino com Maria sua mãe, e, prostrando-se, o adoraram; e, abrindo os seus tesouros, lhe ofertaram dádivas: ouro, incenso e mirra.",
+    "aprendizado": "Os magos adoraram o menino e lhe ofertaram ouro, incenso e mirra. Leia Mateus 2:1-12."
+  },
+  {
+    "id": "L01-057",
+    "livro": "Mateus",
+    "historia": "A tentação no deserto",
+    "pergunta": "Complete: Nem só de pão viverá o homem, mas de ...",
+    "opcoes": [
+      "ouro e prata",
+      "toda a palavra que sai da boca de Deus",
+      "jejum e esmolas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Mateus 4:4",
+    "texto": "Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus.",
+    "aprendizado": "Jesus venceu a tentação com a palavra que está escrita. Leia Mateus 4:1-11."
+  },
+  {
+    "id": "L01-058",
+    "livro": "Mateus",
+    "historia": "Casa sobre a rocha",
+    "pergunta": "A quem Jesus assemelha quem escuta as suas palavras e as pratica?",
+    "opcoes": [
+      "Ao homem que edificou sobre a areia",
+      "Ao semeador que saiu a semear",
+      "Ao homem prudente que edificou a sua casa sobre a rocha",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Mateus 7:24",
+    "texto": "Todo aquele, pois, que escuta estas minhas palavras e as pratica, assimilhá-lo-ei ao homem prudente, que edificou a sua casa sobre a rocha;",
+    "aprendizado": "Quem escuta e pratica as palavras de Jesus edifica sobre a rocha. Leia Mateus 7:24-29."
+  },
+  {
+    "id": "L01-059",
+    "livro": "Mateus",
+    "historia": "Jesus anda sobre o mar",
+    "pergunta": "Por que Pedro começou a afundar-se?",
+    "opcoes": [
+      "Porque, sentindo o vento forte, teve medo",
+      "Porque não sabia nadar",
+      "Porque o barco se afastou",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Mateus 14:30",
+    "texto": "Mas, sentindo o vento forte, teve medo; e, começando a afundar-se, clamou, dizendo: Senhor, salva-me.",
+    "aprendizado": "No medo, Pedro clamou: Senhor, salva-me. Leia Mateus 14:22-33."
+  },
+  {
+    "id": "L01-060",
+    "livro": "Mateus",
+    "historia": "As ovelhas e os bodes",
+    "pergunta": "Que diz o Rei do bem feito a um destes pequeninos irmãos?",
+    "opcoes": [
+      "Não tem valor",
+      "A mim o fizestes",
+      "Fizestes aos anjos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Mateus 25:40",
+    "texto": "E, respondendo o Rei, lhes dirá: Em verdade vos digo que, quando o fizestes a um destes meus pequeninos irmãos, a mim o fizestes.",
+    "aprendizado": "O bem feito ao irmão pequenino é feito ao próprio Senhor. Leia Mateus 25:31-46."
+  },
+  {
+    "id": "L01-061",
+    "livro": "Marcos",
+    "historia": "Os quatro amigos e o paralítico",
+    "pergunta": "Como os amigos levaram o paralítico a Jesus?",
+    "opcoes": [
+      "Pela janela",
+      "Pela porta de trás",
+      "Esperaram a multidão ir embora",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Marcos 2:4-5",
+    "texto": "4 E, não podendo aproximar-se dele, por causa da multidão, descobriram o telhado onde estava, e, fazendo um buraco, baixaram o leito em que jazia o paralítico. 5 E Jesus, vendo a fé deles, disse ao paralítico: Filho, estão perdoados os teus pecados.",
+    "aprendizado": "Jesus viu a fé deles e perdoou os pecados do paralítico. Leia Marcos 2:1-12."
+  },
+  {
+    "id": "L01-062",
+    "livro": "Marcos",
+    "historia": "A tempestade acalmada",
+    "pergunta": "Que disse Jesus ao mar?",
+    "opcoes": [
+      "Cala-te, aquieta-te",
+      "Abre-te",
+      "Volta para trás",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Marcos 4:39",
+    "texto": "E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.",
+    "aprendizado": "O vento e o mar obedecem à palavra de Jesus. Leia Marcos 4:35-41."
+  },
+  {
+    "id": "L01-063",
+    "livro": "Marcos",
+    "historia": "O cego Bartimeu",
+    "pergunta": "Que fez Bartimeu logo que viu?",
+    "opcoes": [
+      "Voltou para sua casa",
+      "Seguiu a Jesus pelo caminho",
+      "Foi ao templo",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Marcos 10:52",
+    "texto": "E Jesus lhe disse: Vai, a tua fé te salvou. E logo viu, e seguiu a Jesus pelo caminho.",
+    "aprendizado": "A fé de Bartimeu o salvou, e ele seguiu a Jesus. Leia Marcos 10:46-52."
+  },
+  {
+    "id": "L01-064",
+    "livro": "Marcos",
+    "historia": "A oferta da viúva pobre",
+    "pergunta": "Por que a pobre viúva deitou mais do que todos?",
+    "opcoes": [
+      "Porque deu muitas moedas de ouro",
+      "Porque deu diante de todos",
+      "Porque deitou tudo o que tinha, todo o seu sustento",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Marcos 12:43-44",
+    "texto": "43 E, chamando os seus discípulos, disse-lhes: Em verdade vos digo que esta pobre viúva deitou mais do que todos os que deitaram na arca do tesouro, 44 Porque todos ali deitaram do que lhes sobejava, mas esta, da sua pobreza, deitou tudo o que tinha, todo o seu sustento.",
+    "aprendizado": "Deus olha o coração de quem dá, e não só a quantia. Leia Marcos 12:41-44."
+  },
+  {
+    "id": "L01-065",
+    "livro": "Lucas",
+    "historia": "O nascimento de Jesus e os pastores",
+    "pergunta": "Onde Maria deitou o menino Jesus?",
+    "opcoes": [
+      "Num berço de ouro",
+      "Num cesto de juncos",
+      "Numa cama da estalagem",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Lucas 2:7",
+    "texto": "E deu à luz a seu filho primogênito, e envolveu-o em panos, e deitou-o numa manjedoura, porque não havia lugar para eles na estalagem.",
+    "aprendizado": "Jesus foi deitado numa manjedoura, porque não havia lugar na estalagem. Leia Lucas 2:1-20."
+  },
+  {
+    "id": "L01-066",
+    "livro": "Lucas",
+    "historia": "Jesus aos doze anos no templo",
+    "pergunta": "Onde acharam o menino Jesus depois de três dias?",
+    "opcoes": [
+      "No templo, no meio dos doutores",
+      "Na casa de Zacarias",
+      "Na praia do mar",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Lucas 2:46",
+    "texto": "E aconteceu que, passados três dias, o acharam no templo, assentado no meio dos doutores, ouvindo-os, e interrogando-os.",
+    "aprendizado": "Jesus estava no templo, ouvindo e interrogando os doutores. Leia Lucas 2:39-52."
+  },
+  {
+    "id": "L01-067",
+    "livro": "Lucas",
+    "historia": "O bom samaritano",
+    "pergunta": "Que fez o samaritano ao homem ferido?",
+    "opcoes": [
+      "Passou de largo",
+      "Atou-lhe as feridas e cuidou dele",
+      "Chamou os soldados",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Lucas 10:33-34",
+    "texto": "33 Porém um certo samaritano, que ia de viagem, chegou ao pé dele, e, vendo-o, moveu-se de íntima compaixão; 34 E, aproximando-se, atou-lhe as feridas, deitando-lhe azeite e vinho; e, pondo-o sobre a sua cavalgadura, levou-o para uma estalagem, e cuidou dele;",
+    "aprendizado": "O próximo é quem usa de compaixão com o necessitado. Leia Lucas 10:25-37."
+  },
+  {
+    "id": "L01-068",
+    "livro": "Lucas",
+    "historia": "O filho pródigo",
+    "pergunta": "Que fez o pai quando viu o filho ainda longe?",
+    "opcoes": [
+      "Fechou a porta",
+      "Mandou-o trabalhar com os servos",
+      "Correu, lançou-se-lhe ao pescoço e o beijou",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Lucas 15:20",
+    "texto": "E, levantando-se, foi para seu pai; e, quando ainda estava longe, viu-o seu pai, e se moveu de íntima compaixão, e, correndo, lançou-se-lhe ao pescoço e o beijou.",
+    "aprendizado": "O pai recebeu o filho com íntima compaixão. Leia Lucas 15:11-32."
+  },
+  {
+    "id": "L01-069",
+    "livro": "Lucas",
+    "historia": "Os dez leprosos e o único que voltou",
+    "pergunta": "Quantos dos leprosos voltaram para dar graças?",
+    "opcoes": [
+      "Um, e este era samaritano",
+      "Todos os dez",
+      "Nove",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Lucas 17:15-16",
+    "texto": "15 E um deles, vendo que estava são, voltou glorificando a Deus em alta voz; 16 E caiu aos seus pés, com o rosto em terra, dando-lhe graças: e este era samaritano.",
+    "aprendizado": "Devemos voltar e dar graças a Deus pelo bem recebido. Leia Lucas 17:11-19."
+  },
+  {
+    "id": "L01-070",
+    "livro": "Lucas",
+    "historia": "Zaqueu",
+    "pergunta": "Onde subiu Zaqueu para ver Jesus?",
+    "opcoes": [
+      "Num telhado",
+      "Numa oliveira",
+      "Num muro",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Lucas 19:4",
+    "texto": "E, correndo adiante, subiu a uma figueira brava para o ver; porque havia de passar por ali.",
+    "aprendizado": "Zaqueu subiu a uma figueira brava para ver Jesus. Leia Lucas 19:1-10."
+  },
+  {
+    "id": "L01-071",
+    "livro": "João",
+    "historia": "As bodas de Caná",
+    "pergunta": "Em que se tornou a água nas bodas de Caná?",
+    "opcoes": [
+      "Em leite",
+      "Em azeite",
+      "Em mel",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "João 2:9",
+    "texto": "E, logo que o mestre-sala provou a água feita vinho (não sabendo donde viera, se bem que o sabiam os serventes que tinham tirado a água), chamou o mestre-sala ao esposo,",
+    "aprendizado": "Nas bodas de Caná, a água foi feita vinho. Leia João 2:1-11."
+  },
+  {
+    "id": "L01-072",
+    "livro": "João",
+    "historia": "A multiplicação dos pães",
+    "pergunta": "Que tinha o rapaz na multidão?",
+    "opcoes": [
+      "Três pães e um peixe",
+      "Sete pães e cinco peixes",
+      "Doze pães e dois peixes",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "João 6:9",
+    "texto": "Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos: mas que é isto para tantos?",
+    "aprendizado": "O pouco do rapaz, nas mãos de Jesus, alimentou a multidão. Leia João 6:1-15."
+  },
+  {
+    "id": "L01-073",
+    "livro": "João",
+    "historia": "A ressurreição de Lázaro",
+    "pergunta": "Que clamou Jesus com grande voz?",
+    "opcoes": [
+      "Lázaro, dorme em paz",
+      "Marta, abre a porta",
+      "Lázaro, sai para fora",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "João 11:43-44",
+    "texto": "43 E, tendo dito isto, clamou com grande voz: Lázaro, sai para fora. 44 E o defunto saiu, tendo as mãos e pés ligados com faixas, e o seu rosto envolto num lenço. Disse-lhes Jesus: Desligai-o, e deixai-o ir.",
+    "aprendizado": "Jesus chamou Lázaro, e ele saiu para fora. Leia João 11:1-46."
+  },
+  {
+    "id": "L01-074",
+    "livro": "João",
+    "historia": "Jesus lava os pés dos discípulos",
+    "pergunta": "Que fez Jesus com a água na bacia?",
+    "opcoes": [
+      "Lavou os pés aos discípulos",
+      "Lavou as suas mãos",
+      "Batizou a Pedro",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "João 13:5",
+    "texto": "Depois deitou água numa bacia, e começou a lavar os pés aos discípulos, e a enxugar-lhos com a toalha com que estava cingido.",
+    "aprendizado": "Jesus, o Senhor, serviu aos seus discípulos. Leia João 13:1-17."
+  },
+  {
+    "id": "L01-075",
+    "livro": "João",
+    "historia": "A pesca maravilhosa e o café na praia",
+    "pergunta": "Para onde Jesus mandou lançar a rede?",
+    "opcoes": [
+      "Para a banda esquerda",
+      "Perto da praia",
+      "Para a banda direita do barco",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "João 21:6",
+    "texto": "E ele lhes disse: Lançai a rede para a banda direita do barco, e achareis. Lançaram-na pois, e já não a podiam tirar, pela multidão dos peixes.",
+    "aprendizado": "Ao obedecerem à palavra de Jesus, acharam multidão de peixes. Leia João 21:1-14."
+  },
+  {
+    "id": "L01-076",
+    "livro": "Atos",
+    "historia": "O Pentecostes",
+    "pergunta": "Que foi visto sobre cada um deles no dia de Pentecostes?",
+    "opcoes": [
+      "Pombas brancas",
+      "Línguas repartidas, como que de fogo",
+      "Uma nuvem escura",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Atos 2:3-4",
+    "texto": "3 E foram vistas por eles línguas repartidas, como que de fogo, e pousaram sobre cada um deles. 4 E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem.",
+    "aprendizado": "Todos foram cheios do Espírito Santo. Leia Atos 2:1-13."
+  },
+  {
+    "id": "L01-077",
+    "livro": "Atos",
+    "historia": "O coxo da porta Formosa",
+    "pergunta": "Que disse Pedro ao coxo?",
+    "opcoes": [
+      "Não tenho prata nem ouro; mas o que tenho isso te dou",
+      "Volta amanhã",
+      "Toma estas moedas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Atos 3:6",
+    "texto": "E disse Pedro: Não tenho prata nem ouro; mas o que tenho isso te dou. Em nome de Jesus Cristo, o Nazareno, levanta-te e anda.",
+    "aprendizado": "Em nome de Jesus Cristo, o coxo se levantou. Leia Atos 3:1-11."
+  },
+  {
+    "id": "L01-078",
+    "livro": "Atos",
+    "historia": "Lídia",
+    "pergunta": "Qual era o ofício de Lídia?",
+    "opcoes": [
+      "Pescadora",
+      "Fazia tendas",
+      "Padeira",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "D",
+    "versiculo": "Atos 16:14",
+    "texto": "E uma certa mulher, chamada Lídia, vendedora de púrpura, da cidade de Tiatira, e que servia a Deus, nos ouvia, e o Senhor lhe abriu o coração para que estivesse atenta ao que Paulo dizia.",
+    "aprendizado": "O Senhor abriu o coração de Lídia para ouvir a palavra. Leia Atos 16:11-15."
+  },
+  {
+    "id": "L01-079",
+    "livro": "Atos",
+    "historia": "Paulo e Silas na prisão e o carcereiro",
+    "pergunta": "Que faziam Paulo e Silas perto da meia-noite na prisão?",
+    "opcoes": [
+      "Dormiam",
+      "Murmuravam",
+      "Oravam e cantavam hinos a Deus",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Atos 16:25",
+    "texto": "E, perto da meia-noite, Paulo e Silas oravam e cantavam hinos a Deus, e os outros presos os escutavam.",
+    "aprendizado": "Mesmo na prisão, Paulo e Silas oravam e cantavam hinos a Deus. Leia Atos 16:25-40."
+  },
+  {
+    "id": "L01-080",
+    "livro": "Atos",
+    "historia": "Paulo em Malta",
+    "pergunta": "Que fez Paulo com a bicha?",
+    "opcoes": [
+      "Matou-a com a espada",
+      "Sacudiu-a no fogo",
+      "Lançou-a ao mar",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Atos 28:5",
+    "texto": "Porém, sacudindo ele a bicha no fogo, não padeceu nenhum mal.",
+    "aprendizado": "Paulo sacudiu a bicha no fogo e não padeceu nenhum mal. Leia Atos 28:1-10."
+  },
+  {
+    "id": "L01-081",
+    "livro": "Romanos",
+    "historia": "Mais do que vencedores",
+    "pergunta": "Para quem todas as coisas contribuem juntamente para o bem?",
+    "opcoes": [
+      "Para os que amam a Deus",
+      "Para os ricos",
+      "Para os que não têm lutas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Romanos 8:28",
+    "texto": "E sabemos que todas as coisas contribuem juntamente para o bem daqueles que amam a Deus, daqueles que são chamados por seu decreto.",
+    "aprendizado": "Todas as coisas contribuem para o bem dos que amam a Deus. Leia Romanos 8:28-39."
+  },
+  {
+    "id": "L01-082",
+    "livro": "Romanos",
+    "historia": "Vença o mal com o bem",
+    "pergunta": "Com que se vence o mal?",
+    "opcoes": [
+      "Com o mal",
+      "Com o silêncio",
+      "Com o bem",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Romanos 12:21",
+    "texto": "Não te deixes vencer do mal, mas vence o mal com o bem.",
+    "aprendizado": "Não te deixes vencer do mal; vence o mal com o bem. Leia Romanos 12:9-21."
+  },
+  {
+    "id": "L01-083",
+    "livro": "1 Coríntios",
+    "historia": "O amor (caridade) é o caminho mais excelente",
+    "pergunta": "Segundo 1 Coríntios 13:4, como é a caridade?",
+    "opcoes": [
+      "Invejosa",
+      "Sofredora e benigna",
+      "Soberba",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "1 Coríntios 13:4",
+    "texto": "A caridade é sofredora, é benigna: a caridade não é invejosa: a caridade não trata com leviandade, não se ensoberbece,",
+    "aprendizado": "A caridade é sofredora, é benigna, e não é invejosa. Leia 1 Coríntios 13:1-13."
+  },
+  {
+    "id": "L01-084",
+    "livro": "1 Coríntios",
+    "historia": "Eu plantei, Apolos regou, Deus deu o crescimento",
+    "pergunta": "Quem deu o crescimento?",
+    "opcoes": [
+      "Paulo",
+      "Apolos",
+      "Deus",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "1 Coríntios 3:6",
+    "texto": "Eu plantei; Apolos regou; mas Deus deu o crescimento.",
+    "aprendizado": "Uns plantam, outros regam, mas Deus dá o crescimento. Leia 1 Coríntios 3:5-9."
+  },
+  {
+    "id": "L01-085",
+    "livro": "2 Coríntios",
+    "historia": "Deus ama quem dá com alegria",
+    "pergunta": "A quem ama Deus, segundo 2 Coríntios 9:7?",
+    "opcoes": [
+      "Ao que dá com alegria",
+      "Ao que dá com tristeza",
+      "Ao que dá por necessidade",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "2 Coríntios 9:7",
+    "texto": "Cada um contribua segundo propôs no seu coração; não com tristeza, ou por necessidade; porque Deus ama ao que dá com alegria.",
+    "aprendizado": "Cada um contribua segundo propôs no seu coração, com alegria. Leia 2 Coríntios 9:6-15."
+  },
+  {
+    "id": "L01-086",
+    "livro": "Gálatas",
+    "historia": "O fruto do Espírito",
+    "pergunta": "Qual destes faz parte do fruto do Espírito?",
+    "opcoes": [
+      "Ira",
+      "Inveja",
+      "Mansidão",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Gálatas 5:22",
+    "texto": "Mas o fruto do Espírito é caridade, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança.",
+    "aprendizado": "O fruto do Espírito é caridade, gozo, paz e mansidão. Leia Gálatas 5:16-26."
+  },
+  {
+    "id": "L01-087",
+    "livro": "Efésios",
+    "historia": "A armadura de Deus",
+    "pergunta": "Que é a espada do Espírito?",
+    "opcoes": [
+      "A palavra de Deus",
+      "A fé",
+      "A verdade",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Efésios 6:17",
+    "texto": "Tomai também o capacete da salvação, e a espada do Espírito, que é a palavra de Deus:",
+    "aprendizado": "A espada do Espírito é a palavra de Deus. Leia Efésios 6:10-20."
+  },
+  {
+    "id": "L01-088",
+    "livro": "Filipenses",
+    "historia": "Aprendi a viver contente",
+    "pergunta": "Complete: Posso todas as coisas ...",
+    "opcoes": [
+      "pela minha própria força",
+      "naquele que me fortalece",
+      "quando tenho fartura",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Filipenses 4:13",
+    "texto": "Posso todas as coisas naquele que me fortalece.",
+    "aprendizado": "A força do crente está naquele que o fortalece. Leia Filipenses 4:10-13."
+  },
+  {
+    "id": "L01-089",
+    "livro": "Colossenses",
+    "historia": "Buscai as coisas que são de cima",
+    "pergunta": "Em que coisas manda Paulo pensar?",
+    "opcoes": [
+      "Nas que são de cima",
+      "Só nas da terra",
+      "Nas riquezas",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Colossenses 3:2",
+    "texto": "Pensai nas coisas que são de cima, e não nas que são da terra;",
+    "aprendizado": "Pensai nas coisas que são de cima, e não nas da terra. Leia Colossenses 3:1-4."
+  },
+  {
+    "id": "L01-090",
+    "livro": "1 Tessalonicenses",
+    "historia": "Regozijai-vos, orai, dai graças",
+    "pergunta": "Como devemos orar, segundo 1 Tessalonicenses 5:17?",
+    "opcoes": [
+      "Uma vez na semana",
+      "Sem cessar",
+      "Só na angústia",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "1 Tessalonicenses 5:17-18",
+    "texto": "17 Orai sem cessar. 18 Em tudo dai graças; porque esta é a vontade de Deus em Cristo Jesus para convosco.",
+    "aprendizado": "Orai sem cessar, e em tudo dai graças. Leia 1 Tessalonicenses 5:12-24."
+  },
+  {
+    "id": "L01-091",
+    "livro": "1 Timóteo",
+    "historia": "Exercita-te em piedade; sê exemplo",
+    "pergunta": "Que pediu Paulo a Timóteo, para que ninguém desprezasse a sua mocidade?",
+    "opcoes": [
+      "Que se calasse diante dos anciãos",
+      "Que esperasse ficar mais velho",
+      "Que fosse o exemplo dos fiéis",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "1 Timóteo 4:12",
+    "texto": "Ninguém despreze a tua mocidade: mas sê o exemplo dos fiéis, na palavra, no trato, na caridade, no espírito, na fé, na pureza.",
+    "aprendizado": "Mesmo na mocidade, o crente pode ser exemplo dos fiéis. Leia 1 Timóteo 4:6-16."
+  },
+  {
+    "id": "L01-092",
+    "livro": "2 Timóteo",
+    "historia": "A fé de Loide, Eunice e Timóteo",
+    "pergunta": "Em quem habitou primeiro a fé não fingida de Timóteo?",
+    "opcoes": [
+      "Em sua avó Loide e em sua mãe Eunice",
+      "Em Paulo e Silas",
+      "Em Barnabé e Marcos",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "2 Timóteo 1:5",
+    "texto": "Trazendo à memória a fé não fingida que em ti há, a qual habitou primeiro em tua avó Loide, e em tua mãe Eunice, e estou certo de que também habita em ti.",
+    "aprendizado": "A fé passou da avó e da mãe para Timóteo. Leia 2 Timóteo 1:3-7."
+  },
+  {
+    "id": "L01-093",
+    "livro": "Filemom",
+    "historia": "Onésimo: de inútil a útil, de servo a irmão",
+    "pergunta": "Como pediu Paulo que Onésimo fosse recebido?",
+    "opcoes": [
+      "Como estrangeiro",
+      "Como irmão amado",
+      "Como servo e nada mais",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "Filemom 1:16",
+    "texto": "Não já como servo, antes, mais do que servo, como irmão amado, particularmente de mim: e quanto mais de ti, assim na carne como no Senhor?",
+    "aprendizado": "Em Cristo, Onésimo passou a ser irmão amado. Leia Filemom 1:8-21."
+  },
+  {
+    "id": "L01-094",
+    "livro": "Hebreus",
+    "historia": "O que é a fé",
+    "pergunta": "Segundo Hebreus 11:1, que é a fé?",
+    "opcoes": [
+      "O firme fundamento das coisas que se esperam",
+      "Um sentimento passageiro",
+      "Ver para crer",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Hebreus 11:1",
+    "texto": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem.",
+    "aprendizado": "A fé é a prova das coisas que se não veem. Leia Hebreus 11:1-3, 6."
+  },
+  {
+    "id": "L01-095",
+    "livro": "Hebreus",
+    "historia": "Abel, Enoque e Noé",
+    "pergunta": "Pela fé, que fabricou Noé para salvação da sua família?",
+    "opcoes": [
+      "Uma torre",
+      "Um altar",
+      "A arca",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Hebreus 11:7",
+    "texto": "Pela fé Noé, divinamente advertido das coisas que ainda se não viam, temeu, e, para salvação da sua família, fabricou a arca, pela qual condenou o mundo, e foi feito herdeiro da justiça que é segundo a fé.",
+    "aprendizado": "Noé creu no aviso de Deus e fabricou a arca. Leia Hebreus 11:4-7."
+  },
+  {
+    "id": "L01-096",
+    "livro": "Tiago",
+    "historia": "Sede praticantes da palavra",
+    "pergunta": "Como deve ser todo o homem, segundo Tiago 1:19?",
+    "opcoes": [
+      "Pronto para falar e tardio para ouvir",
+      "Pronto para se irar",
+      "Pronto para ouvir, tardio para falar, tardio para se irar",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "Tiago 1:19",
+    "texto": "Assim que, meus amados irmãos, todo o homem seja pronto para ouvir, tardio para falar, tardio para se irar.",
+    "aprendizado": "Ouvir mais, falar menos e não se irar depressa. Leia Tiago 1:19-27."
+  },
+  {
+    "id": "L01-097",
+    "livro": "Tiago",
+    "historia": "O poder da língua",
+    "pergunta": "Como chama Tiago a língua?",
+    "opcoes": [
+      "Um pequeno membro",
+      "O maior membro",
+      "Um membro sem força",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Tiago 3:5",
+    "texto": "Assim também a língua é um pequeno membro, e gloria-se de grandes coisas. Vede quão grande bosque um pequeno fogo incendeia.",
+    "aprendizado": "A língua é pequena, mas um pequeno fogo incendeia grande bosque. Leia Tiago 3:1-12."
+  },
+  {
+    "id": "L01-098",
+    "livro": "1 Pedro",
+    "historia": "Lançai sobre ele toda a vossa ansiedade",
+    "pergunta": "Por que lançar sobre o Senhor toda a vossa solicitude?",
+    "opcoes": [
+      "Porque ele está longe",
+      "Porque assim mandou o rei",
+      "Porque ele tem cuidado de vós",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "C",
+    "versiculo": "1 Pedro 5:7",
+    "texto": "Lançando sobre ele toda a vossa solicitude, porque ele tem cuidado de vós.",
+    "aprendizado": "O Senhor tem cuidado de nós. Leia 1 Pedro 5:5-11."
+  },
+  {
+    "id": "L01-099",
+    "livro": "1 João",
+    "historia": "Deus é amor",
+    "pergunta": "Que diz 1 João 4:8 de quem não ama?",
+    "opcoes": [
+      "Está perto de Deus",
+      "Não tem conhecido a Deus",
+      "É mais sábio que os outros",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "B",
+    "versiculo": "1 João 4:8",
+    "texto": "Aquele que não ama não tem conhecido a Deus; porque Deus é caridade.",
+    "aprendizado": "Quem não ama não tem conhecido a Deus, porque Deus é caridade. Leia 1 João 4:7-21."
+  },
+  {
+    "id": "L01-100",
+    "livro": "Apocalipse",
+    "historia": "Novo céu e nova terra",
+    "pergunta": "Que fará Deus com as lágrimas dos seus olhos?",
+    "opcoes": [
+      "Alimpará toda a lágrima",
+      "Contá-las-á uma a uma",
+      "Deixá-las-á correr para sempre",
+      "Nenhuma das respostas acima"
+    ],
+    "correta": "A",
+    "versiculo": "Apocalipse 21:4",
+    "texto": "E Deus alimpará de seus olhos toda a lágrima; e não haverá mais morte, nem pranto, nem clamor, nem dor; porque já as primeiras coisas são passadas.",
+    "aprendizado": "Na nova terra não haverá mais morte, nem pranto, nem dor. Leia Apocalipse 21:1-8."
+  }
+]

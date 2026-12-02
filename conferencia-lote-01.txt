@@ -1,0 +1,79 @@
+CONFERENCIA - Quiz Biblico ARC-1911 - Lote 1
+Fonte do texto: /mnt/c/Users/Shalom/Documents/Biblia-ARC1911-atualizada-txt
+
+(a) JSON valido: OK
+(a) itens: 100
+(e) perguntas distintas: 100
+(f) respostas por letra: A=27, B=27, C=29, D=17
+(f) proporcao de D: 17.0% (alvo ~16,7%, 1 em 6)
+
+Distribuicao: AT=55, NT=45, livros diferentes=55
+   Gênesis            4
+   Êxodo              5
+   Levítico           1
+   Números            2
+   Deuteronômio       1
+   Josué              2
+   Juízes             1
+   Rute               1
+   1 Samuel           3
+   2 Samuel           1
+   1 Reis             3
+   2 Reis             3
+   1 Crônicas         1
+   2 Crônicas         1
+   Esdras             1
+   Neemias            2
+   Ester              1
+   Jó                 2
+   Salmos             3
+   Provérbios         2
+   Eclesiastes        1
+   Isaías             1
+   Jeremias           1
+   Lamentações        1
+   Ezequiel           1
+   Daniel             2
+   Joel               1
+   Amós               1
+   Jonas              1
+   Miqueias           1
+   Habacuque          1
+   Ageu               1
+   Zacarias           1
+   Malaquias          1
+   Mateus             5
+   Marcos             4
+   Lucas              6
+   João               5
+   Atos               5
+   Romanos            2
+   1 Coríntios        2
+   2 Coríntios        1
+   Gálatas            1
+   Efésios            1
+   Filipenses         1
+   Colossenses        1
+   1 Tessalonicenses  1
+   1 Timóteo          1
+   2 Timóteo          1
+   Filemom            1
+   Hebreus            2
+   Tiago              2
+   1 Pedro            1
+   1 João             1
+   Apocalipse         1
+
+Info: palavras das perguntas que nao aparecem no texto ARC (vocabulario comum):
+   alimentou, alumia, apocalipse, assemelha, berço, colossenses, comparado, complete, contá, desprezasse, deuteronômio, diminuiu, eclesiastes, escura, esperasse, gênesis, jejuassem, marcar, números, obedecerem, padeira, pequenino, pescadora, quantia, regam, respeitou, serviriam, volto, êxodo
+
+AVISOS: 6
+   - L01-007: historia marcada com ⚠
+   - L01-009: historia marcada com ⚠
+   - L01-018: historia marcada com ⚠
+   - (d) L01-020: so 2 de 5 palavras da resposta no texto (Porque Saul era o ungido do Senhor)
+   - L01-034: historia marcada com ⚠
+   - L01-060: historia marcada com ⚠
+ERROS: 0
+
+RESULTADO: PASSOU
