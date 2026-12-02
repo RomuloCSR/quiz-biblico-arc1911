@@ -132,7 +132,7 @@
     "dica": "Dica: leia 1Cr 11:17-19",
     "versiculo": "1 Crônicas 11:17-19",
     "texto": "17 E desejou Davi, e disse: Quem me dará a beber da água do poço de Belém, que está junto à porta? 18 Então aqueles três romperam pelo arraial dos filisteus, e tiraram água do poço de Belém, que estava à porta, e tomaram dela, e a trouxeram a Davi; porém Davi não a quis beber, mas a derramou ao Senhor, 19 E disse: Nunca meu Deus permita que faça tal! beberia eu o sangue destes homens com as suas vidas? Pois com perigo das suas vidas a trouxeram. E ele não a quis beber: isto fizeram aqueles três homens.",
-    "aprendizado": "Leia 1 Crônicas 11 e veja como Davi honrou o perigo que aqueles três homens correram."
+    "aprendizado": "Leia 1 Crônicas 11 e veja que Davi não quis beber a água trazida pelos três valentes e a derramou ao Senhor."
   },
   {
     "id": "1CH-010",
@@ -282,7 +282,7 @@
     "dica": "Dica: leia 1Cr 17:16",
     "versiculo": "1 Crônicas 17:16",
     "texto": "Então entrou o rei Davi, e ficou perante o Senhor: e disse: Quem sou eu, Senhor Deus? e qual é a minha casa, que me trouxestes até aqui?",
-    "aprendizado": "Leia 1 Crônicas 17 e veja a oração humilde e grata de Davi diante do Senhor."
+    "aprendizado": "Leia 1 Crônicas 17 e veja a pergunta que Davi fez ao Senhor depois de ouvir a promessa."
   },
   {
     "id": "1CH-020",
@@ -437,16 +437,16 @@
   {
     "id": "1CH-030",
     "livro": "1 Crônicas",
-    "pergunta": "Como o texto descreve a morte de Davi?",
+    "pergunta": "Quem reinou no lugar de Davi?",
     "opcoes": [
-      "Numa boa velhice, cheio de dias, riquezas e glória",
-      "Na batalha contra os filisteus",
-      "Sozinho, longe de Jerusalém"
+      "Salomão",
+      "Absalão",
+      "Saul"
     ],
     "correta": "A",
     "dica": "Dica: leia 1Cr 29:28",
     "versiculo": "1 Crônicas 29:28",
     "texto": "E morreu numa boa velhice, cheio de dias, riquezas e glória: e Salomão seu filho, reinou em seu lugar.",
-    "aprendizado": "Leia 1 Crônicas 29 e veja que Salomão, seu filho, reinou em seu lugar."
+    "aprendizado": "Leia 1 Crônicas 29 e veja que Salomão, filho de Davi, reinou em seu lugar."
   }
 ]

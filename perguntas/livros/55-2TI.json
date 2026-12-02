@@ -12,7 +12,7 @@
     "dica": "Dica: leia 2Tm 1:5",
     "versiculo": "2 Timóteo 1:5",
     "texto": "Trazendo à memória a fé não fingida que em ti há, a qual habitou primeiro em tua avó Loide, e em tua mãe Eunice, e estou certo de que também habita em ti.",
-    "aprendizado": "Leia 2 Timóteo 1 e veja a fé que passou de geração em geração."
+    "aprendizado": "Leia 2 Timóteo 1 e veja a fé não fingida de Loide, Eunice e Timóteo."
   },
   {
     "id": "2TI-002",
@@ -77,17 +77,17 @@
   {
     "id": "2TI-006",
     "livro": "2 Timóteo",
-    "pergunta": "Que erro Himeneu e Fileto ensinavam?",
+    "pergunta": "Como Timóteo devia apresentar-se a Deus?",
     "opcoes": [
-      "Que não se devia orar",
-      "Que não se devia trabalhar",
-      "Que a ressurreição era já feita"
+      "Aprovado, como obreiro que maneja bem a palavra da verdade",
+      "Como homem rico e famoso",
+      "Como juiz dos outros"
     ],
-    "correta": "C",
-    "dica": "Dica: leia 2Tm 2:17-18",
-    "versiculo": "2 Timóteo 2:17-18",
-    "texto": "17 E a sua palavra roerá como cancro; entre os quais são Himeneu e Fileto; 18 Os quais se desviaram da verdade, dizendo que a ressurreição era já feita, e perverteram a fé de alguns.",
-    "aprendizado": "Leia 2 Timóteo 2 e veja o firme fundamento de Deus."
+    "correta": "A",
+    "dica": "Dica: leia 2Tm 2:15",
+    "versiculo": "2 Timóteo 2:15",
+    "texto": "Procura apresentar-te a Deus aprovado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade.",
+    "aprendizado": "Leia 2 Timóteo 2 e veja como Timóteo devia apresentar-se a Deus."
   },
   {
     "id": "2TI-007",

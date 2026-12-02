@@ -62,17 +62,17 @@
   {
     "id": "EST-005",
     "livro": "Ester",
-    "pergunta": "Onde foi registrado o aviso de Mardoqueu que livrou o rei?",
+    "pergunta": "O que o rei pôs sobre a cabeça de Ester?",
     "opcoes": [
-      "Numa pedra à porta da cidade",
-      "Nas crônicas perante o rei",
-      "Numa carta a Hamã"
+      "A coroa real",
+      "Um véu",
+      "Uma grinalda de flores"
     ],
-    "correta": "B",
-    "dica": "Dica: leia Et 2:22-23",
-    "versiculo": "Ester 2:22-23",
-    "texto": "22 E veio isto ao conhecimento de Mardoqueu, e ele fez saber à rainha Ester, e Ester o disse ao rei, em nome de Mardoqueu. 23 E inquiriu-se o negócio, e se descobriu, e ambos foram enforcados numa forca: e foi escrito nas crônicas perante o rei.",
-    "aprendizado": "Leia Ester 2 e veja como esse registro será lembrado no capítulo 6."
+    "correta": "A",
+    "dica": "Dica: leia Et 2:17",
+    "versiculo": "Ester 2:17",
+    "texto": "E o rei amou a Ester mais do que a todas as mulheres, e alcançou perante ele graça e benevolência mais do que todas as virgens: e pôs a coroa real na sua cabeça, e a fez rainha em lugar de Vasti.",
+    "aprendizado": "Leia Ester 2 e veja que o rei pôs a coroa real sobre a cabeça de Ester."
   },
   {
     "id": "EST-006",
@@ -92,17 +92,17 @@
   {
     "id": "EST-007",
     "livro": "Ester",
-    "pergunta": "Por que Hamã quis destruir todos os judeus, e não só Mardoqueu?",
+    "pergunta": "O que o rei tirou da mão e deu a Hamã?",
     "opcoes": [
-      "Porque o rei lhe pediu",
-      "Porque os judeus não pagavam tributo",
-      "Porque lhe declararam o povo de Mardoqueu"
+      "O cetro",
+      "O anel",
+      "A coroa"
     ],
-    "correta": "C",
-    "dica": "Dica: leia Et 3:5-6",
-    "versiculo": "Ester 3:5-6",
-    "texto": "5 Vendo pois Hamã que Mardoqueu se não inclinava nem se prostrava diante dele, Hamã se encheu de furor. 6 Porém em seus olhos teve em pouco de pôr as mãos só em Mardoqueu (porque lhe haviam declarado o povo de Mardoqueu); Hamã pois procurou destruir a todos os judeus que havia em todo o reino de Assuero, ao povo de Mardoqueu.",
-    "aprendizado": "Leia Ester 3 e veja o decreto que Hamã conseguiu do rei."
+    "correta": "B",
+    "dica": "Dica: leia Et 3:10",
+    "versiculo": "Ester 3:10",
+    "texto": "Então tirou o rei o seu anel da sua mão, e o deu a Hamã, filho de Hamedata, agagita, adversário dos judeus.",
+    "aprendizado": "Leia Ester 3 e veja que o rei deu o seu anel a Hamã."
   },
   {
     "id": "EST-008",
@@ -227,17 +227,17 @@
   {
     "id": "EST-016",
     "livro": "Ester",
-    "pergunta": "O que Ester pediu ao rei no banquete?",
+    "pergunta": "Em que dia do banquete o rei perguntou novamente a Ester qual era a sua petição?",
     "opcoes": [
-      "Ouro e prata para os judeus",
-      "A metade do reino",
-      "A sua vida e a vida do seu povo"
+      "No primeiro dia",
+      "No segundo dia",
+      "No sétimo dia"
     ],
-    "correta": "C",
-    "dica": "Dica: leia Et 7:3-4",
-    "versiculo": "Ester 7:3-4",
-    "texto": "3 Então respondeu a rainha Ester, e disse: Se, ó rei, achei graça aos teus olhos, e se bem parecer ao rei, dê-se-me a minha vida como minha petição, e o meu povo como meu requerimento. 4 Porque estamos vendidos, eu e o meu povo, para nos destruírem, matarem, e lançarem a perder: se ainda por servos e por servas nos vendessem, calar-me-ia; ainda que o opressor não recompensaria a perda do rei.",
-    "aprendizado": "Leia Ester 7 e veja como Ester revelou o plano contra o seu povo."
+    "correta": "B",
+    "dica": "Dica: leia Et 7:2",
+    "versiculo": "Ester 7:2",
+    "texto": "Disse também o rei a Ester no segundo dia, no banquete do vinho: Qual é a tua petição, rainha Ester? e se te dará: e qual é o teu requerimento? até metade do reino, se fará.",
+    "aprendizado": "Leia Ester 7 e veja que, no segundo dia, o rei perguntou novamente a Ester qual era a sua petição."
   },
   {
     "id": "EST-017",

@@ -72,7 +72,7 @@
     "dica": "Dica: leia Mt 3:4",
     "versiculo": "Mateus 3:4",
     "texto": "E este João tinha o seu vestido de pelos de camelo, e um cinto de couro em torno de seus lombos; e alimentava-se de gafanhotos e mel silvestre.",
-    "aprendizado": "Leia Mateus 3 e veja a vida simples de João e a sua pregação."
+    "aprendizado": "Leia Mateus 3 e veja a roupa, o cinto e o alimento de João."
   },
   {
     "id": "MAT-006",
@@ -242,7 +242,7 @@
   {
     "id": "MAT-017",
     "livro": "Mateus",
-    "pergunta": "Na parábola do semeador, quem é a semente lançada em boa terra?",
+    "pergunta": "Na explicação da parábola do semeador, como é o que foi semeado em boa terra?",
     "opcoes": [
       "Quem ouve a palavra e logo a esquece",
       "Quem ouve e compreende a palavra, e dá fruto",
@@ -257,7 +257,7 @@
   {
     "id": "MAT-018",
     "livro": "Mateus",
-    "pergunta": "Quanto alimento os discípulos tinham para a multidão?",
+    "pergunta": "Antes de Jesus alimentar os cinco mil em Mateus 14, quanto alimento os discípulos disseram ter?",
     "opcoes": [
       "Sete pães e alguns peixes",
       "Doze pães e três peixes",

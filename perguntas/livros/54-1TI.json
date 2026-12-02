@@ -62,17 +62,17 @@
   {
     "id": "1TI-005",
     "livro": "1 Timóteo",
-    "pergunta": "Quem Paulo cita entre os que fizeram naufrágio na fé?",
+    "pergunta": "Que mandamento Paulo deu a Timóteo segundo as profecias acerca dele?",
     "opcoes": [
-      "Lucas e Marcos",
-      "Tito e Tíquico",
-      "Himeneu e Alexandre"
+      "Que militasse boa milícia",
+      "Que viajasse para Roma",
+      "Que deixasse o ministério"
     ],
-    "correta": "C",
-    "dica": "Dica: leia 1Tm 1:19-20",
-    "versiculo": "1 Timóteo 1:19-20",
-    "texto": "19 Retendo a fé, e a boa consciência, rejeitando a qual alguns fizeram naufrágio na fé. 20 De entre os quais foram Himeneu e Alexandre, os quais entreguei a Satanás, para que aprendam a não blasfemar.",
-    "aprendizado": "Leia 1 Timóteo 1 e veja por que reter a fé e a boa consciência."
+    "correta": "A",
+    "dica": "Dica: leia 1Tm 1:18",
+    "versiculo": "1 Timóteo 1:18",
+    "texto": "Este mandamento te dou, meu filho Timóteo, que, segundo as profecias que de antes houve acerca de ti, milites por elas boa milícia;",
+    "aprendizado": "Leia 1 Timóteo 1 e veja o mandamento dado a Timóteo."
   },
   {
     "id": "1TI-006",
@@ -197,7 +197,7 @@
   {
     "id": "1TI-014",
     "livro": "1 Timóteo",
-    "pergunta": "O que, segundo Paulo, é proveitosa para tudo, mais do que o exercício corporal?",
+    "pergunta": "O que, segundo Paulo, é proveitoso para tudo, mais do que o exercício corporal?",
     "opcoes": [
       "A piedade",
       "A riqueza",
@@ -279,9 +279,9 @@
       "Porque o mundo vai acabar amanhã"
     ],
     "correta": "B",
-    "dica": "Dica: leia 1Tm 6:7",
-    "versiculo": "1 Timóteo 6:7",
-    "texto": "Porque nada trouxemos para este mundo, e manifesto é que nada podemos levar dele.",
+    "dica": "Dica: leia 1Tm 6:7-8",
+    "versiculo": "1 Timóteo 6:7-8",
+    "texto": "7 Porque nada trouxemos para este mundo, e manifesto é que nada podemos levar dele. 8 Tendo, porém, sustento, e com que nos cobrirmos, estejamos com isso contentes.",
     "aprendizado": "Leia 1 Timóteo 6 e veja o grande ganho da piedade com contentamento."
   },
   {

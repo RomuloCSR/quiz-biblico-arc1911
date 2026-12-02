@@ -27,7 +27,7 @@
     "dica": "Dica: leia 2Pe 1:5",
     "versiculo": "2 Pedro 1:5",
     "texto": "E vós também, pondo nisto mesmo toda a diligência, acrescentai à vossa fé a virtude, e à virtude a ciência,",
-    "aprendizado": "Leia 2 Pedro 1 e veja a lista de virtudes que crescem juntas."
+    "aprendizado": "Leia 2 Pedro 1 e veja o que Pedro manda acrescentar à fé."
   },
   {
     "id": "2PE-003",
@@ -152,11 +152,11 @@
   {
     "id": "2PE-011",
     "livro": "2 Pedro",
-    "pergunta": "Por que o Senhor não retarda a sua promessa?",
+    "pergunta": "Por que o Senhor é longânimo para conosco?",
     "opcoes": [
-      "Não querendo que alguns se percam",
+      "Porque não quer que alguns se percam, mas que todos venham a arrepender-se",
       "Porque esqueceu",
-      "Porque não pode cumpri-la"
+      "Porque está longe"
     ],
     "correta": "A",
     "dica": "Dica: leia 2Pe 3:9",

@@ -222,7 +222,7 @@
     "dica": "Dica: leia Jz 6:37-38",
     "versiculo": "Juízes 6:37-38",
     "texto": "37 Eis que eu porei um velo de lã na eira: se o orvalho estiver somente no velo, e secura sobre toda a terra, então conhecerei que hás de livrar a Israel por minha mão, como tens dito. 38 E assim sucedeu; porque ao outro dia se levantou de madrugada, e apertou o velo: e do orvalho do velo espremeu uma taça cheia de água.",
-    "aprendizado": "Leia Juízes 6 e veja como Deus respondeu com paciência a Gideão."
+    "aprendizado": "Leia Juízes 6 e veja que o orvalho ficou somente no velo, enquanto houve secura sobre toda a terra."
   },
   {
     "id": "JDG-016",
@@ -407,17 +407,17 @@
   {
     "id": "JDG-028",
     "livro": "Juízes",
-    "pergunta": "O que Sansão pediu ao Senhor na sua última oração?",
+    "pergunta": "O que Sansão não sabia quando despertou?",
     "opcoes": [
-      "Que lhe desse um filho",
-      "Que o levasse de volta a Timnata",
-      "Que se lembrasse dele e o esforçasse só esta vez"
+      "Que o Senhor já se tinha retirado dele",
+      "Que Dalila havia fugido",
+      "Que os filisteus tinham deixado a cidade"
     ],
-    "correta": "C",
-    "dica": "Dica: leia Jz 16:28",
-    "versiculo": "Juízes 16:28",
-    "texto": "Então Sansão clamou ao Senhor, e disse: Senhor JEOVÁ, peço-te que te lembres de mim, e esforça-me agora só esta vez, ó Deus, para que de uma vez me vingue dos filisteus, pelos meus dois olhos.",
-    "aprendizado": "Leia Juízes 16 e veja a última oração de Sansão."
+    "correta": "A",
+    "dica": "Dica: leia Jz 16:20",
+    "versiculo": "Juízes 16:20",
+    "texto": "E disse ela: Os filisteus veem sobre ti, Sansão. E despertou do seu sono, e disse: Sairei ainda esta vez como de antes, e me sacudirei. Porque ele não sabia que já o Senhor se tinha retirado dele.",
+    "aprendizado": "Leia Juízes 16 e veja que Sansão não sabia que o Senhor já se tinha retirado dele."
   },
   {
     "id": "JDG-029",

@@ -272,17 +272,17 @@
   {
     "id": "2CH-019",
     "livro": "2 Crônicas",
-    "pergunta": "Quem escondeu o menino Joás de diante de Atalia?",
+    "pergunta": "Quanto tempo Joás ficou escondido na casa de Deus?",
     "opcoes": [
-      "A rainha Atalia",
-      "Josebate, filha do rei Jorão",
-      "A profetisa Hulda"
+      "Seis anos",
+      "Seis meses",
+      "Um ano"
     ],
-    "correta": "B",
-    "dica": "Dica: leia 2Cr 22:11",
-    "versiculo": "2 Crônicas 22:11",
-    "texto": "Porém Josebate, filha do rei, tomou a Joás, filho de Acazias, e furtou-o de entre os filhos do rei, a quem matavam, e o pôs com a sua ama na câmara dos leitos: assim Josebate, filha do rei Jorão, mulher do sacerdote Joiada (porque era irmã de Acazias), o escondeu de diante de Atalia, de modo que o não matou.",
-    "aprendizado": "Leia 2 Crônicas 22 e 23 e veja como Joás foi guardado e depois coroado."
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 22:12",
+    "versiculo": "2 Crônicas 22:12",
+    "texto": "E esteve com eles escondido na casa de Deus seis anos: e Atalia reinou sobre a terra.",
+    "aprendizado": "Leia 2 Crônicas 22 e veja que Joás ficou seis anos escondido na casa de Deus."
   },
   {
     "id": "2CH-020",

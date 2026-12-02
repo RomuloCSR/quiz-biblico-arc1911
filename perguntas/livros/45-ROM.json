@@ -122,7 +122,7 @@
   {
     "id": "ROM-009",
     "livro": "Romanos",
-    "pergunta": "Segundo Paulo, o que não há para os que estão em Cristo Jesus?",
+    "pergunta": "Segundo Paulo, o que não há para os que estão em Cristo Jesus e não andam segundo a carne?",
     "opcoes": [
       "Lutas",
       "Tristeza",
@@ -155,7 +155,7 @@
     "pergunta": "Segundo Paulo, o que nos poderá separar do amor de Deus que está em Cristo?",
     "opcoes": [
       "Só a morte",
-      "Nenhuma criatura, nem mesmo a morte",
+      "Nada: nem a morte, nem a vida, nem alguma outra criatura",
       "Só os principados"
     ],
     "correta": "B",

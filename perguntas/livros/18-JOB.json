@@ -47,17 +47,17 @@
   {
     "id": "JOB-004",
     "livro": "Jó",
-    "pergunta": "O que Jó disse depois de perder bens e filhos?",
+    "pergunta": "Segundo Jó 1:3, como era Jó comparado a todos os do oriente?",
     "opcoes": [
-      "O Senhor o deu, e o Senhor o tomou: bendito seja o nome do Senhor",
-      "Amaldiçoo o dia de hoje",
-      "Vou vingar-me dos sabeus"
+      "Maior do que todos",
+      "Mais novo do que todos",
+      "Menos conhecido do que todos"
     ],
     "correta": "A",
-    "dica": "Dica: leia Jó 1:21",
-    "versiculo": "Jó 1:21",
-    "texto": "E disse: Nu saí do ventre de minha mãe, e nu tornarei para lá; o Senhor o deu, e o Senhor o tomou: bendito seja o nome do Senhor.",
-    "aprendizado": "Leia Jó 1 e veja como Jó adorou no meio da dor."
+    "dica": "Dica: leia Jó 1:3",
+    "versiculo": "Jó 1:3",
+    "texto": "E era o seu gado sete mil ovelhas, e três mil camelos, e quinhentas juntas de bois, e quinhentas jumentas; era também muitíssima a gente ao seu serviço, de maneira que era este homem maior do que todos os do oriente.",
+    "aprendizado": "Leia Jó 1 e veja que Jó era maior do que todos os do oriente."
   },
   {
     "id": "JOB-005",
@@ -77,17 +77,17 @@
   {
     "id": "JOB-006",
     "livro": "Jó",
-    "pergunta": "O que Jó respondeu quando sua mulher disse: amaldiçoa a Deus?",
+    "pergunta": "De onde Satanás disse que vinha?",
     "opcoes": [
-      "Receberemos o bem de Deus, e não receberíamos o mal?",
-      "Tens razão, vou fazer isso",
-      "Deixa-me sozinho"
+      "De rodear a terra e passear por ela",
+      "Do Egito",
+      "Da terra de Uz"
     ],
     "correta": "A",
-    "dica": "Dica: leia Jó 2:9-10",
-    "versiculo": "Jó 2:9-10",
-    "texto": "9 Então sua mulher lhe disse: Ainda reténs a tua sinceridade? amaldiçoa a Deus, e morre. 10 Porém ele lhe disse: Como fala qualquer das doidas, falas tu; receberemos o bem de Deus, e não receberíamos o mal? Em tudo isto não pecou Jó com os seus lábios.",
-    "aprendizado": "Leia Jó 2 e veja que Jó não pecou com os seus lábios."
+    "dica": "Dica: leia Jó 2:2",
+    "versiculo": "Jó 2:2",
+    "texto": "Então o Senhor disse a Satanás: Donde vens? E respondeu Satanás ao Senhor, e disse: De rodear a terra, e passear por ela.",
+    "aprendizado": "Leia Jó 2 e veja a resposta de Satanás quando o Senhor perguntou de onde ele vinha."
   },
   {
     "id": "JOB-007",
@@ -137,17 +137,17 @@
   {
     "id": "JOB-010",
     "livro": "Jó",
-    "pergunta": "O que Jó declara mesmo se Deus o matasse?",
+    "pergunta": "Com quem Jó disse que falaria?",
     "opcoes": [
-      "Fugirei para longe",
-      "Nele esperarei",
-      "Nunca mais orarei"
+      "Com o Todo-Poderoso",
+      "Com o rei",
+      "Com os sabeus"
     ],
-    "correta": "B",
-    "dica": "Dica: leia Jó 13:15",
-    "versiculo": "Jó 13:15",
-    "texto": "Ainda que me matasse, nele esperarei; contudo os meus caminhos defenderei diante dele.",
-    "aprendizado": "Leia Jó 13 e veja que Jó quer falar com Deus."
+    "correta": "A",
+    "dica": "Dica: leia Jó 13:3",
+    "versiculo": "Jó 13:3",
+    "texto": "Mas eu falarei ao Todo-Poderoso, e quero defender-me para com Deus.",
+    "aprendizado": "Leia Jó 13 e veja que Jó disse que falaria ao Todo-Poderoso."
   },
   {
     "id": "JOB-011",
