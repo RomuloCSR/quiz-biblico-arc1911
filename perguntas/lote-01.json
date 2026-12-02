@@ -67,7 +67,7 @@
     "id": "L01-005",
     "livro": "Êxodo",
     "historia": "O menino na arca de juncos",
-    "pergunta": "Quem viu a arca no meio dos juncos e tomou o menino?",
+    "pergunta": "Quem viu a arca no meio dos juncos e, ao abri-la, viu o menino?",
     "opcoes": [
       "Rebeca",
       "Raquel",
@@ -195,7 +195,7 @@
     "id": "L01-013",
     "livro": "Deuteronômio",
     "historia": "\"Ouve, Israel\"",
-    "pergunta": "A quem deviam ser ensinadas estas palavras do Senhor?",
+    "pergunta": "A quem deviam ensinar as palavras do Senhor?",
     "opcoes": [
       "Só aos sacerdotes",
       "Só aos reis",
@@ -531,7 +531,7 @@
     "id": "L01-034",
     "livro": "Jó",
     "historia": "Jó perde tudo e adora",
-    "pergunta": "Depois de perder tudo, que disse Jó?",
+    "pergunta": "Após essas perdas, que disse Jó?",
     "opcoes": [
       "Deus se esqueceu de mim",
       "O Senhor o deu, e o Senhor o tomou: bendito seja o nome do Senhor",
@@ -573,7 +573,7 @@
     "dica": "Dica: leia Sl 23:1",
     "versiculo": "Salmos 23:1",
     "texto": "O Senhor é o meu pastor, nada me faltará.",
-    "aprendizado": "Leia Salmos 23 e veja como o bom pastor cuida das ovelhas."
+    "aprendizado": "Leia Salmos 23 e veja como o Senhor guia e consola o salmista."
   },
   {
     "id": "L01-037",
@@ -653,7 +653,7 @@
     "dica": "Dica: leia Ec 3:1",
     "versiculo": "Eclesiastes 3:1",
     "texto": "Tudo tem o seu tempo determinado, e todo o propósito debaixo do céu tem o seu tempo:",
-    "aprendizado": "Leia Eclesiastes 3 e veja os tempos que Deus determinou."
+    "aprendizado": "Leia Eclesiastes 3 e veja que tudo tem o seu tempo determinado."
   },
   {
     "id": "L01-042",
@@ -749,7 +749,7 @@
     "dica": "Dica: leia Dn 6:22",
     "versiculo": "Daniel 6:22",
     "texto": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano, porque foi achada em mim inocência diante dele; e também contra ti, ó rei, não tenho cometido delito algum.",
-    "aprendizado": "Leia Daniel 6 e veja como Daniel orava sem temer."
+    "aprendizado": "Leia Daniel 6 e veja como Daniel continuou orando depois do decreto."
   },
   {
     "id": "L01-048",
@@ -781,7 +781,7 @@
     "dica": "Dica: leia Am 7:14-15",
     "versiculo": "Amós 7:14-15",
     "texto": "14 E respondeu Amós, e disse a Amazia: Eu não era profeta, nem filho de profeta, mas boieiro, e colhia figos bravos. 15 Porém o Senhor me tomou de detrás do gado, e o Senhor me disse: Vai-te, e profetiza ao meu povo Israel.",
-    "aprendizado": "Leia Amós 7 e veja como o Senhor chamou um homem simples."
+    "aprendizado": "Leia Amós 7 e veja como o Senhor chamou Amós de detrás do gado."
   },
   {
     "id": "L01-050",
@@ -797,7 +797,7 @@
     "dica": "Dica: leia Jn 1:17",
     "versiculo": "Jonas 1:17",
     "texto": "Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe.",
-    "aprendizado": "Leia Jonas 1 e veja como Jonas orou e o Senhor o ouviu."
+    "aprendizado": "Leia Jonas 1 e veja como o Senhor preparou um grande peixe."
   },
   {
     "id": "L01-051",
@@ -861,7 +861,7 @@
     "dica": "Dica: leia Zc 4:6",
     "versiculo": "Zacarias 4:6",
     "texto": "E respondeu, e me falou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violência, mas sim pelo meu Espírito, diz o Senhor dos Exércitos.",
-    "aprendizado": "Leia Zacarias 4 e veja como a obra de Deus se faz."
+    "aprendizado": "Leia Zacarias 4 e veja a palavra do Senhor a Zorobabel."
   },
   {
     "id": "L01-055",
@@ -947,11 +947,11 @@
     "id": "L01-060",
     "livro": "Mateus",
     "historia": "As ovelhas e os bodes",
-    "pergunta": "Que diz o Rei do bem feito a um destes pequeninos irmãos?",
+    "pergunta": "Quando alguém faz o bem a um destes pequeninos irmãos, a quem o faz?",
     "opcoes": [
-      "Não tem valor",
-      "Fizestes aos anjos",
-      "A mim o fizestes"
+      "A ninguém, pois não tem valor",
+      "Aos anjos",
+      "Ao próprio Rei"
     ],
     "correta": "C",
     "dica": "Dica: leia Mt 25:40",
@@ -1469,7 +1469,7 @@
     "dica": "Dica: leia 2Tm 1:5",
     "versiculo": "2 Timóteo 1:5",
     "texto": "Trazendo à memória a fé não fingida que em ti há, a qual habitou primeiro em tua avó Loide, e em tua mãe Eunice, e estou certo de que também habita em ti.",
-    "aprendizado": "Leia 2 Timóteo 1 e veja como a fé passa de mãe para filho."
+    "aprendizado": "Leia 2 Timóteo 1 e veja a fé não fingida em Loide, Eunice e Timóteo."
   },
   {
     "id": "L01-093",
@@ -1501,7 +1501,7 @@
     "dica": "Dica: leia Hb 11:1",
     "versiculo": "Hebreus 11:1",
     "texto": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem.",
-    "aprendizado": "Leia Hebreus 11 e veja os heróis da fé."
+    "aprendizado": "Leia Hebreus 11 e veja pessoas que alcançaram testemunho pela fé."
   },
   {
     "id": "L01-095",

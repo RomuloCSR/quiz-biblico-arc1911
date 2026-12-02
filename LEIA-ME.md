@@ -33,6 +33,10 @@ Perguntas e respostas para o crente passar o tempo e crescer no conhecimento bí
 - "Jabez" (título da história) x "Jabes" (texto ARC): a pergunta usa "Jabes". A pasta Histórias-Bíblicas-txt não foi editada.
 - 2 versículos no `texto` quando a resposta precisa dos dois.
 
+## Revisão GPT 02/12/2026: 12 ajustes aplicados
+
+Revisor independente (GPT): APROVADO COM AJUSTES (88 OK, 4 ERROS, 8 DÚVIDAS). Aplicadas as 12 sugestões: L01-005, 013, 034, 036, 041, 047, 049, 050, 054, 060, 092, 094. Lista em `C:\Users\Shalom\Documents\Quiz-Biblia-ARC1911-revisao-gpt\problemas.csv`.
+
 ## Arquivos
 
 - `perguntas\lote-01.json`: as 100 perguntas (para o app).

@@ -68,7 +68,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 ## Êxodo
 
-### L01-005 — Quem viu a arca no meio dos juncos e tomou o menino?
+### L01-005 — Quem viu a arca no meio dos juncos e, ao abri-la, viu o menino?
 
 *História:* O menino na arca de juncos
 
@@ -194,7 +194,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 ## Deuteronômio
 
-### L01-013 — A quem deviam ser ensinadas estas palavras do Senhor?
+### L01-013 — A quem deviam ensinar as palavras do Senhor?
 
 *História:* "Ouve, Israel"
 
@@ -535,7 +535,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 ## Jó
 
-### L01-034 — Depois de perder tudo, que disse Jó?
+### L01-034 — Após essas perdas, que disse Jó?
 
 *História:* Jó perde tudo e adora
 
@@ -580,7 +580,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Salmos 23:1** — O Senhor é o meu pastor, nada me faltará.
 
-*Aprendizado:* Leia Salmos 23 e veja como o bom pastor cuida das ovelhas.
+*Aprendizado:* Leia Salmos 23 e veja como o Senhor guia e consola o salmista.
 
 ### L01-037 — No Salmo 1, a que é comparado o homem bem-aventurado?
 
@@ -659,7 +659,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Eclesiastes 3:1** — Tudo tem o seu tempo determinado, e todo o propósito debaixo do céu tem o seu tempo:
 
-*Aprendizado:* Leia Eclesiastes 3 e veja os tempos que Deus determinou.
+*Aprendizado:* Leia Eclesiastes 3 e veja que tudo tem o seu tempo determinado.
 
 ## Isaías
 
@@ -759,7 +759,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Daniel 6:22** — O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano, porque foi achada em mim inocência diante dele; e também contra ti, ó rei, não tenho cometido delito algum.
 
-*Aprendizado:* Leia Daniel 6 e veja como Daniel orava sem temer.
+*Aprendizado:* Leia Daniel 6 e veja como Daniel continuou orando depois do decreto.
 
 ## Joel
 
@@ -793,7 +793,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Amós 7:14-15** — 14 E respondeu Amós, e disse a Amazia: Eu não era profeta, nem filho de profeta, mas boieiro, e colhia figos bravos. 15 Porém o Senhor me tomou de detrás do gado, e o Senhor me disse: Vai-te, e profetiza ao meu povo Israel.
 
-*Aprendizado:* Leia Amós 7 e veja como o Senhor chamou um homem simples.
+*Aprendizado:* Leia Amós 7 e veja como o Senhor chamou Amós de detrás do gado.
 
 ## Jonas
 
@@ -810,7 +810,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Jonas 1:17** — Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe.
 
-*Aprendizado:* Leia Jonas 1 e veja como Jonas orou e o Senhor o ouviu.
+*Aprendizado:* Leia Jonas 1 e veja como o Senhor preparou um grande peixe.
 
 ## Miqueias
 
@@ -878,7 +878,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Zacarias 4:6** — E respondeu, e me falou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violência, mas sim pelo meu Espírito, diz o Senhor dos Exércitos.
 
-*Aprendizado:* Leia Zacarias 4 e veja como a obra de Deus se faz.
+*Aprendizado:* Leia Zacarias 4 e veja a palavra do Senhor a Zorobabel.
 
 ## Malaquias
 
@@ -959,13 +959,13 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 *Aprendizado:* Leia Mateus 14 e veja como Jesus estendeu a mão a Pedro.
 
-### L01-060 — Que diz o Rei do bem feito a um destes pequeninos irmãos?
+### L01-060 — Quando alguém faz o bem a um destes pequeninos irmãos, a quem o faz?
 
 *História:* As ovelhas e os bodes
 
-- **A)** Não tem valor
-- **B)** Fizestes aos anjos
-- **C)** A mim o fizestes ✅
+- **A)** A ninguém, pois não tem valor
+- **B)** Aos anjos
+- **C)** Ao próprio Rei ✅
 - 💡 Dica: leia Mt 25:40
 
 **Resposta:** C
@@ -1480,7 +1480,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **2 Timóteo 1:5** — Trazendo à memória a fé não fingida que em ti há, a qual habitou primeiro em tua avó Loide, e em tua mãe Eunice, e estou certo de que também habita em ti.
 
-*Aprendizado:* Leia 2 Timóteo 1 e veja como a fé passa de mãe para filho.
+*Aprendizado:* Leia 2 Timóteo 1 e veja a fé não fingida em Loide, Eunice e Timóteo.
 
 ## Filemom
 
@@ -1514,7 +1514,7 @@ Cada pergunta: 3 respostas (A, B, C), uma certa ✅, e o botão de dica.
 
 **Hebreus 11:1** — Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem.
 
-*Aprendizado:* Leia Hebreus 11 e veja os heróis da fé.
+*Aprendizado:* Leia Hebreus 11 e veja pessoas que alcançaram testemunho pela fé.
 
 ### L01-095 — Pela fé, que fabricou Noé para salvação da sua família?
 
