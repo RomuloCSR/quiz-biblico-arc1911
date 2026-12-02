@@ -39,19 +39,19 @@
 
   <!-- Lista dos 66 livros -->
   <section id="telaLivros" class="tela" hidden aria-labelledby="tituloLivros">
-    <h1 id="tituloLivros">Por livro</h1>
-    <p class="explica">Toque num livro. O número mostra quantas perguntas ele tem.</p>
-    <h2>Antigo Testamento</h2>
+    <h1 id="tituloLivros" class="titulo-grande">Por livro</h1>
+    <p class="explica">Toque num livro para começar.</p>
+    <h2 class="secao">Antigo Testamento <span id="qtdAT" class="secao-qtd"></span></h2>
     <div class="livros" id="livrosAT"></div>
-    <h2>Novo Testamento</h2>
+    <h2 class="secao">Novo Testamento <span id="qtdNT" class="secao-qtd"></span></h2>
     <div class="livros" id="livrosNT"></div>
   </section>
 
   <!-- 2 e 3. Pergunta e resposta -->
   <section id="telaQuiz" class="tela" hidden aria-labelledby="pergunta">
     <div class="indicador">
-      <span id="indicador">Geral · 1 de 1</span>
-      <span id="placar" class="placar">Acertos: 0 de 0</span>
+      <span id="indicador" class="chip">Geral · 1 de 1</span>
+      <span id="placar" class="chip placar">Acertos: 0 de 0</span>
     </div>
     <p id="aviso" class="aviso" hidden></p>
     <p id="livroDaPergunta" class="livro-da-pergunta" hidden></p>

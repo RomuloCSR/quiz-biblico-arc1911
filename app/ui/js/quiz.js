@@ -78,6 +78,8 @@
   $("subNT").textContent = "Mateus a Apocalipse · " + plural(modos.nt.length, "pergunta", "perguntas");
   $("sobreTotal").textContent = milhar(D.total) + " perguntas dos 66 livros, com dica e versículo.";
 
+  $("qtdAT").textContent = "39 livros";
+  $("qtdNT").textContent = "27 livros";
   D.livros.forEach(function (l) {
     var a = document.createElement("a");
     a.className = "livro";
@@ -113,7 +115,7 @@
     if (m !== modoAtual) rodada = { acertos: 0, respondidas: 0 };
     modoAtual = m;
     sorteio = new S.Sorteio(modos[m], progresso[m]);
-    mostrar("telaQuiz", nomeModo(m));
+    mostrar("telaQuiz", "Sabedoria e Conhecimento");
     var id;
     if (sorteio.estado.aberta && sorteio.atual()) {
       id = sorteio.atual();
@@ -254,12 +256,23 @@
   /* ---------- Rotas ---------- */
   function rota() {
     var h = location.hash.replace(/^#/, "");
-    if (h === "livros") { modoAtual = null; mostrar("telaLivros", "Escolha um livro"); return; }
+    if (h === "livros") { modoAtual = null; mostrar("telaLivros", "Sabedoria e Conhecimento"); return; }
     if (h.indexOf("quiz/") === 0) { abrirModo(h.slice(5)); return; }
     modoAtual = null;
     mostrar("telaInicio", "Sabedoria e Conhecimento");
   }
   window.addEventListener("hashchange", rota);
+
+  /* Botão Voltar do Android (o app chama QuizVoltar()): fecha o Sobre; da pergunta de um livro
+     volta à lista de livros; das outras telas volta ao Início; no Início devolve "sair". */
+  window.QuizVoltar = function () {
+    if (!$("sobre").hidden) { fecharSobre(); return "ok"; }
+    var h = location.hash.replace(/^#/, "");
+    if (h === "" || h === "inicio") return "sair";
+    var destino = h.indexOf("quiz/livro-") === 0 ? "#livros" : "#inicio";
+    location.replace(location.href.split("#")[0] + destino);
+    return "ok";
+  };
   $("btnInicio").addEventListener("click", function () {
     if (location.hash && location.hash !== "#inicio") location.hash = "#inicio"; else rota();
   });

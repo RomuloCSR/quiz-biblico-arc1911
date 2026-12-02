@@ -34,6 +34,10 @@ $telas = [ordered]@{
   '09-escuro-inicio'     = '?tema=escuro#inicio'
   '10-sobre'             = '?tema=claro&sobre=1#inicio'
   '11-sobre-escuro'      = '?tema=escuro&sobre=1#inicio'
+  '13-por-livro-escuro'  = '?tema=escuro#livros'
+  '14-pergunta-verde'    = '?tema=claro&cor=verde&q=MAT-002#quiz/livro-40'
+  '15-errada-azul-escuro' = '?tema=escuro&cor=azul&q=GEN-001&resp=errada#quiz/geral'
+  '16-certa-vinho'       = '?tema=claro&cor=vinho&q=REV-001&resp=certa#quiz/livro-66'
 }
 # Uma captura de cada paleta (Padrão, Azul, Vinho, Verde), claro e escuro, na tela inicial.
 foreach ($cor in 'padrao','azul','vinho','verde') {
