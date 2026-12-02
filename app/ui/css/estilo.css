@@ -67,6 +67,21 @@ h1, h2 { line-height: 1.25; }
 .topo .info { flex: 1; min-width: 0; }
 .topo .marca { font-size: 17px; font-weight: 700; line-height: 1.25; }
 .topo .edicao { color: var(--ouro); font-size: 12px; font-weight: 700; margin-top: 2px; }
+/* 02/12/2026: se não couber, a linha quebra entre "ARC-1911" e "Versão 11/2026", nunca no meio */
+.topo .edicao .junto { white-space: nowrap; }
+/* 02/12/2026: no celular o topo vira 2 andares: nome + 4 botões em cima,
+   e embaixo a linha da versão e a linha do local, cada uma inteira numa linha só. */
+@media (max-width: 480px) {
+  .topo { display: grid; grid-template-columns: auto 1fr auto auto auto;
+          grid-template-areas: "ini marca cor tema sobre" "ed ed ed ed ed" "onde onde onde onde onde";
+          align-items: center; column-gap: 6px; row-gap: 2px; }
+  .topo .info { display: contents; }
+  #btnInicio { grid-area: ini; }
+  .topo .marca { grid-area: marca; min-width: 0; }
+  #btnCor { grid-area: cor; } #btnTema { grid-area: tema; } #btnSobre { grid-area: sobre; }
+  .topo .edicao { grid-area: ed; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topo .onde { grid-area: onde; }
+}
 /* Botões do topo como o btnSobre do APK (activity_main.xml): botão quadrado na cor do tema
    (colorPrimary), "?" em negrito 18 sp, cantos 4 dp, sombra leve. 44 px para o dedo. */
 .topo .icone {
