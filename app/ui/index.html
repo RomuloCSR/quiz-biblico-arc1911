@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-modo="claro">
+<html lang="pt-BR" data-cor="padrao" data-modo="claro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Passa Tempo Inteligente Bíblico · Bíblia Almeida ARC-1911</title>
+<title>Passatempo Bíblico · Bíblia Almeida ARC-1911</title>
 <link rel="stylesheet" href="css/estilo.css">
 <script src="js/tema.js"></script>
 </head>
@@ -14,20 +14,20 @@
 <header class="topo">
   <button type="button" class="icone" id="btnInicio" aria-label="Início" title="Início">&#8962;</button>
   <div class="info">
-    <div class="marca">Passa Tempo Inteligente Bíblico</div>
+    <div class="marca">Passatempo Bíblico</div>
     <div class="edicao">Bíblia Almeida ARC-1911 · Versão 11/2026</div>
-    <div class="onde" id="onde">Conhecimento Bíblico</div>
+    <div class="onde" id="onde">Sabedoria e Conhecimento</div>
   </div>
+  <button type="button" class="icone" id="btnCor" title="Cor: Padrão, Azul, Vinho ou Verde" aria-label="Trocar a cor"><span class="amostra" aria-hidden="true"></span></button>
   <button type="button" class="icone" id="btnTema" aria-label="Modo escuro" title="Modo claro ou escuro">&#9789;</button>
-  <button type="button" class="icone" id="btnSobre" aria-label="Sobre" title="Sobre">?</button>
+  <button type="button" class="icone sobre" id="btnSobre" aria-label="Sobre" title="Sobre">?</button>
 </header>
 
 <main id="conteudo" tabindex="-1">
 
   <!-- 1. Início -->
   <section id="telaInicio" class="tela" aria-labelledby="tituloInicio">
-    <h1 id="tituloInicio" class="titulo-grande">Passa Tempo Inteligente Bíblico</h1>
-    <p class="subtitulo">Conhecimento Bíblico</p>
+    <h1 id="tituloInicio" class="titulo-grande">Quiz Bíblico</h1>
     <p class="explica">Perguntas sorteadas, 3 respostas e uma certa. Na dúvida, toque na dica e leia o versículo.</p>
     <div class="modos">
       <a class="modo" href="#quiz/geral"><span class="modo-nome">Geral</span><span class="modo-sub" id="subGeral">Bíblia toda</span></a>
@@ -80,17 +80,14 @@
   </section>
 </main>
 
-<footer class="rodape">
-  <p class="base"><strong>Base deste aplicativo: Bíblia Almeida ARC-1911 · Versão 11/2026</strong></p>
-  <p>Doação espontânea para a obra via PIX: 21980934118</p>
-  <p><button type="button" class="botao contorno pequeno" id="btnSobreRodape">Sobre</button></p>
-</footer>
+<!-- Rodapé: só uma barra fina na cor do topo, sem texto (dono, 02/12/2026). -->
+<footer class="rodape" aria-hidden="true"></footer>
 
 <!-- Sobre (estilo do "Sobre o Projeto" do APK) -->
 <div id="sobre" class="fundo-dialogo" hidden>
   <div class="dialogo" role="dialog" aria-modal="true" aria-labelledby="tituloSobre" tabindex="-1">
     <h2 id="tituloSobre">Sobre o Projeto</h2>
-    <p><strong>Passa Tempo Inteligente Bíblico</strong><br>Conhecimento Bíblico</p>
+    <p><strong>Passatempo Bíblico · Quiz Bíblico</strong><br>Sabedoria e Conhecimento</p>
     <p class="edicao-sobre">Base deste aplicativo: Bíblia Almeida ARC-1911 · Versão 11/2026<br>Atualização ortográfica e gramatical</p>
     <ul>
       <li id="sobreTotal">Perguntas dos 66 livros, com dica e versículo.</li>

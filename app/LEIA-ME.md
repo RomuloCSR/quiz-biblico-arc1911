@@ -11,7 +11,7 @@ Abre no navegador direto do disco, sem internet e sem servidor.
 
 ## O que tem na tela
 
-1. **Início**: "Passa Tempo Inteligente Bíblico", abaixo "Conhecimento Bíblico", e os botões
+1. **Início**: topo "Passatempo Bíblico" / "Sabedoria e Conhecimento"; no corpo o título "Quiz Bíblico", a frase das regras e os botões
    Geral (1.338), Antigo Testamento (884), Novo Testamento (454) e Por livro.
 2. **Por livro**: os 66 livros com o número de perguntas de cada um.
 3. **Pergunta**: "Mateus · 3 de 30", a pergunta, 3 botões A, B, C (a ordem das respostas muda a
@@ -21,9 +21,9 @@ Abre no navegador direto do disco, sem internet e sem servidor.
 5. **Sorteio sem repetir**: em cada modo, nenhuma pergunta repete até saírem todas; depois embaralha
    de novo e avisa. O progresso fica guardado no aparelho (localStorage). Se o aparelho não deixar
    guardar, o quiz funciona do mesmo jeito, só não lembra ao fechar.
-6. **Rodapé em todas as telas**: "Base deste aplicativo: Bíblia Almeida ARC-1911 · Versão 11/2026",
-   a linha do PIX e o botão Sobre. O topo também mostra a linha amarela da versão.
-7. **Modo claro e escuro** (botão ☽ / ☀ no topo). Sem anúncios, sem rastreamento, sem bibliotecas
+6. **Base do app**: a linha amarela do topo mostra "Bíblia Almeida ARC-1911 · Versão 11/2026" em todas as
+   telas. O rodapé é só uma barra fina na cor do topo. PIX e GitHub ficam no Sobre (botão ?).
+7. **Cor** (botão redondo: Padrão, Azul, Vinho, Verde) e **modo claro e escuro** (botão ☽ / ☀), como no site. Sem anúncios, sem rastreamento, sem bibliotecas
    ou fontes da internet.
 
 Visual igual ao Android APK da Bíblia: topo #2C3E50, título branco, linha amarela #F7DC6F,
@@ -75,8 +75,7 @@ powershell -ExecutionPolicy Bypass -File C:\Users\Shalom\Documents\Quiz-Biblia-A
 1. **Dica**: o versículo da dica muitas vezes já contém a resposta (ex.: Mt 1:21). Foi feito como
    você pediu ("mostra o versículo"). Fica assim, ou a dica mostra só a referência para a pessoa
    abrir a Bíblia?
-2. **Título repetido**: "Passa Tempo Inteligente Bíblico" aparece no topo (todas as telas) e grande
-   no Início. Fica nos dois lugares?
+2. **Título**: resolvido em 02/12/2026 (topo "Passatempo Bíblico", corpo "Quiz Bíblico").
 3. **Sobre**: escrevi "Para crescer no conhecimento e motivar a leitura da Bíblia", tirado do objetivo
    que você deu. Fica, muda ou sai?
 4. **Botão Abrir GitHub** leva a github.com/RomuloCSR (como no APK). O quiz vai ter repositório

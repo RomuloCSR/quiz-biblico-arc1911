@@ -14,6 +14,7 @@
   var LETRAS = ["A", "B", "C"];
   var CHAVE = "quiz-arc1911-progresso-v1";
   var CHAVE_TEMA = "quiz-arc1911-tema";
+  var CHAVE_COR = "quiz-arc1911-cor";
 
   function $(id) { return document.getElementById(id); }
 
@@ -24,7 +25,7 @@
     var kv = par.split("=");
     params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
   });
-  var demo = !!(params.q || params.resp || params.dica || params.tema || params.sobre);
+  var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.sobre);
 
   /* ---------- Armazenamento (com reserva em memória) ---------- */
   var memoria = {};
@@ -256,7 +257,7 @@
     if (h === "livros") { modoAtual = null; mostrar("telaLivros", "Escolha um livro"); return; }
     if (h.indexOf("quiz/") === 0) { abrirModo(h.slice(5)); return; }
     modoAtual = null;
-    mostrar("telaInicio", "Conhecimento Bíblico");
+    mostrar("telaInicio", "Sabedoria e Conhecimento");
   }
   window.addEventListener("hashchange", rota);
   $("btnInicio").addEventListener("click", function () {
@@ -278,6 +279,22 @@
   });
   rotuloTema();
 
+  /* ---------- Cor (Padrão, Azul, Vinho, Verde), como no site da ARC-1911 ---------- */
+  var CORES = ["padrao", "azul", "vinho", "verde"];
+  var NOMES_COR = { padrao: "Padrão", azul: "Azul", vinho: "Vinho", verde: "Verde" };
+  function rotuloCor() {
+    var cor = document.documentElement.getAttribute("data-cor") || "padrao";
+    $("btnCor").setAttribute("aria-label", "Trocar a cor (agora: " + NOMES_COR[cor] + ")");
+  }
+  $("btnCor").addEventListener("click", function () {
+    var atual = document.documentElement.getAttribute("data-cor");
+    var nova = CORES[(CORES.indexOf(atual) + 1) % CORES.length];
+    document.documentElement.setAttribute("data-cor", nova);
+    armazem.gravar(CHAVE_COR, nova);
+    rotuloCor();
+  });
+  rotuloCor();
+
   /* ---------- Sobre ---------- */
   var antesDoSobre = null;
   function abrirSobre() {
@@ -290,7 +307,6 @@
     if (antesDoSobre && antesDoSobre.focus) antesDoSobre.focus();
   }
   $("btnSobre").addEventListener("click", abrirSobre);
-  $("btnSobreRodape").addEventListener("click", abrirSobre);
   $("btnFecharSobre").addEventListener("click", fecharSobre);
   $("sobre").addEventListener("click", function (ev) { if (ev.target === $("sobre")) fecharSobre(); });
   document.addEventListener("keydown", function (ev) {

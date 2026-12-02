@@ -33,6 +33,11 @@ $telas = [ordered]@{
   '08-escuro-errada'     = '?tema=escuro&q=REV-001&resp=errada#quiz/nt'
   '09-escuro-inicio'     = '?tema=escuro#inicio'
   '10-sobre'             = '?tema=claro&sobre=1#inicio'
+  '11-sobre-escuro'      = '?tema=escuro&sobre=1#inicio'
+}
+# Uma captura de cada paleta (Padrão, Azul, Vinho, Verde), claro e escuro, na tela inicial.
+foreach ($cor in 'padrao','azul','vinho','verde') {
+  foreach ($modo in 'claro','escuro') { $telas["12-inicio-$cor-$modo"] = "?tema=$modo&cor=$cor#inicio" }
 }
 foreach ($t in $telas.Keys) {
   Capturar $telas[$t] "$t-celular" 'celular'
