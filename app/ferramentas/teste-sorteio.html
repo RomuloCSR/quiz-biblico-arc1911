@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Teste do sorteio sem repetir (não vai para os apps).
+     Abra no navegador ou rode app\ferramentas\capturas.ps1 (Edge headless). -->
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Teste do sorteio</title></head>
+<body><pre id="r">rodando...</pre>
+<script src="../ui/dados/perguntas.js"></script>
+<script src="../ui/js/sorteio.js"></script>
+<script>
+(function () {
+  var S = window.QuizSorteio, D = window.QUIZ_DADOS, linhas = [], falhas = 0;
+  function ok(cond, msg) { linhas.push((cond ? "OK    " : "FALHA ") + msg); if (!cond) falhas++; }
+  function ids(filtro) {
+    var r = [];
+    D.livros.forEach(function (l) { if (filtro(l)) l.perguntas.forEach(function (q) { r.push(q.id); }); });
+    return r;
+  }
+  /* Tira n perguntas e confere: sem repetir dentro de cada volta, cada volta completa
+     tem todas as perguntas, e a volta nova não começa com a última da volta anterior. */
+  function conferir(nome, lista, n, guardarNoMeio) {
+    var s = new S.Sorteio(lista), vistos = {}, naVolta = 0, repetiu = 0, voltasCompletas = 0, incompleta = 0, coladas = 0, anterior = null;
+    for (var i = 0; i < n; i++) {
+      if (guardarNoMeio && i === Math.floor(n / 2)) {
+        /* simula fechar e abrir o app: estado vai e volta como texto (localStorage) */
+        var salvo = JSON.parse(JSON.stringify(s.estado));
+        s = new S.Sorteio(lista, salvo);
+      }
+      var id = s.proximo();
+      if (s.recomecou) {
+        if (naVolta !== lista.length) incompleta++; else voltasCompletas++;
+        vistos = {}; naVolta = 0;
+      }
+      if (vistos[id]) repetiu++;
+      if (id === anterior) coladas++;
+      vistos[id] = 1; naVolta++; anterior = id;
+    }
+    ok(repetiu === 0, nome + ": " + n + " sorteios, " + lista.length + " perguntas, " + repetiu + " repetidas antes de acabar a volta");
+    ok(incompleta === 0, nome + ": " + voltasCompletas + " volta(s) completa(s), todas com as " + lista.length + " perguntas");
+    ok(coladas === 0, nome + ": nenhuma pergunta saiu duas vezes seguidas");
+  }
+  var geral = ids(function () { return true; });
+  var mateus = ids(function (l) { return l.num === 40; });
+  var judas = ids(function (l) { return l.num === 65; });
+  ok(geral.length === 1338, "dados: " + geral.length + " perguntas no total (esperado 1338)");
+  conferir("Geral", geral, 200, false);
+  conferir("Geral (fecha e abre no meio)", geral, 200, true);
+  conferir("Geral (2 voltas inteiras)", geral, 2 * geral.length + 1, true);
+  conferir("Mateus", mateus, 200, false);
+  conferir("Mateus (fecha e abre no meio)", mateus, 200, true);
+  conferir("Judas", judas, 200, false);
+  conferir("Antigo Testamento", ids(function (l) { return l.testamento === "AT"; }), 200, false);
+  conferir("Novo Testamento", ids(function (l) { return l.testamento === "NT"; }), 200, false);
+  var ruim = new S.Sorteio(mateus, { ordem: ["XXX-001"], pos: 5 });
+  ok(ruim.estado.pos === 0 && ruim.estado.ordem.length === mateus.length, "estado guardado inválido é trocado por uma fila nova");
+  var perm = {};
+  for (var k = 0; k < 600; k++) perm[S.embaralhar([0, 1, 2]).join("")] = 1;
+  ok(Object.keys(perm).length === 6, "opções A/B/C: as 6 ordens possíveis aparecem em 600 embaralhamentos");
+  linhas.push(falhas === 0 ? "RESULTADO: PASSOU" : "RESULTADO: FALHOU (" + falhas + ")");
+  document.getElementById("r").textContent = linhas.join("\n");
+  document.title = falhas === 0 ? "PASSOU" : "FALHOU";
+})();
+</script></body></html>

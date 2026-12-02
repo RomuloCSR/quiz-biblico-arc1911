@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-modo="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Passa Tempo Inteligente Bíblico · Bíblia Almeida ARC-1911</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <button type="button" class="icone" id="btnInicio" aria-label="Início" title="Início">&#8962;</button>
+  <div class="info">
+    <div class="marca">Passa Tempo Inteligente Bíblico</div>
+    <div class="edicao">Bíblia Almeida ARC-1911 · Versão 11/2026</div>
+    <div class="onde" id="onde">Conhecimento Bíblico</div>
+  </div>
+  <button type="button" class="icone" id="btnTema" aria-label="Modo escuro" title="Modo claro ou escuro">&#9789;</button>
+  <button type="button" class="icone" id="btnSobre" aria-label="Sobre" title="Sobre">?</button>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <!-- 1. Início -->
+  <section id="telaInicio" class="tela" aria-labelledby="tituloInicio">
+    <h1 id="tituloInicio" class="titulo-grande">Passa Tempo Inteligente Bíblico</h1>
+    <p class="subtitulo">Conhecimento Bíblico</p>
+    <p class="explica">Perguntas sorteadas, 3 respostas e uma certa. Na dúvida, toque na dica e leia o versículo.</p>
+    <div class="modos">
+      <a class="modo" href="#quiz/geral"><span class="modo-nome">Geral</span><span class="modo-sub" id="subGeral">Bíblia toda</span></a>
+      <a class="modo" href="#quiz/at"><span class="modo-nome">Antigo Testamento</span><span class="modo-sub" id="subAT">Gênesis a Malaquias</span></a>
+      <a class="modo" href="#quiz/nt"><span class="modo-nome">Novo Testamento</span><span class="modo-sub" id="subNT">Mateus a Apocalipse</span></a>
+      <a class="modo contorno" href="#livros"><span class="modo-nome">Por livro</span><span class="modo-sub">Escolha um dos 66 livros</span></a>
+    </div>
+  </section>
+
+  <!-- Lista dos 66 livros -->
+  <section id="telaLivros" class="tela" hidden aria-labelledby="tituloLivros">
+    <h1 id="tituloLivros">Por livro</h1>
+    <p class="explica">Toque num livro. O número mostra quantas perguntas ele tem.</p>
+    <h2>Antigo Testamento</h2>
+    <div class="livros" id="livrosAT"></div>
+    <h2>Novo Testamento</h2>
+    <div class="livros" id="livrosNT"></div>
+  </section>
+
+  <!-- 2 e 3. Pergunta e resposta -->
+  <section id="telaQuiz" class="tela" hidden aria-labelledby="pergunta">
+    <div class="indicador">
+      <span id="indicador">Geral · 1 de 1</span>
+      <span id="placar" class="placar">Acertos: 0 de 0</span>
+    </div>
+    <p id="aviso" class="aviso" hidden></p>
+    <p id="livroDaPergunta" class="livro-da-pergunta" hidden></p>
+    <h1 id="pergunta" class="pergunta" tabindex="-1">Pergunta</h1>
+    <div class="opcoes" id="opcoes" role="group" aria-label="Respostas"></div>
+
+    <button type="button" class="botao contorno dica" id="btnDica" aria-expanded="false" aria-controls="caixaDica">&#128161; <span id="textoDica">Dica</span></button>
+    <div id="caixaDica" class="caixa versiculo" hidden>
+      <p class="ref" id="dicaRef"></p>
+      <p class="verso" id="dicaTexto"></p>
+      <p class="nota">A dica não é a resposta e não tira ponto.</p>
+    </div>
+
+    <div id="resultado" class="resultado" hidden>
+      <p id="veredito" class="veredito" role="status" tabindex="-1"></p>
+      <div class="caixa versiculo">
+        <p class="ref" id="respRef"></p>
+        <p class="verso" id="respTexto"></p>
+      </div>
+      <div class="caixa aprendizado">
+        <p class="ref">Aprendizado</p>
+        <p id="respAprendizado"></p>
+      </div>
+      <button type="button" class="botao grande" id="btnProxima">Próxima pergunta &#8250;</button>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p class="base"><strong>Base deste aplicativo: Bíblia Almeida ARC-1911 · Versão 11/2026</strong></p>
+  <p>Doação espontânea para a obra via PIX: 21980934118</p>
+  <p><button type="button" class="botao contorno pequeno" id="btnSobreRodape">Sobre</button></p>
+</footer>
+
+<!-- Sobre (estilo do "Sobre o Projeto" do APK) -->
+<div id="sobre" class="fundo-dialogo" hidden>
+  <div class="dialogo" role="dialog" aria-modal="true" aria-labelledby="tituloSobre" tabindex="-1">
+    <h2 id="tituloSobre">Sobre o Projeto</h2>
+    <p><strong>Passa Tempo Inteligente Bíblico</strong><br>Conhecimento Bíblico</p>
+    <p class="edicao-sobre">Base deste aplicativo: Bíblia Almeida ARC-1911 · Versão 11/2026<br>Atualização ortográfica e gramatical</p>
+    <ul>
+      <li id="sobreTotal">Perguntas dos 66 livros, com dica e versículo.</li>
+      <li>Funciona sem internet.</li>
+      <li>Sem anúncios e sem rastreamento.</li>
+      <li>Para crescer no conhecimento e motivar a leitura da Bíblia.</li>
+    </ul>
+    <p>Projeto aberto e contribuições:<br>github.com/RomuloCSR</p>
+    <p>Doação espontânea para a obra via PIX: 21980934118</p>
+    <div class="acoes">
+      <a class="botao" id="btnGithub" href="https://github.com/RomuloCSR" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>
+      <button type="button" class="botao contorno" id="btnFecharSobre">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<script src="dados/perguntas.js"></script>
+<script src="js/sorteio.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

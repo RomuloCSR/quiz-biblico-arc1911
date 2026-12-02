@@ -1,0 +1,220 @@
+/* Quiz Bíblico ARC-1911 - Passa Tempo Inteligente Bíblico
+   Visual do Android APK da Bíblia (activity_main.xml, colors.xml, themes.xml) e do site
+   biblia-almeida-arc-1911 (assets/css/estilo.css):
+     fundo #FAF8F5, topo #2C3E50, título #FFFFFF, linha da edição #F7DC6F, linha de baixo #EAECEE,
+     barras #EAECEE, texto #1C2833, botões purple_500 #6200EE com texto branco.
+     Modo escuro: botões purple_200 #BB86FC com texto preto (values-night), papel escuro.
+   Celular primeiro: respostas com 64 px de altura mínima, letra de 19 px ou mais.
+   Sem fontes da internet: usa as fontes do aparelho. */
+:root {
+  --topo: #2C3E50; --ouro: #F7DC6F; --topo-sub: #EAECEE;
+  --cor: #6200EE; --cor-texto: #FFFFFF; --cor-hover: #4B00C2; --cor-forte: #3700B3;
+  --destaque: #6200EE; --marca: rgba(98, 0, 238, 0.10);
+  --papel: #FAF8F5; --barra: #EAECEE; --cartao: #FFFFFF; --texto: #1C2833; --suave: #4A5560;
+  --borda: #C9CED3; --sombra: rgba(0, 0, 0, 0.16); --foco: #1C2833;
+  --certa: #1B7F3B; --certa-texto: #FFFFFF; --certa-fundo: #E3F4E8;
+  --errada: #B3261E; --errada-texto: #FFFFFF; --errada-fundo: #FBE5E3;
+  --fonte-ui: Roboto, "Segoe UI", "Noto Sans", Ubuntu, system-ui, sans-serif;
+  --fonte-texto: Georgia, "Noto Serif", "DejaVu Serif", serif;
+}
+[data-modo="escuro"] {
+  --cor: #BB86FC; --cor-texto: #000000; --cor-hover: #D3B3FD;
+  --destaque: #BB86FC; --marca: rgba(187, 134, 252, 0.16);
+  --papel: #1B1D21; --barra: #24272C; --cartao: #24272C; --texto: #E6E6E6; --suave: #B8BEC6;
+  --borda: #444A52; --sombra: rgba(0, 0, 0, 0.5); --foco: #F7DC6F;
+  --certa: #81C995; --certa-texto: #000000; --certa-fundo: #1E3324;
+  --errada: #F2B8B5; --errada-texto: #000000; --errada-fundo: #3A2220;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  font-family: var(--fonte-ui); font-size: 18px; line-height: 1.45;
+  background: var(--papel); color: var(--texto);
+  -webkit-tap-highlight-color: transparent;
+}
+[hidden] { display: none !important; }
+p { margin: 0; }
+h1, h2 { line-height: 1.25; }
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.topo :focus-visible { outline-color: var(--ouro); }
+
+.pular {
+  position: absolute; left: 8px; top: -80px; z-index: 30;
+  background: var(--cor); color: var(--cor-texto); padding: 12px 16px; border-radius: 8px;
+}
+.pular:focus { top: 8px; }
+
+/* ---------- Topo (APK: #2C3E50, 16 px dos lados, 12 px em cima e embaixo) ---------- */
+.topo {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--topo); color: #FFFFFF;
+  padding: 12px 10px 12px 10px;
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+.topo .info { flex: 1; min-width: 0; }
+.topo .marca { font-size: 17px; font-weight: 700; line-height: 1.25; }
+.topo .edicao { color: var(--ouro); font-size: 12px; font-weight: 700; margin-top: 2px; }
+.topo .icone { width: 44px; height: 44px; min-width: 44px; min-height: 44px; font-size: 20px; }
+@media (max-width: 420px) { .topo { gap: 6px; padding-left: 8px; padding-right: 8px; } }
+.topo .onde { color: var(--topo-sub); font-size: 14px; margin-top: 2px; }
+
+/* ---------- Botões (como no APK: roxo, cantos 6 px, sombra leve) ---------- */
+.botao, button {
+  font: inherit; border: 0; cursor: pointer; border-radius: 8px;
+  background: var(--cor); color: var(--cor-texto); text-decoration: none;
+  min-height: 48px; min-width: 48px; padding: 0 16px; font-weight: 700;
+  box-shadow: 0 1px 3px var(--sombra);
+  display: inline-flex; align-items: center; justify-content: center; gap: .45em;
+  transition: background .12s, transform .06s;
+}
+.botao:hover, button:hover { background: var(--cor-hover); }
+.botao:active, button:active { transform: scale(.98); }
+.botao.contorno {
+  background: transparent; color: var(--destaque); box-shadow: inset 0 0 0 2px var(--destaque);
+}
+.botao.contorno:hover { background: var(--marca); }
+.botao.grande { width: 100%; min-height: 60px; font-size: 19px; }
+.botao.pequeno { min-height: 44px; font-size: 16px; }
+.icone { width: 48px; height: 48px; padding: 0; font-size: 22px; flex: none; }
+
+/* ---------- Conteúdo ---------- */
+main { flex: 1; width: 100%; max-width: 46rem; margin: 0 auto; padding: 18px 16px 28px; }
+.tela h1 { font-size: 24px; margin: 4px 0 10px; color: var(--destaque); }
+.tela h2 { font-size: 20px; margin: 24px 0 10px; }
+.explica { color: var(--suave); margin-bottom: 16px; }
+
+/* Início */
+.titulo-grande { text-align: center; font-size: 28px !important; margin-top: 10px !important; }
+.subtitulo {
+  text-align: center; font-size: 21px; font-weight: 700; margin: 0 0 12px;
+  color: var(--texto);
+}
+.subtitulo::after {
+  content: ""; display: block; width: 72px; height: 4px; margin: 10px auto 0;
+  border-radius: 2px; background: var(--ouro);
+}
+#telaInicio .explica { text-align: center; }
+.modos { display: grid; gap: 14px; }
+.modo {
+  display: flex; flex-direction: column; justify-content: center; gap: 2px;
+  min-height: 84px; padding: 12px 20px; border-radius: 12px;
+  background: var(--cor); color: var(--cor-texto); text-decoration: none;
+  box-shadow: 0 2px 6px var(--sombra); transition: background .12s, transform .06s;
+}
+.modo:hover { background: var(--cor-hover); }
+.modo:active { transform: scale(.98); }
+.modo-nome { font-size: 22px; font-weight: 700; }
+.modo-sub { font-size: 16px; opacity: .92; }
+.modo.contorno { background: var(--cartao); color: var(--destaque); box-shadow: inset 0 0 0 2px var(--destaque), 0 2px 6px var(--sombra); }
+.modo.contorno .modo-sub { color: var(--texto); }
+.modo.contorno:hover { background: var(--marca); }
+
+/* Lista de livros */
+.livros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.livro {
+  display: flex; flex-direction: column; justify-content: center;
+  min-height: 64px; padding: 8px 12px; border-radius: 10px;
+  background: var(--cartao); color: var(--texto); text-decoration: none;
+  box-shadow: inset 0 0 0 2px var(--borda);
+}
+.livro:hover { box-shadow: inset 0 0 0 2px var(--destaque); background: var(--marca); }
+.livro-nome { font-weight: 700; font-size: 18px; color: var(--destaque); line-height: 1.2; }
+.livro-qtd { font-size: 15px; color: var(--suave); }
+
+/* Pergunta */
+.indicador {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px;
+  font-size: 16px; font-weight: 700; color: var(--suave);
+  padding-bottom: 10px; border-bottom: 3px solid var(--ouro); margin-bottom: 14px;
+}
+.placar { color: var(--texto); }
+.aviso {
+  background: var(--marca); border-left: 4px solid var(--destaque); border-radius: 6px;
+  padding: 10px 12px; margin-bottom: 12px; font-size: 17px;
+}
+.livro-da-pergunta { font-size: 16px; font-weight: 700; color: var(--destaque); margin-bottom: 4px; }
+.tela h1.pergunta { font-size: 23px; color: var(--texto); margin: 0 0 18px; }
+.opcoes { display: grid; gap: 12px; margin-bottom: 16px; }
+.opcao {
+  width: 100%; min-height: 64px; padding: 10px 14px 10px 10px;
+  justify-content: flex-start; text-align: left; font-weight: 600; font-size: 19px; line-height: 1.3;
+  background: var(--cartao); color: var(--texto);
+  box-shadow: inset 0 0 0 2px var(--borda), 0 1px 3px var(--sombra);
+  border-radius: 12px; gap: 12px;
+}
+.opcao:hover { background: var(--marca); box-shadow: inset 0 0 0 2px var(--destaque); }
+.opcao .letra {
+  flex: none; width: 40px; height: 40px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--cor); color: var(--cor-texto); font-weight: 700; font-size: 18px;
+}
+.opcao-texto { flex: 1; }
+.marca-resp { flex: none; font-size: 24px; font-weight: 700; min-width: 1em; text-align: center; }
+.opcao:disabled { cursor: default; transform: none; }
+.opcao:disabled:not(.certa):not(.errada) { opacity: .6; }
+.opcao.certa, .opcao.certa:hover { background: var(--certa); color: var(--certa-texto); box-shadow: 0 2px 6px var(--sombra); opacity: 1; }
+.opcao.errada, .opcao.errada:hover { background: var(--errada); color: var(--errada-texto); box-shadow: 0 2px 6px var(--sombra); opacity: 1; }
+.opcao.certa .letra, .opcao.errada .letra { background: rgba(255, 255, 255, .92); color: #1C2833; }
+[data-modo="escuro"] .opcao.certa .letra, [data-modo="escuro"] .opcao.errada .letra { background: #1C2833; color: #FFFFFF; }
+
+.dica { width: 100%; min-height: 56px; font-size: 18px; }
+.caixa {
+  background: var(--cartao); border-radius: 10px; padding: 14px 16px; margin-top: 12px;
+  box-shadow: inset 4px 0 0 var(--destaque), 0 1px 3px var(--sombra);
+}
+.caixa .ref { font-weight: 700; color: var(--destaque); margin-bottom: 6px; font-size: 17px; }
+.verso { font-family: var(--fonte-texto); font-size: 19px; line-height: 1.5; }
+.nota { font-size: 15px; color: var(--suave); margin-top: 8px; }
+.aprendizado { box-shadow: inset 4px 0 0 var(--ouro), 0 1px 3px var(--sombra); }
+.resultado { margin-top: 4px; }
+.veredito { font-size: 21px; font-weight: 700; padding: 12px 14px; border-radius: 10px; }
+.veredito.ok { background: var(--certa-fundo); color: var(--texto); box-shadow: inset 4px 0 0 var(--certa); }
+.veredito.erro { background: var(--errada-fundo); color: var(--texto); box-shadow: inset 4px 0 0 var(--errada); }
+#btnProxima { margin-top: 18px; }
+
+/* ---------- Rodapé (visível em todas as telas) ---------- */
+.rodape {
+  background: var(--barra); color: var(--texto); text-align: center;
+  padding: 14px 16px; padding-bottom: max(14px, env(safe-area-inset-bottom));
+  font-size: 16px; line-height: 1.5; border-top: 3px solid var(--ouro);
+}
+.rodape p + p { margin-top: 6px; }
+
+/* ---------- Sobre ---------- */
+.fundo-dialogo {
+  position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, .55);
+  display: flex; align-items: center; justify-content: center; padding: 16px;
+}
+.dialogo {
+  background: var(--cartao); color: var(--texto); border-radius: 12px; width: 100%; max-width: 30rem;
+  max-height: calc(100vh - 32px); overflow: auto; padding: 20px; box-shadow: 0 8px 30px rgba(0, 0, 0, .4);
+  font-size: 17px;
+}
+.dialogo h2 { margin: 0 0 12px; font-size: 22px; color: var(--destaque); }
+.dialogo p, .dialogo ul { margin: 0 0 12px; }
+.dialogo ul { padding-left: 1.2em; }
+.edicao-sobre { font-weight: 700; }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+.acoes .botao { flex: 1 1 10rem; }
+
+/* ---------- Telas maiores (PC) ---------- */
+@media (min-width: 700px) {
+  body { font-size: 19px; }
+  .topo { padding-left: 16px; padding-right: 16px; }
+  .topo .marca { font-size: 20px; }
+  .modos { grid-template-columns: 1fr 1fr; }
+  .livros { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tela h1.pergunta { font-size: 26px; }
+}
+@media (min-width: 1000px) {
+  main { max-width: 56rem; }
+  .livros { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+  .botao:active, button:active, .modo:active { transform: none; }
+}

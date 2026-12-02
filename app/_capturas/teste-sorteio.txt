@@ -1,0 +1,28 @@
+OK    dados: 1338 perguntas no total (esperado 1338)
+OK    Geral: 200 sorteios, 1338 perguntas, 0 repetidas antes de acabar a volta
+OK    Geral: 0 volta(s) completa(s), todas com as 1338 perguntas
+OK    Geral: nenhuma pergunta saiu duas vezes seguidas
+OK    Geral (fecha e abre no meio): 200 sorteios, 1338 perguntas, 0 repetidas antes de acabar a volta
+OK    Geral (fecha e abre no meio): 0 volta(s) completa(s), todas com as 1338 perguntas
+OK    Geral (fecha e abre no meio): nenhuma pergunta saiu duas vezes seguidas
+OK    Geral (2 voltas inteiras): 2677 sorteios, 1338 perguntas, 0 repetidas antes de acabar a volta
+OK    Geral (2 voltas inteiras): 2 volta(s) completa(s), todas com as 1338 perguntas
+OK    Geral (2 voltas inteiras): nenhuma pergunta saiu duas vezes seguidas
+OK    Mateus: 200 sorteios, 30 perguntas, 0 repetidas antes de acabar a volta
+OK    Mateus: 6 volta(s) completa(s), todas com as 30 perguntas
+OK    Mateus: nenhuma pergunta saiu duas vezes seguidas
+OK    Mateus (fecha e abre no meio): 200 sorteios, 30 perguntas, 0 repetidas antes de acabar a volta
+OK    Mateus (fecha e abre no meio): 6 volta(s) completa(s), todas com as 30 perguntas
+OK    Mateus (fecha e abre no meio): nenhuma pergunta saiu duas vezes seguidas
+OK    Judas: 200 sorteios, 6 perguntas, 0 repetidas antes de acabar a volta
+OK    Judas: 33 volta(s) completa(s), todas com as 6 perguntas
+OK    Judas: nenhuma pergunta saiu duas vezes seguidas
+OK    Antigo Testamento: 200 sorteios, 884 perguntas, 0 repetidas antes de acabar a volta
+OK    Antigo Testamento: 0 volta(s) completa(s), todas com as 884 perguntas
+OK    Antigo Testamento: nenhuma pergunta saiu duas vezes seguidas
+OK    Novo Testamento: 200 sorteios, 454 perguntas, 0 repetidas antes de acabar a volta
+OK    Novo Testamento: 0 volta(s) completa(s), todas com as 454 perguntas
+OK    Novo Testamento: nenhuma pergunta saiu duas vezes seguidas
+OK    estado guardado inválido é trocado por uma fila nova
+OK    opções A/B/C: as 6 ordens possíveis aparecem em 600 embaralhamentos
+RESULTADO: PASSOU
