@@ -139,3 +139,20 @@ def dentro_do_trecho(ref_abrev, cap, v_ini, v_fim):
         if cap_atual == cap and a <= v_ini and v_fim <= b:
             return True
     return False
+
+
+# ---------------- Abreviaturas padrao (ordem dos 66 livros) ----------------
+ABREV = ("Gn Êx Lv Nm Dt Js Jz Rt 1Sm 2Sm 1Rs 2Rs 1Cr 2Cr Ed Ne Et Jó Sl Pv Ec Ct "
+         "Is Jr Lm Ez Dn Os Jl Am Ob Jn Mq Na Hc Sf Ag Zc Ml Mt Mc Lc Jo At Rm 1Co "
+         "2Co Gl Ef Fp Cl 1Ts 2Ts 1Tm 2Tm Tt Fm Hb Tg 1Pe 2Pe 1Jo 2Jo 3Jo Jd Ap").split()
+
+
+def ref_curta(ref):
+    """'Gênesis 1:31' -> 'Gn 1:31'."""
+    livros = list(numero_do_livro().keys())
+    m = re.match(r"^(.+) (\d+:\d+(?:-\d+)?)$", ref.strip())
+    return "%s %s" % (ABREV[livros.index(m.group(1))], m.group(2))
+
+
+def dica(ref):
+    return "Dica: leia " + ref_curta(ref)

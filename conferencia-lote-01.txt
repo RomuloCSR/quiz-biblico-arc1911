@@ -1,11 +1,11 @@
-CONFERENCIA - Quiz Biblico ARC-1911 - Lote 1
+CONFERENCIA - Quiz Biblico ARC-1911 - Lote 1 (estrutura: 3 respostas + dica)
 Fonte do texto: /mnt/c/Users/Shalom/Documents/Biblia-ARC1911-atualizada-txt
 
 (a) JSON valido: OK
 (a) itens: 100
-(e) perguntas distintas: 100
-(f) respostas por letra: A=27, B=27, C=29, D=17
-(f) proporcao de D: 17.0% (alvo ~16,7%, 1 em 6)
+(g) perguntas distintas: 100
+(h) perguntas de numero: 5 (max 5): L01-025, L01-027, L01-031, L01-050, L01-072
+(i) certa por letra: A=34, B=33, C=33
 
 Distribuicao: AT=55, NT=45, livros diferentes=55
    Gênesis            4
@@ -64,16 +64,27 @@ Distribuicao: AT=55, NT=45, livros diferentes=55
    1 João             1
    Apocalipse         1
 
-Info: palavras das perguntas que nao aparecem no texto ARC (vocabulario comum):
-   alimentou, alumia, apocalipse, assemelha, berço, colossenses, comparado, complete, contá, desprezasse, deuteronômio, diminuiu, eclesiastes, escura, esperasse, gênesis, jejuassem, marcar, números, obedecerem, padeira, pequenino, pescadora, quantia, regam, respeitou, serviriam, volto, êxodo
-
-AVISOS: 6
-   - L01-007: historia marcada com ⚠
-   - L01-009: historia marcada com ⚠
-   - L01-018: historia marcada com ⚠
-   - (d) L01-020: so 2 de 5 palavras da resposta no texto (Porque Saul era o ungido do Senhor)
-   - L01-034: historia marcada com ⚠
-   - L01-060: historia marcada com ⚠
+AVISOS: 20
+   - L01-007: historia com aviso ⚠ (pergunta segue o aviso): A travessia do Mar Vermelho
+   - L01-009: historia com aviso ⚠ (pergunta segue o aviso): As mãos levantadas de Moisés
+   - L01-018: historia com aviso ⚠ (pergunta segue o aviso): "Fala, Senhor, porque o teu servo ouve"
+   - (e) L01-019: errada 'Para a aparência' revisada a mao (o Senhor nao olha a aparencia nem a altura)
+   - (e) L01-019: errada 'Para a altura da estatura' revisada a mao (o Senhor nao olha a aparencia nem a altura)
+   - (d) L01-020: so 2 de 5 palavras da certa no texto (Porque Saul era o ungido do Senhor)
+   - L01-034: historia com aviso ⚠ (pergunta segue o aviso): Jó perde tudo e adora
+   - (e) L01-040: errada 'A palavra de dor' revisada a mao (a palavra de dor suscita a ira, nao desvia o furor)
+   - (e) L01-048: errada 'Os vestidos' revisada a mao (rasgai o coracao, e nao os vestidos)
+   - (e) L01-054: errada 'Por força' revisada a mao (nao por forca nem por violencia)
+   - (e) L01-054: errada 'Por violência' revisada a mao (nao por forca nem por violencia)
+   - L01-060: historia com aviso ⚠ (pergunta segue o aviso): As ovelhas e os bodes
+   - (e) L01-082: errada 'Com o mal' revisada a mao (nao te deixes vencer do mal)
+   - (e) L01-083: errada 'Invejosa' revisada a mao (a caridade nao e invejosa)
+   - (e) L01-084: errada 'Apolos' revisada a mao (Apolos regou; Deus deu o crescimento)
+   - (e) L01-085: errada 'Ao que dá com tristeza' revisada a mao (nao com tristeza, ou por necessidade)
+   - (e) L01-085: errada 'Ao que dá por necessidade' revisada a mao (nao com tristeza, ou por necessidade)
+   - (e) L01-089: errada 'Só nas da terra' revisada a mao (e nao nas que sao da terra)
+   - (e) L01-096: errada 'Pronto para falar e tardio para ouvir' revisada a mao (pronto para ouvir, tardio para falar e para se irar)
+   - (e) L01-096: errada 'Pronto para se irar' revisada a mao (pronto para ouvir, tardio para falar e para se irar)
 ERROS: 0
 
 RESULTADO: PASSOU

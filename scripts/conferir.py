@@ -4,12 +4,19 @@
 Rodar no WSL:  python3 scripts/conferir.py > conferencia-lote-01.txt
 Sai com codigo 0 se tudo passar, 1 se houver ERRO.
 
-(a) JSON valido e 100 itens          (b) 4 opcoes e D = 'Nenhuma das respostas acima'
-(c) 'texto' igual ao arquivo ARC      (d) palavra-chave da resposta A-C aparece no texto
-(e) nenhuma pergunta repetida         (f) proporcao de respostas D
-Extras: historia existe como linha estrela do livro; versiculo dentro do trecho
-da historia; 1 a 3 versiculos; nomes proprios grafados como na ARC;
-aprendizado ate 20 palavras; palavra proibida 'criança'; distribuicao por livro.
+(a) JSON valido e 100 itens
+(b) 3 opcoes (A, B, C), exatamente uma certa, sem 'Nenhuma das respostas acima'
+(c) 'texto' igual ao arquivo ARC, letra por letra (1 a 3 versiculos)
+(d) palavra-chave da resposta certa aparece no texto
+(e) nenhuma opcao errada parece certa (todas as palavras dela no texto = ERRO)
+(f) 'dica' existe e e 'Dica: leia <ref curta do versiculo>'
+(g) nenhuma pergunta repetida
+(h) no maximo 5 perguntas de numero
+(i) certa equilibrada entre A, B e C
+Extras: historia e linha estrela do livro; versiculo dentro do trecho dela;
+nomes proprios como na ARC; aprendizado ate 25 palavras e com convite 'Leia ...';
+palavra proibida 'criança' ausente; distribuicao por livro.
+As 100 opcoes erradas tambem foram revistas a mao (ver LEIA-ME).
 """
 import collections
 import json
@@ -24,11 +31,15 @@ import arc1911  # noqa: E402
 
 RAIZ = os.path.dirname(AQUI)
 ARQ = os.path.join(RAIZ, "perguntas", "lote-01.json")
-D = "Nenhuma das respostas acima"
-AT = set(list(arc1911.numero_do_livro().keys())[:39])
+LIVROS = list(arc1911.numero_do_livro().keys())
+AT = set(LIVROS[:39])
 LIMITE_10 = {"Gênesis", "Êxodo", "Mateus", "Marcos", "Lucas", "João", "Atos"}
 VAZIAS = set("""a o e as os de da do das dos em no na nos nas um uma para por com que se
 nao sem mas ao aos so seu sua seus suas lhe ele ela eles todo toda isso este esta""".split())
+NUMEROS = set("""dois duas tres quatro cinco seis sete oito nove dez onze doze treze vinte
+trinta quarenta cinquenta sessenta setenta cem mil""".split())
+CAMPOS = ["id", "livro", "historia", "pergunta", "opcoes", "correta", "dica",
+          "versiculo", "texto", "aprendizado"]
 
 erros, avisos = [], []
 
@@ -39,16 +50,43 @@ def sem_acento(s):
 
 
 def palavras(s):
-    return re.findall(r"[a-zà-ÿ]+", s.lower())
+    return re.findall(r"[a-z]+", sem_acento(s))
+
+
+def chaves(s):
+    return [w for w in palavras(s) if len(w) >= 3 and w not in VAZIAS]
+
+
+def de_numero(it):
+    p = sem_acento(it["pergunta"])
+    certa = it["opcoes"]["ABC".index(it["correta"])]
+    return (bool(re.search(r"\bquant[oa]s\b|\bquanto tempo\b|\bidade\b", p))
+            or bool(NUMEROS & set(palavras(certa))))
+
+
+# Revisadas a mao: a errada usa palavras do versiculo, mas o proprio versiculo
+# a NEGA ou a poe em contraste. Nao pode ser lida como certa.
+CONTRASTE = {
+    "1 Samuel 16:7": "o Senhor nao olha a aparencia nem a altura",
+    "Provérbios 15:1": "a palavra de dor suscita a ira, nao desvia o furor",
+    "Joel 2:13": "rasgai o coracao, e nao os vestidos",
+    "Zacarias 4:6": "nao por forca nem por violencia",
+    "Romanos 12:21": "nao te deixes vencer do mal",
+    "1 Coríntios 13:4": "a caridade nao e invejosa",
+    "1 Coríntios 3:6": "Apolos regou; Deus deu o crescimento",
+    "2 Coríntios 9:7": "nao com tristeza, ou por necessidade",
+    "Colossenses 3:1-2": "e nao nas que sao da terra",
+    "Colossenses 3:2": "e nao nas que sao da terra",
+    "Tiago 1:19": "pronto para ouvir, tardio para falar e para se irar",
+}
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    print("CONFERENCIA - Quiz Biblico ARC-1911 - Lote 1")
+    print("CONFERENCIA - Quiz Biblico ARC-1911 - Lote 1 (estrutura: 3 respostas + dica)")
     print("Fonte do texto:", arc1911.PASTA_ARC)
     print()
 
-    # (a)
     try:
         with open(ARQ, encoding="utf-8") as f:
             itens = json.load(f)
@@ -60,52 +98,75 @@ def main():
         erros.append("(a) esperado 100 itens, achado %d" % len(itens))
     print("(a) itens:", len(itens))
 
-    vocab = set()
-    vocab_maius = set()
+    vocab, vocab_maius = set(), set(LIVROS) | {w for l in LIVROS for w in l.split()}
     for t in arc1911.carregar().values():
         for w in re.findall(r"[A-Za-zÀ-ÿ]+", t):
             vocab.add(w.lower())
             if w[0].isupper():
                 vocab_maius.add(w)
-    for livro in arc1911.numero_do_livro():
-        for w in livro.split():
-            vocab_maius.add(w)
 
-    campos = ["id", "livro", "historia", "pergunta", "opcoes", "correta",
-              "versiculo", "texto", "aprendizado"]
     perguntas = collections.Counter()
     letras = collections.Counter()
     por_livro = collections.Counter()
-    fora_vocab = collections.Counter()
+    numero = []
 
     for it in itens:
         i = it.get("id", "?")
-        for c in campos:
-            if c not in it:
-                erros.append("%s: falta o campo %s" % (i, c))
-        if any(c not in it for c in campos):
+        faltam = [c for c in CAMPOS if c not in it]
+        if faltam:
+            erros.append("%s: faltam campos %s" % (i, faltam))
             continue
         op = it["opcoes"]
         # (b)
-        if len(op) != 4 or op[3] != D:
-            erros.append("(b) %s: precisa de 4 opcoes e D = '%s'" % (i, D))
-        if len(set(op)) != len(op):
+        if len(op) != 3:
+            erros.append("(b) %s: precisa de 3 opcoes" % i)
+            continue
+        if len(set(op)) != 3:
             erros.append("(b) %s: opcoes repetidas" % i)
-        if it["correta"] not in "ABCD" or len(it["correta"]) != 1:
-            erros.append("(b) %s: campo correta invalido" % i)
+        if it["correta"] not in ("A", "B", "C"):
+            erros.append("(b) %s: correta deve ser A, B ou C" % i)
+            continue
+        if any("nenhuma das respostas" in sem_acento(o) for o in op):
+            erros.append("(b) %s: ainda tem 'Nenhuma das respostas acima'" % i)
         letras[it["correta"]] += 1
         por_livro[it["livro"]] += 1
         # (c)
         try:
-            vs = arc1911.versiculos(it["versiculo"])
             oficial = arc1911.texto(it["versiculo"])
-            if it["texto"] != oficial:
-                erros.append("(c) %s: texto DIFERENTE do ARC em %s" % (i, it["versiculo"]))
-            if not it["versiculo"].startswith(it["livro"] + " "):
-                erros.append("(c) %s: versiculo nao e do livro %s" % (i, it["livro"]))
         except Exception as e:  # noqa
             erros.append("(c) %s: %s" % (i, e))
             continue
+        if it["texto"] != oficial:
+            erros.append("(c) %s: texto DIFERENTE do ARC em %s" % (i, it["versiculo"]))
+        if not it["versiculo"].startswith(it["livro"] + " "):
+            erros.append("(c) %s: versiculo nao e do livro %s" % (i, it["livro"]))
+        # (f)
+        if it["dica"] != arc1911.dica(it["versiculo"]):
+            erros.append("(f) %s: dica '%s' nao bate com %s" % (i, it["dica"], it["versiculo"]))
+        # (d) e (e)
+        texto_n = set(palavras(it["texto"]))
+        certa = op["ABC".index(it["correta"])]
+        ck = chaves(certa)
+        achou = [w for w in ck if w in texto_n]
+        if not achou:
+            erros.append("(d) %s: nenhuma palavra-chave de '%s' no texto" % (i, certa))
+        elif len(achou) * 2 < len(ck):
+            avisos.append("(d) %s: so %d de %d palavras da certa no texto (%s)" % (i, len(achou), len(ck), certa))
+        for k, o in enumerate(op):
+            if "ABC"[k] == it["correta"]:
+                continue
+            ek = chaves(o)
+            if ek and all(w in texto_n for w in ek):
+                if it["versiculo"] in CONTRASTE:
+                    avisos.append("(e) %s: errada '%s' revisada a mao (%s)"
+                                  % (i, o, CONTRASTE[it["versiculo"]]))
+                    continue
+                erros.append("(e) %s: a errada '%s' tem todas as palavras no texto; pode parecer certa" % (i, o))
+        # (g)
+        perguntas[sem_acento(it["pergunta"]).strip(" ?.")] += 1
+        # (h)
+        if de_numero(it):
+            numero.append(i)
         # historia estrela e trecho
         est = arc1911.estrelas(it["livro"])
         if it["historia"] not in est:
@@ -116,59 +177,39 @@ def main():
             cap, a, b = int(m.group(1)), int(m.group(2)), int(m.group(3) or m.group(2))
             if not arc1911.dentro_do_trecho(ref_h, cap, a, b):
                 erros.append("%s: %s fora do trecho da historia (%s)" % (i, it["versiculo"], ref_h))
-            if re.search(r"pesad|[Ee]vitar especular|dif[ií]cil interpreta", linha_h):
-                avisos.append("%s: a linha da historia tem aviso; conferir: %s" % (i, it["historia"]))
             if "⚠" in linha_h:
-                avisos.append("%s: historia marcada com ⚠" % i)
-        # (d)
-        if it["correta"] in "ABC":
-            resp = op["ABC".index(it["correta"])]
-            texto_n = set(palavras(sem_acento(it["texto"])))
-            chaves = [w for w in palavras(sem_acento(resp)) if len(w) >= 3 and w not in VAZIAS]
-            achou = [w for w in chaves if w in texto_n]
-            if not achou:
-                erros.append("(d) %s: nenhuma palavra-chave de '%s' no texto" % (i, resp))
-            elif len(achou) * 2 < len(chaves):
-                avisos.append("(d) %s: so %d de %d palavras da resposta no texto (%s)"
-                              % (i, len(achou), len(chaves), resp))
-        # (e)
-        perguntas[sem_acento(it["pergunta"]).strip(" ?.")] += 1
-        # nomes proprios e vocabulario
-        for campo in [it["pergunta"], it["aprendizado"]] + op[:3]:
+                avisos.append("%s: historia com aviso ⚠ (pergunta segue o aviso): %s" % (i, it["historia"]))
+        # nomes proprios como na ARC
+        for campo in [it["pergunta"], it["aprendizado"]] + op:
             for k, w in enumerate(re.findall(r"[A-Za-zÀ-ÿ]+", campo)):
-                inicio_de_frase = k == 0 or re.search(r"[.:?!]\s+" + re.escape(w), campo)
-                if (w[0].isupper() and not inicio_de_frase
-                        and w.lower() not in vocab and w not in vocab_maius):
-                    erros.append("%s: nome/palavra '%s' nao existe na ARC" % (i, w))
-                elif w.lower() not in vocab and len(w) > 2:
-                    fora_vocab[w.lower()] += 1
-        # aprendizado (a frase de convite 'Leia ...' conta junto)
+                inicio = k == 0 or re.search(r"[.:?!]\s+" + re.escape(w), campo)
+                if w[0].isupper() and not inicio and w.lower() not in vocab and w not in vocab_maius:
+                    erros.append("%s: nome '%s' nao existe na ARC" % (i, w))
+        # aprendizado
         n_pal = len(it["aprendizado"].split())
-        if n_pal > 20:
-            erros.append("%s: aprendizado com %d palavras (max 20)" % (i, n_pal))
-        if "Leia " not in it["aprendizado"]:
-            erros.append("%s: aprendizado sem convite 'Leia ...'" % i)
-        if re.search(r"crian[cç]a", json.dumps(it, ensure_ascii=False), re.I):
-            erros.append("%s: contem a palavra proibida 'criança'" % i)
+        if n_pal > 25:
+            erros.append("%s: aprendizado com %d palavras (max 25)" % (i, n_pal))
+        if not it["aprendizado"].startswith("Leia " + it["livro"] + " "):
+            erros.append("%s: aprendizado deve convidar 'Leia %s ...'" % (i, it["livro"]))
 
-    # (e)
     for p, n in perguntas.items():
         if n > 1:
-            erros.append("(e) pergunta repetida %dx: %s" % (n, p))
-    print("(e) perguntas distintas:", len(perguntas))
+            erros.append("(g) pergunta repetida %dx: %s" % (n, p))
+    print("(g) perguntas distintas:", len(perguntas))
 
-    # (f)
-    tot = sum(letras.values()) or 1
-    print("(f) respostas por letra: " + ", ".join("%s=%d" % (l, letras[l]) for l in "ABCD"))
-    print("(f) proporcao de D: %.1f%% (alvo ~16,7%%, 1 em 6)" % (100.0 * letras["D"] / tot))
-    if not (12 <= letras["D"] <= 22):
-        erros.append("(f) proporcao de D fora de 12 a 22 por 100")
+    print("(h) perguntas de numero: %d (max 5): %s" % (len(numero), ", ".join(numero)))
+    if len(numero) > 5:
+        erros.append("(h) mais de 5 perguntas de numero")
 
-    # distribuicao
+    print("(i) certa por letra: " + ", ".join("%s=%d" % (l, letras[l]) for l in "ABC"))
+    if letras and max(letras.values()) - min(letras[l] for l in "ABC") > 3:
+        erros.append("(i) certa desequilibrada entre A, B e C")
+
+    tot = sum(por_livro.values())
     n_at = sum(n for l, n in por_livro.items() if l in AT)
     print()
     print("Distribuicao: AT=%d, NT=%d, livros diferentes=%d" % (n_at, tot - n_at, len(por_livro)))
-    for l in arc1911.numero_do_livro():
+    for l in LIVROS:
         if por_livro[l]:
             print("   %-18s %d" % (l, por_livro[l]))
     if len(por_livro) < 40:
@@ -177,19 +218,14 @@ def main():
         if por_livro[l] > 10:
             erros.append("%s passa de 10 perguntas" % l)
 
-    # outros arquivos
-    for nome in ["LEIA-ME.md", os.path.join("perguntas", "lote-01.md")]:
+    for nome in ["LEIA-ME.md", os.path.join("perguntas", "lote-01.md"), os.path.join("perguntas", "lote-01.json")]:
         p = os.path.join(RAIZ, nome)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 if re.search(r"crian[cç]a", f.read(), re.I):
-                    erros.append("%s contem a palavra proibida 'criança'" % nome)
+                    erros.append("%s contem a palavra proibida" % nome)
 
     print()
-    if fora_vocab:
-        print("Info: palavras das perguntas que nao aparecem no texto ARC (vocabulario comum):")
-        print("   " + ", ".join(sorted(fora_vocab)))
-        print()
     print("AVISOS: %d" % len(avisos))
     for a in avisos:
         print("   - " + a)
