@@ -15,8 +15,20 @@
   var CHAVE = "quiz-arc1911-progresso-v1";
   var CHAVE_TEMA = "quiz-arc1911-tema";
   var CHAVE_COR = "quiz-arc1911-cor";
+  /* Link de download do "Indicar o app". O repositório ainda não existe: troque aqui quando existir. */
+  var LINK_DOWNLOAD = "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest";
 
   function $(id) { return document.getElementById(id); }
+
+  /* Foco visível só para quem usa teclado: no toque ou no mouse a moldura não aparece
+     (o foco continua indo para o lugar certo, para leitores de tela). */
+  var raiz = document.documentElement;
+  function marcarToque() { raiz.classList.add("toque"); }
+  document.addEventListener("pointerdown", marcarToque, true);
+  document.addEventListener("touchstart", marcarToque, true);
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Tab" || ev.key.indexOf("Arrow") === 0 || ev.key === "Enter" || ev.key === " ") raiz.classList.remove("toque");
+  }, true);
 
   /* ---------- Parâmetros de captura ---------- */
   var params = {};
@@ -25,7 +37,7 @@
     var kv = par.split("=");
     params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
   });
-  var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.sobre);
+  var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.sobre || params.fim || params.indicar);
 
   /* ---------- Armazenamento (com reserva em memória) ---------- */
   var memoria = {};
@@ -96,25 +108,75 @@
   });
 
   /* ---------- Telas ---------- */
-  var telas = ["telaInicio", "telaLivros", "telaQuiz"];
+  var telas = ["telaInicio", "telaLivros", "telaQuiz", "telaFim"];
   function mostrar(id, onde) {
     telas.forEach(function (t) { $(t).hidden = (t !== id); });
     $("onde").textContent = onde;
+    if (id !== "telaQuiz") $("barraProxima").hidden = true;
     window.scrollTo(0, 0);
+  }
+
+  /* ---------- Números dos versículos ----------
+     Quando o texto tem mais de um versículo (ex.: "Gênesis 13:8-9"), o número de cada um
+     ("8 E disse... 9 Não está...") vira um número pequeno, sobrescrito, na cor do tema.
+     Só os números esperados pela referência, na ordem, são marcados; o texto não muda. */
+  function numerosDaRef(ref) {
+    var m = /:([\d,\s\-–]+)\s*$/.exec(ref || "");
+    if (!m) return [];
+    var lista = [];
+    m[1].split(",").forEach(function (parte) {
+      var ab = parte.split(/[-–]/);
+      var a = parseInt(ab[0], 10), b = parseInt(ab[ab.length - 1], 10);
+      if (isNaN(a)) return;
+      if (isNaN(b) || b < a || b - a > 60) b = a;
+      for (var n = a; n <= b; n++) lista.push(n);
+    });
+    return lista;
+  }
+  function montarVersos(el, texto, ref) {
+    el.innerHTML = "";
+    var nums = numerosDaRef(ref);
+    if (nums.length < 2) { el.textContent = texto; return; }
+    var pos = 0, partes = [];
+    nums.forEach(function (n) {
+      var re = new RegExp("(^|\\s)(" + n + ")\\s", "g");
+      re.lastIndex = pos;
+      var achou = re.exec(texto);
+      if (!achou) return;
+      var ini = achou.index + achou[1].length;
+      partes.push({ ini: ini, fim: re.lastIndex, n: n });
+      pos = re.lastIndex;
+    });
+    if (partes.length < 2) { el.textContent = texto; return; }
+    var cursor = 0;
+    partes.forEach(function (p) {
+      if (p.ini > cursor) el.appendChild(document.createTextNode(texto.slice(cursor, p.ini)));
+      var sup = document.createElement("sup");
+      sup.className = "vn";
+      sup.textContent = String(p.n);
+      el.appendChild(sup);
+      cursor = p.fim;
+    });
+    el.appendChild(document.createTextNode(texto.slice(cursor)));
   }
 
   /* ---------- Quiz ---------- */
   var modoAtual = null;
   var sorteio = null;
-  var rodada = { acertos: 0, respondidas: 0 };
   var perguntaAtual = null;
   var respondida = false;
 
   function abrirModo(m) {
     if (!modos[m]) { location.hash = "#inicio"; return; }
-    if (m !== modoAtual) rodada = { acertos: 0, respondidas: 0 };
     modoAtual = m;
     sorteio = new S.Sorteio(modos[m], progresso[m]);
+    if (params.fim) {
+      /* só capturas: finge que a volta acabou com esse número de acertos */
+      sorteio.estado.pos = sorteio.estado.ordem.length;
+      sorteio.estado.aberta = false;
+      sorteio.estado.acertos = Math.min(parseInt(params.fim, 10) || 0, sorteio.estado.ordem.length);
+    }
+    if (sorteio.acabou() && !params.q) { mostrarFim(); return; }
     mostrar("telaQuiz", "Sabedoria e Conhecimento");
     var id;
     if (sorteio.estado.aberta && sorteio.atual()) {
@@ -189,13 +251,43 @@
     $("btnDica").setAttribute("aria-expanded", "false");
     $("caixaDica").hidden = true;
     $("dicaRef").textContent = q.versiculo;
-    $("dicaTexto").textContent = q.texto;
+    montarVersos($("dicaTexto"), q.texto, q.versiculo);
     $("resultado").hidden = true;
+    $("barraProxima").hidden = true;
   }
 
   function atualizarPlacar() {
-    $("placar").textContent = "Acertos: " + rodada.acertos + " de " + rodada.respondidas;
+    $("placar").textContent = "Acertos: " + milhar(sorteio.estado.acertos) + " de " + milhar(sorteio.respondidas());
   }
+
+  /* ---------- Placar final ---------- */
+  function mostrarFim() {
+    var e = sorteio.estado;
+    var nome = nomeModo(modoAtual);
+    var livro = modoAtual.indexOf("livro-") === 0;
+    mostrar("telaFim", "Sabedoria e Conhecimento");
+    $("fimModo").textContent = nome;
+    $("fimAcertos").textContent = milhar(e.acertos);
+    $("fimTotal").textContent = milhar(e.ordem.length);
+    $("fimFrase").textContent = nome + ": você acertou " + milhar(e.acertos) + " de " + milhar(e.ordem.length) + ".";
+    var parte = e.ordem.length ? e.acertos / e.ordem.length : 0;
+    $("fimMsg").textContent = parte >= 0.9 ? "Excelente! Continue lendo a Bíblia." :
+      parte >= 0.6 ? "Muito bem! A leitura faz crescer no conhecimento." :
+      "Bom começo! Leia os versículos das dicas e jogue de novo.";
+    var outro = $("btnOutro");
+    if (livro) { outro.textContent = "Escolher outro livro"; outro.href = "#livros"; }
+    else { outro.textContent = "Voltar ao início"; outro.href = "#inicio"; }
+    $("fimTitulo").focus();
+  }
+
+  $("btnDeNovo").addEventListener("click", function () {
+    params.q = params.resp = params.dica = params.fim = "";
+    var id = sorteio.proximo(); /* a volta acabou: embaralha de novo e zera o placar */
+    guardar();
+    mostrar("telaQuiz", "Sabedoria e Conhecimento");
+    desenharPergunta(id);
+    $("pergunta").focus();
+  });
 
   function alternarDica() {
     var cx = $("caixaDica");
@@ -225,27 +317,29 @@
         b.lastChild.textContent = "✗";
       }
     }
-    rodada.respondidas += 1;
-    if (acertou) rodada.acertos += 1;
-    atualizarPlacar();
     sorteio.estado.aberta = false;
+    if (acertou) sorteio.estado.acertos += 1;
+    atualizarPlacar();
     guardar();
 
     var v = $("veredito");
     v.className = "veredito " + (acertou ? "ok" : "erro");
     v.textContent = acertou ? "✓ Muito bem! Resposta certa." : "✗ Não foi dessa vez. A resposta certa é a letra " + letraCerta + ".";
     $("respRef").textContent = "\uD83D\uDCD6 " + q.versiculo;
-    $("respTexto").textContent = q.texto;
+    montarVersos($("respTexto"), q.texto, q.versiculo);
     $("respAprendizado").textContent = q.aprendizado;
     $("btnDica").hidden = true;
     $("caixaDica").hidden = true;
     $("resultado").hidden = false;
-    if (focar) v.focus();
+    $("btnProxima").innerHTML = sorteio.acabou() ? "Ver resultado &#8250;" : "Próxima pergunta &#8250;";
+    $("barraProxima").hidden = false;
+    if (focar) v.focus({ preventScroll: true });
   }
 
   $("btnDica").addEventListener("click", alternarDica);
   $("btnProxima").addEventListener("click", function () {
     params.q = params.resp = params.dica = "";
+    if (sorteio.acabou()) { mostrarFim(); return; }
     var id = sorteio.proximo();
     guardar();
     desenharPergunta(id);
@@ -278,10 +372,13 @@
   });
 
   /* ---------- Modo claro/escuro ---------- */
+  var LUA = '<svg class="simbolo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.6 14.9A8.8 8.8 0 0 1 9.1 3.4a9 9 0 1 0 11.5 11.5Z"/></svg>';
+  var SOL = '<svg class="simbolo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/>' +
+    '<path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></svg>';
   function rotuloTema() {
     var escuro = document.documentElement.getAttribute("data-modo") === "escuro";
     var b = $("btnTema");
-    b.innerHTML = escuro ? "&#9728;" : "&#9789;";
+    b.innerHTML = escuro ? SOL : LUA;
     b.setAttribute("aria-label", escuro ? "Modo claro" : "Modo escuro");
   }
   $("btnTema").addEventListener("click", function () {
@@ -326,6 +423,62 @@
     if ((ev.key === "Escape" || ev.key === "Esc") && !$("sobre").hidden) fecharSobre();
   });
   if (params.sobre) abrirSobre();
+
+  /* ---------- Indicar o app ----------
+     No APK: ponte QuizApp.compartilhar (abre o compartilhar do Android: WhatsApp, Telegram, e-mail).
+     Navegador com navigator.share (celular): compartilhar do sistema.
+     PC: copia o texto e avisa "Copiado". */
+  function textoIndicar() {
+    return "Quiz Bíblico - Passatempo Bíblico\n" +
+      "Sabedoria e Conhecimento com " + milhar(D.total) + " perguntas dos 66 livros.\n" +
+      "Base: Bíblia Almeida ARC-1911 · Ver. 11/26\n" +
+      "Grátis, sem anúncios e funciona sem internet.\n\n" +
+      "Baixe aqui: " + LINK_DOWNLOAD + "\n" +
+      "Android: baixe o arquivo .apk e toque para instalar.\n\n" +
+      "Doação espontânea para a obra via PIX: 21980934118";
+  }
+  var tempoAviso = null;
+  function avisar(msg) {
+    var a = $("aviso-copiado");
+    a.textContent = msg;
+    a.hidden = false;
+    clearTimeout(tempoAviso);
+    tempoAviso = setTimeout(function () { a.hidden = true; }, 2600);
+  }
+  function copiarTexto(t) {
+    function reserva() {
+      var area = document.createElement("textarea");
+      area.value = t;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed"; area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      avisar(ok ? "Copiado! Cole no WhatsApp, e-mail ou onde quiser." : "Não deu para copiar.");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () {
+        avisar("Copiado! Cole no WhatsApp, e-mail ou onde quiser.");
+      }, reserva);
+    } else {
+      reserva();
+    }
+  }
+  function indicar() {
+    var t = textoIndicar();
+    if (window.QuizApp && window.QuizApp.compartilhar) { window.QuizApp.compartilhar(t); return; }
+    if (navigator.share && /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) {
+      navigator.share({ title: "Quiz Bíblico", text: t }).catch(function () { /* cancelado */ });
+      return;
+    }
+    copiarTexto(t);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".js-indicar"), function (b) {
+    b.addEventListener("click", indicar);
+  });
+  if (params.indicar) avisar("Copiado! Cole no WhatsApp, e-mail ou onde quiser.");
 
   rota();
 })();

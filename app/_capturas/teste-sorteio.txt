@@ -25,4 +25,20 @@ OK    Novo Testamento: 0 volta(s) completa(s), todas com as 454 perguntas
 OK    Novo Testamento: nenhuma pergunta saiu duas vezes seguidas
 OK    estado guardado inválido é trocado por uma fila nova
 OK    opções A/B/C: as 6 ordens possíveis aparecem em 600 embaralhamentos
+OK    placar: a volta acaba depois da última resposta
+OK    placar: acertos guardados ao fechar e abrir
+OK    placar: ao jogar de novo, o placar zera
+OK    tela: botão Próxima aparece fixo depois de responder (1)
+OK    tela: botão Próxima aparece fixo depois de responder (2)
+OK    tela: botão Próxima aparece fixo depois de responder (3)
+OK    tela: botão Próxima aparece fixo depois de responder (4)
+OK    tela: botão Próxima aparece fixo depois de responder (5)
+OK    tela: na última pergunta o botão diz Ver resultado
+OK    tela: botão Próxima aparece fixo depois de responder (6)
+OK    tela: placar final aparece quando acabam as perguntas
+OK    tela: placar final diz "Judas: você acertou 5 de 6."
+OK    tela: botão Escolher outro livro
+OK    tela: Jogar de novo recomeça com placar zerado
+OK    versículos: Gênesis 13:8-9 mostra os números 8 e 9 sobrescritos (8,9)
+OK    versículos: o texto do versículo continua o mesmo (só o número virou sobrescrito)
 RESULTADO: PASSOU

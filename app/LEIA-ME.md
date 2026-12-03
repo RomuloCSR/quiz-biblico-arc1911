@@ -82,3 +82,15 @@ powershell -ExecutionPolicy Bypass -File C:\Users\Shalom\Documents\Quiz-Biblia-A
    público próprio para apontar para ele?
 5. **Placar**: conta só a rodada (zera ao voltar ao Início). Quer também um total guardado
    (ex.: "Mateus: 25 de 30 certas")?
+
+## Versão 0.2 (02/12/2026)
+
+- **Link do Indicar o app**: fica na constante `LINK_DOWNLOAD` no começo de `app\ui\js\quiz.js`.
+  Hoje aponta para https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest, que **ainda não existe**.
+  Troque ali quando o repositório for criado.
+- **Ícone**: desenho em `app\ui\icone.svg` (também é o favicon). O Android usa o vetor
+  `app\android\app\src\main\res\drawable\ic_quiz_frente.xml` (adaptive icon) e os PNG gerados por
+  `app\ferramentas\gerar-icones.ps1`.
+- **Placar final** ao acabar as perguntas do modo, **Próxima** fixo na base, números dos versículos
+  sobrescritos, foco sem moldura no toque, símbolos do topo maiores.
+- **APK de teste**: `wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh`

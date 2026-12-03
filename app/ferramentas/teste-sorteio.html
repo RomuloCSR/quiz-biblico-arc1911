@@ -54,8 +54,64 @@
   var perm = {};
   for (var k = 0; k < 600; k++) perm[S.embaralhar([0, 1, 2]).join("")] = 1;
   ok(Object.keys(perm).length === 6, "opções A/B/C: as 6 ordens possíveis aparecem em 600 embaralhamentos");
-  linhas.push(falhas === 0 ? "RESULTADO: PASSOU" : "RESULTADO: FALHOU (" + falhas + ")");
-  document.getElementById("r").textContent = linhas.join("\n");
-  document.title = falhas === 0 ? "PASSOU" : "FALHOU";
+  /* placar da volta: acertos zera ao embaralhar de novo e sobrevive a fechar e abrir */
+  var sp = new S.Sorteio(judas);
+  for (var z = 0; z < judas.length; z++) { sp.proximo(); sp.estado.aberta = false; sp.estado.acertos += 1; }
+  ok(sp.acabou() && sp.respondidas() === judas.length, "placar: a volta acaba depois da última resposta");
+  var sp2 = new S.Sorteio(judas, JSON.parse(JSON.stringify(sp.estado)));
+  ok(sp2.acabou() && sp2.estado.acertos === judas.length, "placar: acertos guardados ao fechar e abrir");
+  sp2.proximo();
+  ok(sp2.estado.acertos === 0 && sp2.estado.pos === 1, "placar: ao jogar de novo, o placar zera");
+
+  /* Fluxo na tela de verdade (iframe): Judas, 6 perguntas, acerta 5 e erra 1,
+     confere o placar final "Judas: você acertou 5 de 6." e os números dos versículos. */
+  function fim() {
+    linhas.push(falhas === 0 ? "RESULTADO: PASSOU" : "RESULTADO: FALHOU (" + falhas + ")");
+    document.getElementById("r").textContent = linhas.join("\n");
+    document.title = falhas === 0 ? "PASSOU" : "FALHOU";
+  }
+  var fr = document.createElement("iframe");
+  fr.style.width = "412px"; fr.style.height = "915px";
+  fr.src = "../ui/index.html?tema=claro#quiz/livro-65";
+  fr.onload = function () {
+    try {
+      var w = fr.contentWindow, d = w.document;
+      for (var k = 0; k < 6; k++) {
+        var q = null, txt = d.getElementById("pergunta").textContent;
+        D.livros[64].perguntas.forEach(function (p) { if (p.pergunta === txt) q = p; });
+        var certa = ["A", "B", "C"].indexOf(q.correta);
+        var alvo = k === 2 ? (certa + 1) % 3 : certa;
+        var bts = d.getElementById("opcoes").children;
+        for (var b = 0; b < bts.length; b++) if (+bts[b].getAttribute("data-original") === alvo) bts[b].click();
+        if (k === 5) ok(d.getElementById("btnProxima").textContent.indexOf("Ver resultado") === 0, "tela: na última pergunta o botão diz Ver resultado");
+        ok(!d.getElementById("barraProxima").hidden, "tela: botão Próxima aparece fixo depois de responder (" + (k + 1) + ")");
+        d.getElementById("btnProxima").click();
+      }
+      ok(!d.getElementById("telaFim").hidden, "tela: placar final aparece quando acabam as perguntas");
+      var frase = d.getElementById("fimFrase").textContent;
+      ok(frase === "Judas: você acertou 5 de 6.", "tela: placar final diz \"" + frase + "\"");
+      ok(d.getElementById("btnOutro").textContent === "Escolher outro livro", "tela: botão Escolher outro livro");
+      d.getElementById("btnDeNovo").click();
+      ok(!d.getElementById("telaQuiz").hidden && d.getElementById("placar").textContent === "Acertos: 0 de 0", "tela: Jogar de novo recomeça com placar zerado");
+      /* números dos versículos: Gênesis 13:8-9 (GEN-010) */
+      fr.onload = function () {
+        try {
+          var sups = fr.contentWindow.document.querySelectorAll("#respTexto sup.vn");
+          var ns = Array.prototype.map.call(sups, function (s) { return s.textContent; }).join(",");
+          ok(ns === "8,9", "versículos: Gênesis 13:8-9 mostra os números 8 e 9 sobrescritos (" + ns + ")");
+          var txt = fr.contentWindow.document.getElementById("respTexto").textContent;
+          var orig = null;
+          D.livros[0].perguntas.forEach(function (p) { if (p.id === "GEN-010") orig = p.texto; });
+          ok(txt === orig.replace(/(^|\s)(8|9)\s/g, "$1$2"), "versículos: o texto do versículo continua o mesmo (só o número virou sobrescrito)");
+        } catch (e) { ok(false, "versículos: erro: " + e.message); }
+        fim();
+      };
+      fr.src = "../ui/index.html?tema=claro&q=GEN-010&resp=certa#quiz/geral";
+    } catch (e) {
+      ok(false, "tela: erro no fluxo: " + e.message);
+      fim();
+    }
+  };
+  document.body.appendChild(fr);
 })();
 </script></body></html>

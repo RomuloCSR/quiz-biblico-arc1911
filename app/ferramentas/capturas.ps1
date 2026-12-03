@@ -38,6 +38,10 @@ $telas = [ordered]@{
   '14-pergunta-verde'    = '?tema=claro&cor=verde&q=MAT-002#quiz/livro-40'
   '15-errada-azul-escuro' = '?tema=escuro&cor=azul&q=GEN-001&resp=errada#quiz/geral'
   '16-certa-vinho'       = '?tema=claro&cor=vinho&q=REV-001&resp=certa#quiz/livro-66'
+  '17-placar-final-livro' = '?tema=claro&fim=24#quiz/livro-40'
+  '18-placar-final-geral-escuro' = '?tema=escuro&fim=1100#quiz/geral'
+  '19-indicar-copiado'   = '?tema=claro&indicar=1#inicio'
+  '20-versiculos-numeros' = '?tema=claro&q=GEN-010&resp=certa#quiz/geral'
 }
 # Uma captura de cada paleta (Padrão, Azul, Vinho, Verde), claro e escuro, na tela inicial.
 foreach ($cor in 'padrao','azul','vinho','verde') {
@@ -52,7 +56,7 @@ foreach ($t in $telas.Keys) {
 $teste = 'file:///' + ((Join-Path $PSScriptRoot 'teste-sorteio.html') -replace '\\', '/')
 $domArq = Join-Path $env:TEMP 'quiz-arc1911-teste-dom.txt'
 Start-Process -FilePath $edge -Wait -NoNewWindow -RedirectStandardOutput $domArq -ArgumentList `
-  '--headless', '--disable-gpu', "--user-data-dir=`"$perfil-teste`"", '--virtual-time-budget=5000', '--dump-dom', $teste
+  '--headless', '--disable-gpu', '--allow-file-access-from-files', "--user-data-dir=`"$perfil-teste`"", '--virtual-time-budget=8000', '--dump-dom', $teste
 $texto = [IO.File]::ReadAllText($domArq, [Text.Encoding]::UTF8)
 if ($texto -match '(?s)<pre id="r">(.*?)</pre>') { $res = $Matches[1] } else { $res = 'FALHOU: sem resultado' }
 $res = $res -replace '&lt;','<' -replace '&gt;','>' -replace '&amp;','&'

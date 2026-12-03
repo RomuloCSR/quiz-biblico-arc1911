@@ -6,6 +6,7 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
@@ -34,6 +35,9 @@ class MainActivity : Activity() {
             setSupportZoom(false)
         }
         web.setBackgroundColor(0xFFFAF8F5.toInt())
+        // Ponte para o botão "Indicar o app": o WebView não tem navigator.share,
+        // então a tela chama QuizApp.compartilhar(texto) e abre o compartilhar do Android.
+        web.addJavascriptInterface(Ponte(), "QuizApp")
 
         web.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
@@ -48,6 +52,24 @@ class MainActivity : Activity() {
             web.restoreState(savedInstanceState)
         } else {
             web.loadUrl("file:///android_asset/ui/index.html")
+        }
+    }
+
+    inner class Ponte {
+        @JavascriptInterface
+        fun compartilhar(texto: String) {
+            runOnUiThread {
+                val envio = Intent(Intent.ACTION_SEND).apply {
+                    type = "text/plain"
+                    putExtra(Intent.EXTRA_SUBJECT, "Quiz Bíblico - Passatempo Bíblico")
+                    putExtra(Intent.EXTRA_TEXT, texto)
+                }
+                try {
+                    startActivity(Intent.createChooser(envio, "Indicar o app"))
+                } catch (e: ActivityNotFoundException) {
+                    // Nenhum app para compartilhar: não faz nada.
+                }
+            }
         }
     }
 

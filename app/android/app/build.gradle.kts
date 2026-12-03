@@ -21,8 +21,8 @@ android {
         applicationId = "com.romulocsr.quizbiblico"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1-teste"
+        versionCode = 2
+        versionName = "0.2-teste"
     }
 
     buildTypes {

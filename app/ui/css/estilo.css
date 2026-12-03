@@ -49,6 +49,10 @@ p { margin: 0; }
 h1, h2 { line-height: 1.25; }
 :focus { outline: none; }
 :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+/* 0.2: a moldura do foco aparece só para quem usa teclado. No toque/mouse (classe .toque,
+   posta pelo quiz.js) e nos alvos de foco do programa (tabindex -1: veredito, pergunta, títulos)
+   não aparece moldura; o foco continua indo para o lugar certo (leitores de tela). */
+.toque :focus-visible, [tabindex="-1"]:focus, [tabindex="-1"]:focus-visible { outline: none; }
 .topo :focus-visible { outline-color: var(--ouro); }
 
 .pular {
@@ -95,6 +99,11 @@ h1, h2 { line-height: 1.25; }
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
 }
 [data-cor="azul"] .topo .icone:hover, [data-cor="vinho"] .topo .icone:hover, [data-cor="verde"] .topo .icone:hover { background: rgba(255, 255, 255, 0.28); }
+/* 0.2: os 4 símbolos do topo com o mesmo peso visual: casa, lua/sol em desenho (SVG) de 26 px,
+   a bolinha das cores com 24 px e o "?" com 24 px em negrito. */
+.topo .icone .simbolo { width: 26px; height: 26px; display: block; }
+.topo .icone.sobre { font-size: 24px; font-weight: 800; line-height: 1; }
+.topo .icone .amostra { width: 24px; height: 24px; }
 .amostra {
   display: inline-block; width: 20px; height: 20px; border-radius: 50%;
   border: 2px solid #FFFFFF;
@@ -208,6 +217,17 @@ main { flex: 1; width: 100%; max-width: 46rem; margin: 0 auto; padding: 18px 16p
 [data-modo="escuro"] .opcao.certa .letra, [data-modo="escuro"] .opcao.errada .letra { background: #1C2833; color: #FFFFFF; }
 
 .dica { width: 100%; min-height: 56px; font-size: 18px; }
+/* 0.2: no celular a pergunta e as respostas ficam um pouco maiores e mais espaçadas,
+   para usar melhor a tela antes de responder (sem exagero). */
+@media (max-width: 699px) {
+  .indicador { margin-bottom: 18px; }
+  .tela h1.pergunta { font-size: 25px; line-height: 1.3; margin: 4px 0 22px; }
+  .opcoes { gap: 14px; margin-bottom: 20px; }
+  .opcao { min-height: 76px; font-size: 20px; padding: 12px 16px 12px 12px; }
+  .opcao .letra { width: 44px; height: 44px; font-size: 19px; }
+  .dica { min-height: 60px; font-size: 19px; }
+  .verso { font-size: 20px; }
+}
 .caixa {
   background: var(--cartao); border-radius: 10px; padding: 14px 16px; margin-top: 12px;
   box-shadow: inset 4px 0 0 var(--destaque), 0 1px 3px var(--sombra);
@@ -220,13 +240,50 @@ main { flex: 1; width: 100%; max-width: 46rem; margin: 0 auto; padding: 18px 16p
 .veredito { font-size: 21px; font-weight: 700; padding: 12px 14px; border-radius: 10px; }
 .veredito.ok { background: var(--certa-fundo); color: var(--texto); box-shadow: inset 4px 0 0 var(--certa); }
 .veredito.erro { background: var(--errada-fundo); color: var(--texto); box-shadow: inset 4px 0 0 var(--errada); }
-#btnProxima { margin-top: 18px; }
 
-/* ---------- Rodapé (visível em todas as telas) ---------- */
-/* Só uma barra fina na cor do topo, sem texto (dono, 02/12/2026). A base do app fica
-   visível na linha amarela do topo; PIX e GitHub ficam no Sobre (botão ?). */
-.rodape {
-  background: var(--topo); height: calc(14px + env(safe-area-inset-bottom)); flex: none;
+
+/* ---------- Base fixa (visível em todas as telas) ---------- */
+/* Barra fina na cor do topo, sem texto (dono, 02/12/2026). A base do app fica
+   visível na linha amarela do topo; PIX e GitHub ficam no Sobre (botão ?).
+   0.2: "Próxima pergunta" fica fixo acima da barra (sticky: no fim da página não cobre nada). */
+.base-fixa { position: sticky; bottom: 0; z-index: 20; flex: none; }
+.barra-proxima {
+  background: var(--papel); padding: 10px 16px;
+  box-shadow: 0 -4px 14px var(--sombra);
+}
+.barra-proxima .botao { display: flex; max-width: 46rem; margin: 0 auto; }
+.rodape { background: var(--topo); height: calc(14px + env(safe-area-inset-bottom)); }
+
+/* Aviso "Copiado" (Indicar o app no PC) */
+.aviso-flutuante {
+  position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 50;
+  background: var(--topo); color: #FFFFFF; padding: 12px 18px; border-radius: 999px;
+  font-size: 16px; font-weight: 700; box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
+  max-width: calc(100% - 32px); text-align: center;
+}
+
+/* Botão "Indicar o app" no Início */
+.indicar { display: flex; width: 100%; min-height: 56px; margin-top: 16px; font-size: 18px; }
+
+/* Número do versículo: pequeno, sobrescrito, na cor do tema (como na Bíblia) */
+.vn {
+  font-family: var(--fonte-ui); font-size: .62em; font-weight: 700; color: var(--destaque);
+  vertical-align: super; line-height: 0; margin: 0 .22em 0 .08em;
+}
+.vn:first-child { margin-left: 0; }
+
+/* Placar final */
+.fim { text-align: center; }
+.fim-modo { font-size: 22px; font-weight: 700; margin-top: 4px; }
+.fim-numero { margin: 14px 0 4px; line-height: 1; }
+#fimAcertos { font-size: 84px; font-weight: 800; color: var(--destaque); }
+.fim-de { font-size: 28px; font-weight: 700; color: var(--suave); }
+.fim-frase { font-size: 20px; font-weight: 700; margin-top: 10px; }
+.fim-msg { color: var(--suave); margin: 8px 0 24px; }
+.fim-acoes { display: grid; gap: 12px; }
+.fim-acoes .botao { display: flex; }
+.fim-numero::after {
+  content: ""; display: block; width: 72px; height: 4px; margin: 16px auto 0; border-radius: 2px; background: var(--ouro);
 }
 
 /* ---------- Sobre ---------- */

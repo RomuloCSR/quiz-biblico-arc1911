@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundo do adaptive icon do Quiz Bíblico: azul-escuro do topo do app. -->
+    <color name="ic_quiz_fundo">#2C3E50</color>
+</resources>

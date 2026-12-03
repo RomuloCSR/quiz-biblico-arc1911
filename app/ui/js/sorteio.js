@@ -35,14 +35,18 @@
     this.ids = ids.slice();
     this.rnd = rnd || Math.random;
     if (estadoValido(estado, this.ids)) {
-      this.estado = { ordem: estado.ordem.slice(), pos: estado.pos, voltas: estado.voltas || 0, aberta: !!estado.aberta };
+      this.estado = { ordem: estado.ordem.slice(), pos: estado.pos, voltas: estado.voltas || 0, aberta: !!estado.aberta, acertos: estado.acertos || 0 };
     } else {
-      this.estado = { ordem: embaralhar(this.ids, this.rnd), pos: 0, voltas: 0, aberta: false };
+      this.estado = { ordem: embaralhar(this.ids, this.rnd), pos: 0, voltas: 0, aberta: false, acertos: 0 };
     }
     this.recomecou = false;
   }
 
   Sorteio.prototype.total = function () { return this.estado.ordem.length; };
+  /* Quantas já foram respondidas nesta volta (acertos = certas nesta volta, zera ao embaralhar). */
+  Sorteio.prototype.respondidas = function () { return this.estado.pos - (this.estado.aberta ? 1 : 0); };
+  /* A volta acabou: todas saíram e a última já foi respondida (hora do placar final). */
+  Sorteio.prototype.acabou = function () { var e = this.estado; return e.pos >= e.ordem.length && !e.aberta; };
 
   /* A pergunta que está na tela (ou null). */
   Sorteio.prototype.atual = function () {
@@ -63,6 +67,7 @@
       e.ordem = nova;
       e.pos = 0;
       e.voltas += 1;
+      e.acertos = 0;
       this.recomecou = true;
     }
     e.pos += 1;
