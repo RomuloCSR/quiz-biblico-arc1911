@@ -37,7 +37,7 @@
     var kv = par.split("=");
     params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
   });
-  var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.sobre || params.fim || params.indicar);
+  var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.sobre || params.fim || params.indicar || params.feitos);
 
   /* ---------- Armazenamento (com reserva em memória) ---------- */
   var memoria = {};
@@ -84,6 +84,18 @@
   try { progresso = JSON.parse(armazem.ler(CHAVE) || "{}") || {}; } catch (e) { progresso = {}; }
   function salvar() { armazem.gravar(CHAVE, JSON.stringify(progresso)); }
 
+  /* ---------- Livros terminados (melhor placar de cada) ----------
+     { "65": 6, "40": 24 } = Judas terminado com 6 certas, Mateus com 24.
+     ?feitos=65:6,40:24 na URL só para capturas e testes. */
+  var CHAVE_FEITOS = "quiz-arc1911-feitos-v1";
+  var feitos = {};
+  try { feitos = JSON.parse(armazem.ler(CHAVE_FEITOS) || "{}") || {}; } catch (e) { feitos = {}; }
+  if (params.feitos) params.feitos.split(",").forEach(function (p) {
+    var kv = p.split(":");
+    if (kv[0]) feitos[kv[0]] = parseInt(kv[1], 10) || 0;
+  });
+  function salvarFeitos() { armazem.gravar(CHAVE_FEITOS, JSON.stringify(feitos)); }
+
   /* ---------- Início e lista de livros ---------- */
   $("subGeral").textContent = "Bíblia toda · " + plural(modos.geral.length, "pergunta", "perguntas");
   $("subAT").textContent = "Gênesis a Malaquias · " + plural(modos.at.length, "pergunta", "perguntas");
@@ -102,10 +114,53 @@
     var c = document.createElement("span");
     c.className = "livro-qtd";
     c.textContent = plural(l.perguntas.length, "pergunta", "perguntas");
+    var f = document.createElement("span");
+    f.className = "livro-feito";
+    f.id = "feito-" + l.num;
+    f.hidden = true;
     a.appendChild(n);
     a.appendChild(c);
+    a.appendChild(f);
     $(l.testamento === "AT" ? "livrosAT" : "livrosNT").appendChild(a);
   });
+
+  /* Marca discreta nos livros já terminados: "✓ 6/6" (melhor placar). */
+  function marcarFeitos() {
+    D.livros.forEach(function (l) {
+      var el = $("feito-" + l.num);
+      var melhor = feitos[l.num];
+      if (melhor === undefined) { el.hidden = true; return; }
+      el.textContent = "✓ " + melhor + "/" + l.perguntas.length;
+      el.setAttribute("aria-label", "terminado, melhor placar " + melhor + " de " + l.perguntas.length);
+      el.hidden = false;
+    });
+  }
+  marcarFeitos();
+
+  /* ---------- Próximo desafio (sempre maior) ----------
+     Depois de um livro: um livro de 30 perguntas do mesmo Testamento, ainda não terminado,
+     sorteado (varia). Se todos os de 30 do Testamento já foram terminados: o Testamento inteiro.
+     Depois de AT ou NT: o Geral. Depois do Geral: parabéns e jogar o Geral de novo. */
+  function sugerirDesafio(m) {
+    if (m === "geral") {
+      return { texto: "Parabéns! Você respondeu a Bíblia toda. Que tal ir mais longe e acertar ainda mais?", botao: "Jogar o Geral de novo ›", modo: "geral" };
+    }
+    if (m === "at" || m === "nt") {
+      return { texto: "Próximo desafio: que tal o Geral, com " + milhar(modos.geral.length) + " perguntas da Bíblia toda?", botao: "Aceitar o desafio ›", modo: "geral" };
+    }
+    var atual = D.livros[parseInt(m.slice(6), 10) - 1];
+    var opcoes = D.livros.filter(function (b) {
+      return b.num !== atual.num && b.testamento === atual.testamento &&
+        b.perguntas.length === 30 && feitos[b.num] === undefined;
+    });
+    if (opcoes.length) {
+      var b = opcoes[Math.floor(Math.random() * opcoes.length)];
+      return { texto: "Próximo desafio: que tal " + b.nome + ", com " + b.perguntas.length + " perguntas?", botao: "Aceitar o desafio ›", modo: "livro-" + b.num };
+    }
+    var t = atual.testamento === "AT" ? "at" : "nt";
+    return { texto: "Próximo desafio: que tal o " + nomeModo(t) + " inteiro, com " + milhar(modos[t].length) + " perguntas?", botao: "Aceitar o desafio ›", modo: t };
+  }
+  window.QuizTeste = { sugerir: sugerirDesafio, feitos: feitos };
 
   /* ---------- Telas ---------- */
   var telas = ["telaInicio", "telaLivros", "telaQuiz", "telaFim"];
@@ -165,6 +220,8 @@
   var sorteio = null;
   var perguntaAtual = null;
   var respondida = false;
+  var recomecar = false;
+  var desafio = null;
 
   function abrirModo(m) {
     if (!modos[m]) { location.hash = "#inicio"; return; }
@@ -176,7 +233,13 @@
       sorteio.estado.aberta = false;
       sorteio.estado.acertos = Math.min(parseInt(params.fim, 10) || 0, sorteio.estado.ordem.length);
     }
-    if (sorteio.acabou() && !params.q) { mostrarFim(); return; }
+    if (sorteio.acabou() && !params.q) {
+      if (!recomecar) { mostrarFim(); return; }
+      sorteio.proximo(); /* desafio aceito num modo já terminado: começa de novo */
+      sorteio.estado.aberta = false;
+      sorteio.estado.pos = 0;
+    }
+    recomecar = false;
     mostrar("telaQuiz", "Sabedoria e Conhecimento");
     var id;
     if (sorteio.estado.aberta && sorteio.atual()) {
@@ -277,8 +340,26 @@
     var outro = $("btnOutro");
     if (livro) { outro.textContent = "Escolher outro livro"; outro.href = "#livros"; }
     else { outro.textContent = "Voltar ao início"; outro.href = "#inicio"; }
+    if (livro) {
+      var num = modoAtual.slice(6);
+      if (feitos[num] === undefined || e.acertos > feitos[num]) feitos[num] = e.acertos;
+      salvarFeitos();
+      marcarFeitos();
+    }
+    desafio = sugerirDesafio(modoAtual);
+    $("fimDesafio").textContent = desafio.texto;
+    $("btnDesafio").textContent = desafio.botao;
+    /* no Geral o desafio já é "Jogar o Geral de novo": não repete o botão */
+    $("btnDeNovo").hidden = (desafio.modo === modoAtual);
     $("fimTitulo").focus();
   }
+
+  $("btnDesafio").addEventListener("click", function () {
+    if (!desafio) return;
+    if (desafio.modo === modoAtual) { $("btnDeNovo").click(); return; }
+    recomecar = true;
+    location.hash = "#quiz/" + desafio.modo;
+  });
 
   $("btnDeNovo").addEventListener("click", function () {
     params.q = params.resp = params.dica = params.fim = "";
@@ -350,7 +431,7 @@
   /* ---------- Rotas ---------- */
   function rota() {
     var h = location.hash.replace(/^#/, "");
-    if (h === "livros") { modoAtual = null; mostrar("telaLivros", "Sabedoria e Conhecimento"); return; }
+    if (h === "livros") { modoAtual = null; marcarFeitos(); mostrar("telaLivros", "Sabedoria e Conhecimento"); return; }
     if (h.indexOf("quiz/") === 0) { abrirModo(h.slice(5)); return; }
     modoAtual = null;
     mostrar("telaInicio", "Sabedoria e Conhecimento");

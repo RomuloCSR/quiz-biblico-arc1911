@@ -42,6 +42,11 @@ $telas = [ordered]@{
   '18-placar-final-geral-escuro' = '?tema=escuro&fim=1100#quiz/geral'
   '19-indicar-copiado'   = '?tema=claro&indicar=1#inicio'
   '20-versiculos-numeros' = '?tema=claro&q=GEN-010&resp=certa#quiz/geral'
+  '21-desafio-livro-claro' = '?tema=claro&fim=6#quiz/livro-64'
+  '22-desafio-livro-escuro' = '?tema=escuro&fim=5&feitos=64:6#quiz/livro-65'
+  '23-desafio-testamento' = '?tema=claro&fim=20&feitos=40:28,42:27,43:30,44:25,66:24#quiz/livro-57'
+  '24-desafio-geral'     = '?tema=claro&fim=1100#quiz/geral'
+  '25-por-livro-feitos'  = '?tema=claro&feitos=1:27,8:12,19:30,40:24,64:6,65:5,66:22#livros'
 }
 # Uma captura de cada paleta (Padrão, Azul, Vinho, Verde), claro e escuro, na tela inicial.
 foreach ($cor in 'padrao','azul','vinho','verde') {

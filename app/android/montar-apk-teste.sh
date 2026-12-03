@@ -18,16 +18,16 @@ chmod +x gradlew
 ./gradlew --no-daemon -q assembleDebug
 
 APK="$COPIA/android/app/build/outputs/apk/debug/app-debug.apk"
-cp "$APK" "$SAIDA/QuizBiblico-teste-0.2.apk"
+cp "$APK" "$SAIDA/QuizBiblico-teste-0.3.apk"
 BT="$SDK/build-tools/34.0.0"
 echo "== apksigner verify"
-"$BT/apksigner" verify --print-certs "$SAIDA/QuizBiblico-teste-0.2.apk" | head -4
+"$BT/apksigner" verify --print-certs "$SAIDA/QuizBiblico-teste-0.3.apk" | head -4
 echo "== aapt badging"
-"$BT/aapt" dump badging "$SAIDA/QuizBiblico-teste-0.2.apk" | grep -E "^(package|application-label|sdkVersion|targetSdkVersion|uses-permission)" || true
+"$BT/aapt" dump badging "$SAIDA/QuizBiblico-teste-0.3.apk" | grep -E "^(package|application-label|sdkVersion|targetSdkVersion|uses-permission)" || true
 echo "== permissoes"
-"$BT/aapt" dump permissions "$SAIDA/QuizBiblico-teste-0.2.apk"
+"$BT/aapt" dump permissions "$SAIDA/QuizBiblico-teste-0.3.apk"
 echo "== assets do quiz"
-unzip -l "$SAIDA/QuizBiblico-teste-0.2.apk" | grep 'assets/ui/' | awk '{print $4}'
+unzip -l "$SAIDA/QuizBiblico-teste-0.3.apk" | grep 'assets/ui/' | awk '{print $4}'
 echo "== sha256"
-sha256sum "$SAIDA/QuizBiblico-teste-0.2.apk"
-ls -l "$SAIDA/QuizBiblico-teste-0.2.apk"
+sha256sum "$SAIDA/QuizBiblico-teste-0.3.apk"
+ls -l "$SAIDA/QuizBiblico-teste-0.3.apk"

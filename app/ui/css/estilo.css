@@ -281,6 +281,19 @@ main { flex: 1; width: 100%; max-width: 46rem; margin: 0 auto; padding: 18px 16p
 .fim-frase { font-size: 20px; font-weight: 700; margin-top: 10px; }
 .fim-msg { color: var(--suave); margin: 8px 0 24px; }
 .fim-acoes { display: grid; gap: 12px; }
+/* 0.3: convite para o próximo desafio (sempre maior), em destaque com a linha amarela */
+.desafio {
+  background: var(--cartao); border-radius: 14px; padding: 16px; margin: 0 0 16px;
+  box-shadow: inset 0 0 0 2px var(--ouro), 0 2px 8px var(--sombra);
+}
+#fimDesafio { font-size: 19px; font-weight: 700; margin-bottom: 12px; line-height: 1.35; }
+.desafio .botao { display: flex; }
+/* Lista Por livro: marca discreta dos livros terminados (melhor placar) */
+.livro { position: relative; }
+.livro-feito {
+  position: absolute; bottom: 8px; right: 8px; font-size: 13px; font-weight: 700;
+  color: var(--certa); background: var(--certa-fundo); border-radius: 999px; padding: 1px 7px;
+}
 .fim-acoes .botao { display: flex; }
 .fim-numero::after {
   content: ""; display: block; width: 72px; height: 4px; margin: 16px auto 0; border-radius: 2px; background: var(--ouro);

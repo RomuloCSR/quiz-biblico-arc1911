@@ -39,6 +39,18 @@ OK    tela: placar final aparece quando acabam as perguntas
 OK    tela: placar final diz "Judas: você acertou 5 de 6."
 OK    tela: botão Escolher outro livro
 OK    tela: Jogar de novo recomeça com placar zerado
+OK    desafio: Judas fica marcado como terminado com 5 certas
+OK    desafio: a sugestão varia (5 livros do NT com 30 perguntas em 60 sorteios)
+OK    desafio: com todos os livros de 30 do NT terminados, sugere o Novo Testamento (Próximo desafio: que tal o Novo Testamento inteiro, com 454 perguntas?)
+OK    desafio: depois de Gênesis sugere outro livro do AT com 30 (Próximo desafio: que tal Êxodo, com 30 perguntas?)
+OK    desafio: depois de AT ou NT sugere o Geral
+OK    desafio: depois do Geral, parabéns e Jogar o Geral de novo
+OK    tela: 3 João termina com 6 de 6
+OK    tela: convite aparece: "Próximo desafio: que tal Lucas, com 30 perguntas?"
+OK    tela: botão Aceitar o desafio
+OK    tela: Aceitar o desafio abre Lucas (Lucas · 1 de 30)
+OK    lista: livros terminados com marca (3 João ✓ 6/6, Judas ✓ 5/6)
+OK    lista: Mateus (não terminado) sem marca
 OK    versículos: Gênesis 13:8-9 mostra os números 8 e 9 sobrescritos (8,9)
 OK    versículos: o texto do versículo continua o mesmo (só o número virou sobrescrito)
 RESULTADO: PASSOU

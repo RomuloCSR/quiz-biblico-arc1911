@@ -1,15 +1,15 @@
-# Quiz Bíblico — como testar no celular (versão de teste 0.2)
+# Quiz Bíblico — como testar no celular (versão de teste 0.3)
 
 Este é só um **teste**. Ainda não é a versão para o público e não está no GitHub.
 Ele **não substitui** a Bíblia Almeida ARC-1911 no celular: os dois apps ficam lado a lado.
-A 0.2 **instala por cima da 0.1** (não precisa desinstalar; o progresso guardado continua).
+A 0.3 **instala por cima da 0.2** (não precisa desinstalar; o progresso guardado continua).
 
-Arquivo: `Documentos\Quiz-Biblia-ARC1911\teste-celular\QuizBiblico-teste-0.2.apk`
-SHA-256: `06541597174d970233de826a7b413165735157cfd9ed5405729eeb2a086e1f70`
+Arquivo: `Documentos\Quiz-Biblia-ARC1911\teste-celular\QuizBiblico-teste-0.3.apk`
+SHA-256: `7748a64c049496c7752b7045562b90f67612f99d1abd5e69aa63d86841daf69c`
 
 ## Instalar (4 passos)
 
-1. Suba o arquivo `QuizBiblico-teste-0.2.apk` para o seu Google Drive (ou passe pelo cabo USB
+1. Suba o arquivo `QuizBiblico-teste-0.3.apk` para o seu Google Drive (ou passe pelo cabo USB
    para a pasta **Download** do celular).
 2. No celular, abra o **Drive** (ou o app **Arquivos** → **Download**) e toque no arquivo.
 3. Se o Android avisar que não permite instalar desta fonte, toque em **Configurações**, ligue
@@ -20,7 +20,16 @@ SHA-256: `06541597174d970233de826a7b413165735157cfd9ed5405729eeb2a086e1f70`
 
 ## O que testar
 
-Novidades da 0.2:
+Novidades da 0.3:
+- [ ] **Próximo desafio** no placar final: termine um livro pequeno (ex.: **3 João** ou **Judas**).
+      Aparece "Próximo desafio: que tal Mateus, com 30 perguntas?" e o botão **Aceitar o desafio ›**,
+      que abre esse livro. A sugestão muda de uma vez para outra.
+- [ ] Depois de terminar os livros de 30 de um Testamento, o desafio é o **Testamento inteiro**;
+      depois do AT ou NT, o **Geral**; depois do Geral, parabéns e **Jogar o Geral de novo**.
+- [ ] **Por livro**: os livros terminados mostram uma marca verde com o melhor placar (ex.: **✓ 6/6**).
+- [ ] Feche e abra o app: as marcas dos livros terminados continuam.
+
+Da 0.2 (continua valendo):
 - [ ] **Ícone novo** na tela do celular (livro aberto com **?**).
 - [ ] **Botão Próxima fixo**: depois de responder, "Próxima pergunta" fica sempre na base da tela,
       mesmo rolando o versículo.
