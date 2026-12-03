@@ -16,3 +16,6 @@ local.properties
 *.p12
 *.pem
 .env
+# pacotes e prints de teste do computador ficam fora do git
+teste-desktop/*
+!teste-desktop/COMO-TESTAR.md
