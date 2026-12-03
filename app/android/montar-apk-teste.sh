@@ -1,11 +1,17 @@
 #!/bin/bash
-# Quiz Bíblico ARC-1911: monta o APK de TESTE no WSL Ubuntu, numa cópia em ~/kc-quiz-apk
-# (o build fica fora da pasta do Windows). Chave debug padrão do Android SDK.
-# Uso (PowerShell):  wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh
+# Quiz Bíblico ARC-1911: monta o APK no WSL Ubuntu, numa cópia em ~/kc-quiz-apk
+# (o build fica fora da pasta do Windows). Chave debug padrão do Android SDK, a mesma
+# de todas as versões (assim cada versão instala por cima da anterior).
+# A versão (versionName/versionCode) fica em app/build.gradle.kts.
+# Uso (PowerShell):
+#   teste:   wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh
+#   público: wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh releases-1.0 QuizBiblico.apk
 set -euo pipefail
-ORIGEM=/mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app
+RAIZ=/mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911
+ORIGEM="$RAIZ/app"
 COPIA="$HOME/kc-quiz-apk"
-SAIDA=/mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/teste-celular
+SAIDA="$RAIZ/${1:-teste-celular}"
+NOME="${2:-QuizBiblico-teste-0.3.apk}"
 SDK="$HOME/android-sdk"
 
 mkdir -p "$COPIA" "$SAIDA"
@@ -18,16 +24,21 @@ chmod +x gradlew
 ./gradlew --no-daemon -q assembleDebug
 
 APK="$COPIA/android/app/build/outputs/apk/debug/app-debug.apk"
-cp "$APK" "$SAIDA/QuizBiblico-teste-0.3.apk"
+DEST="$SAIDA/$NOME"
+cp "$APK" "$DEST"
 BT="$SDK/build-tools/34.0.0"
 echo "== apksigner verify"
-"$BT/apksigner" verify --print-certs "$SAIDA/QuizBiblico-teste-0.3.apk" | head -4
+"$BT/apksigner" verify --print-certs "$DEST" | head -4
+"$BT/apksigner" verify "$DEST" && echo "ASSINATURA_OK"
 echo "== aapt badging"
-"$BT/aapt" dump badging "$SAIDA/QuizBiblico-teste-0.3.apk" | grep -E "^(package|application-label|sdkVersion|targetSdkVersion|uses-permission)" || true
+"$BT/aapt" dump badging "$DEST" | grep -E "^(package|application-label|application:|sdkVersion|targetSdkVersion|uses-permission)" || true
 echo "== permissoes"
-"$BT/aapt" dump permissions "$SAIDA/QuizBiblico-teste-0.3.apk"
+"$BT/aapt" dump permissions "$DEST"
 echo "== assets do quiz"
-unzip -l "$SAIDA/QuizBiblico-teste-0.3.apk" | grep 'assets/ui/' | awk '{print $4}'
+unzip -l "$DEST" | grep 'assets/ui/' | awk '{print $4}'
+echo "== icone (ic_launcher deve ser 0)"
+unzip -l "$DEST" | grep -c 'res/mipmap.*ic_quiz' || true
+unzip -l "$DEST" | grep -c ic_launcher || true
 echo "== sha256"
-sha256sum "$SAIDA/QuizBiblico-teste-0.3.apk"
-ls -l "$SAIDA/QuizBiblico-teste-0.3.apk"
+sha256sum "$DEST"
+ls -l "$DEST"

@@ -1,3 +1,18 @@
 __pycache__/
 *.pyc
+# APKs e pacotes ficam fora do git (vão anexados na release)
+*.apk
+*.aab
 teste-celular/*.apk
+# build do Android
+build/
+.gradle/
+local.properties
+.idea/
+*.iml
+# chaves e segredos nunca entram
+*.jks
+*.keystore
+*.p12
+*.pem
+.env

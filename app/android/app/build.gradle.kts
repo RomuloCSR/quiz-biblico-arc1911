@@ -1,4 +1,4 @@
-// Quiz Bíblico ARC-1911 - app Android de TESTE (WebView que abre a tela única app/ui).
+// Quiz Bíblico ARC-1911 - app Android (WebView que abre a tela única app/ui).
 // A pasta app/ui é copiada para os assets em cada build (tarefa copiarUi); não duplique à mão.
 plugins {
     alias(libs.plugins.android.application)
@@ -21,8 +21,8 @@ android {
         applicationId = "com.romulocsr.quizbiblico"
         minSdk = 24
         targetSdk = 34
-        versionCode = 3
-        versionName = "0.3-teste"
+        versionCode = 4
+        versionName = "1.0"
     }
 
     buildTypes {
