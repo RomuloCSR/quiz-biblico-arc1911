@@ -33,7 +33,22 @@
 https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizBiblico.apk
 ```
 
-**Windows e Linux:** em breve.
+## 💻 [BAIXAR PARA COMPUTADOR WINDOWS](https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-windows/QuizBiblico-Windows.zip)
+
+1. Clique com o botão direito em `QuizBiblico-Windows.zip` → **Extrair tudo** → **Extrair**.
+2. Abra a pasta **QuizBiblico** e dê **2 cliques** em **QuizBiblico.exe**.
+3. Se aparecer **"O Windows protegeu o computador"**: clique em **Mais informações** → **Executar assim mesmo**.
+
+Não precisa instalar. Funciona no Windows 11 ou no Windows 10 atualizado, sem internet.
+
+## 🐧 [BAIXAR PARA COMPUTADOR LINUX](https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-linux/QuizBiblico-Linux.tar.gz)
+
+1. Clique com o botão direito em `QuizBiblico-Linux.tar.gz` → **Extrair aqui**.
+2. Abra a pasta **QuizBiblico** e dê **2 cliques** em **quiz-biblico** (se perguntar, **Executar**).
+3. Para pôr no menu: botão direito em **instalar-menu.sh** → **Executar como programa**.
+4. Se não abrir, no Terminal (uma vez só): `sudo apt install -y libwebkit2gtk-4.1-0`
+
+Para Ubuntu 24.04 ou mais novo. Para remover: `~/.local/share/quiz-biblico-app/desinstalar.sh`
 
 ## Este aplicativo é seguro?
 
@@ -48,6 +63,7 @@ https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizB
 * `perguntas/livros/` - as perguntas, um arquivo por livro (66 arquivos)
 * `app/ui/` - a tela do quiz (HTML, CSS e JavaScript, sem bibliotecas de fora)
 * `app/android/` - o aplicativo Android, que abre a tela do quiz
+* `app/windows/` e `app/linux/` - os aplicativos de computador, que abrem a mesma tela
 * `scripts/` - programas que montam e conferem os dados das perguntas
 
 ## Autor, colaboração e licença
