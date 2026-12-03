@@ -4,6 +4,8 @@ __pycache__/
 *.apk
 *.aab
 teste-celular/*.apk
+releases-pc-1.0/*.zip
+releases-pc-1.0/*.tar.gz
 # build do Android
 build/
 .gradle/
