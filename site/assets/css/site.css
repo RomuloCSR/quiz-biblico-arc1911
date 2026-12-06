@@ -1,0 +1,82 @@
+/* ===== Partes só do site (somadas ao estilo.css da tela dos apps pelo gerar_site.py) =====
+   Banner roxo e rodapé dos apps ARC-1911 = PADRAO-SITES.md (como no site da Bíblia ARC-1911). */
+.js-so { display: none !important; }
+.js .js-so { display: inline-flex !important; }
+.js .botao.grande.js-so, .js .indicar.js-so { display: flex !important; }
+a.botao.icone { color: var(--cor-texto); }
+
+/* Banner roxo do topo (#6200EE claro / #BB86FC escuro) */
+.banner-arc {
+  display: block; background: #6200EE; color: #FFFFFF; text-decoration: none; text-align: center;
+  padding: 10px 16px; font-size: 15px; line-height: 1.4; text-wrap: balance;
+}
+.banner-arc:hover { text-decoration: underline; }
+[data-modo="escuro"] .banner-arc { background: #BB86FC; color: #000000; }
+
+/* Textos fixos (apresentação, leitura, apps) */
+.bloco { margin-top: 28px; }
+.bloco p { margin: 0 0 12px; }
+.tela .bloco h2 { margin: 0 0 10px; font-size: 21px; color: var(--destaque); text-wrap: balance; }
+.botoes { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 14px; }
+.botoes .botao { flex: 1 1 12rem; text-wrap: balance; text-align: center; }
+.baixar-apps {
+  list-style: none; margin: 4px 0 12px; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+}
+.baixar-apps .botao { width: 100%; padding: 6px 8px; text-align: center; flex-direction: column; gap: 0; line-height: 1.2; }
+.baixar-apps small { font-weight: 600; font-size: 13px; opacity: .9; }
+@media (max-width: 340px) { .baixar-apps { grid-template-columns: 1fr; } }
+.nota-pequena { font-size: 15px; color: var(--suave); }
+.grade-caps {
+  list-style: none; margin: 4px 0 14px; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px;
+}
+.grade-caps .botao { width: 100%; padding: 0 4px; }
+.ler-arc { display: flex; width: 100%; margin-top: 12px; min-height: 48px; font-size: 16px; text-wrap: balance; text-align: center; }
+.sem-js { margin: 0 0 14px; }
+.tela h2.titulo-grande { color: var(--destaque); }
+
+/* Sobre (página) */
+.sobre-pagina p, .sobre-pagina ul { margin: 0 0 14px; }
+.sobre-pagina ul { padding-left: 1.2em; }
+.sobre-pagina ul.baixar-apps { padding-left: 0; }
+
+/* Rodapé dos sites do dono: só o marketing dos apps ARC-1911 */
+.rodape-site {
+  background: var(--barra); padding: 18px 16px 22px; text-align: center;
+  margin-top: clamp(1rem, .5rem + 1vw, 1.5rem); font-size: 15px;
+}
+.rodape-site p { margin: 0 0 12px; }
+.rodape-site .botao { padding: 0 14px; text-wrap: balance; min-height: 44px; }
+.rodape-titulo { font-weight: 700; }
+.rodape-apps {
+  list-style: none; margin: 0 auto 12px; padding: 0; max-width: 34rem;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+}
+.rodape-apps .botao { width: 100%; padding: 0 6px; }
+@media (max-width: 300px) { .rodape-apps { grid-template-columns: 1fr; } }
+.rodape-aberto { opacity: .85; }
+
+/* Barra de data e hora (igual ao biblialivre.app.br, 03/12/2026) */
+.data-hora {
+  min-height: 2rem; box-sizing: border-box; padding: .35rem 8px; text-align: center;
+  background: var(--barra); color: var(--texto); border-bottom: 1px solid var(--borda);
+  font-family: var(--fonte-ui); font-size: 14px; line-height: 1.3;
+}
+/* Link para a versão em inglês, no topo azul-escuro da página inicial (dono, 03/12/2026) */
+.topo .link-ingles {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+  padding: 0 16px; border-radius: 999px; border: 2px solid var(--ouro); color: #FFFFFF;
+  font-family: var(--fonte-ui); font-size: 15px; font-weight: 700; text-decoration: none;
+  white-space: nowrap; background: rgba(255, 255, 255, 0.08);
+}
+.topo .link-ingles:hover { background: rgba(255, 255, 255, 0.2); text-decoration: underline; }
+@media (max-width: 480px) {
+  .topo:has(.link-ingles) {
+    grid-template-areas: "ini marca cor tema sobre" "ed ed ed ed ed" "onde onde onde onde onde" "en en en en en";
+  }
+  .topo .link-ingles { grid-area: en; margin-top: 8px; width: 100%; }
+}@media (min-width: 481px) and (max-width: 760px) {
+  .topo:has(.link-ingles) { flex-wrap: wrap; }
+  .topo .link-ingles { order: 10; flex: 1 0 100%; margin-top: 6px; }
+}

@@ -20,9 +20,9 @@ Perguntas e respostas para o crente passar o tempo e crescer no conhecimento bí
 ## Regras seguidas
 
 - Público: o leitor da Bíblia, o crente leigo com pouca prática de leitura. Modo único (um só nível).
-- Linguagem da Bíblia ARC-1911 versão 11/2026: nomes e palavras como estão em `C:\Users\Shalom\Documents\Biblia-ARC1911-atualizada-txt` (ex.: Aarão, Abihu, Jabes, Susan, caridade, bicha, figueira brava).
+- Linguagem da Bíblia ARC-1911 versão 11/2026: nomes e palavras como estão em `texto/biblia-arc1911/` (ex.: Aarão, Abihu, Jabes, Susan, caridade, bicha, figueira brava).
 - O campo `texto` é copiado pelo script do arquivo ARC-1911 (kernel 2026-12-01), letra por letra. Nenhuma outra versão.
-- Toda pergunta vem de uma história ⭐ de `C:\Users\Shalom\Documents\Histórias-Bíblicas-txt`, e o versículo fica dentro do trecho dela.
+- Toda pergunta vem de uma história ⭐ de `texto/historias-biblicas/`, e o versículo fica dentro do trecho dela.
 - Sem temas pesados, sem polêmica e sem especulação. Nas 5 histórias com aviso ⚠ (Mar Vermelho, mãos de Moisés, chamado de Samuel, Jó perde tudo, ovelhas e bodes), a pergunta segue o aviso e fica só no ponto bom do texto.
 - As opções erradas de todas as 100 perguntas foram revistas à mão: nenhuma também está certa. Quando a errada usa palavras do versículo, é porque o próprio versículo a nega (ex.: "rasgai o vosso coração, e não os vestidos").
 

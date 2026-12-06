@@ -58,13 +58,26 @@ Para Ubuntu 24.04 ou mais novo. Para remover: `~/.local/share/quiz-biblico-app/d
 * **Sem internet e sem coleta de dados:** o aplicativo não pede nenhuma permissão, nem a de internet. Não há anúncios nem rastreamento. O progresso fica guardado só no seu celular.
 * **Transparência:** todo o código e todas as perguntas estão abertos nesta página para qualquer pessoa conferir.
 
-## Estrutura do projeto
+## Arquivos
 
+Tudo o que o projeto usa está neste repositório. Nenhum programa lê pasta de fora.
+
+**Dados e texto**
 * `perguntas/livros/` - as perguntas, um arquivo por livro (66 arquivos)
+* `texto/biblia-arc1911/` - o texto da Bíblia ARC-1911 versão 11/2026, um arquivo por livro (de onde sai o versículo de cada pergunta)
+* `texto/historias-biblicas/` - as histórias de cada livro usadas para escolher as perguntas
+* `scripts/` - programas que montam e conferem os dados das perguntas
+
+**App**
 * `app/ui/` - a tela do quiz (HTML, CSS e JavaScript, sem bibliotecas de fora)
 * `app/android/` - o aplicativo Android, que abre a tela do quiz
 * `app/windows/` e `app/linux/` - os aplicativos de computador, que abrem a mesma tela
-* `scripts/` - programas que montam e conferem os dados das perguntas
+
+**Site** (www.biblialivre.app.br/quiz-biblico/)
+* `site/quiz-biblico/` - o site pronto, a pasta que vai para o servidor
+* `site/scripts/` - programas que geram e conferem o site
+* `site/assets/` - estilo e JavaScript próprios do site
+* `site/copiado/` - lista dos livros do site da Bíblia ARC-1911 (cópia)
 
 ## Autor, colaboração e licença
 

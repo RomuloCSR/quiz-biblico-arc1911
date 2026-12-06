@@ -3,11 +3,11 @@
 # (o build fica fora da pasta do Windows). Chave debug padrão do Android SDK, a mesma
 # de todas as versões (assim cada versão instala por cima da anterior).
 # A versão (versionName/versionCode) fica em app/build.gradle.kts.
-# Uso (PowerShell):
-#   teste:   wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh
-#   público: wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/android/montar-apk-teste.sh releases-1.0 QuizBiblico.apk
+# Uso (PowerShell, na pasta do repositório):
+#   teste:   wsl -e bash app/android/montar-apk-teste.sh
+#   público: wsl -e bash app/android/montar-apk-teste.sh releases-1.0 QuizBiblico.apk
 set -euo pipefail
-RAIZ=/mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911
+RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"  # raiz do repositório
 ORIGEM="$RAIZ/app"
 COPIA="$HOME/kc-quiz-apk"
 SAIDA="$RAIZ/${1:-teste-celular}"

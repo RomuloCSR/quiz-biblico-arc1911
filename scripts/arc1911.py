@@ -1,17 +1,16 @@
 # -*- coding: utf-8 -*-
 """Leitura do texto oficial ARC-1911 atualizada (kernel 2026-12-01).
 
-Fonte (somente leitura): Documents/Biblia-ARC1911-atualizada-txt/NN-XXX.txt
+Fonte (somente leitura): texto/biblia-arc1911/NN-XXX.txt (cópia dentro do repositório)
 Formato de cada linha de versiculo: 'Livro C:V texto'.
 """
 import os
 import re
 import sys
 
-if sys.platform.startswith("win"):
-    PASTA_ARC = r"C:\Users\Shalom\Documents\Biblia-ARC1911-atualizada-txt"
-else:
-    PASTA_ARC = "/mnt/c/Users/Shalom/Documents/Biblia-ARC1911-atualizada-txt"
+# Cópia dentro do repositório (texto/LEIA-ME.md diz de onde veio)
+_RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PASTA_ARC = os.path.join(_RAIZ, "texto", "biblia-arc1911")
 
 _LINHA = re.compile(r"^(.+?) (\d+):(\d+) (.*)$")
 _cache = None
@@ -84,10 +83,7 @@ if __name__ == "__main__":
 
 
 # ---------------- Historias de destaque (linhas com estrela) ----------------
-if sys.platform.startswith("win"):
-    PASTA_HIST = r"C:\Users\Shalom\Documents\Histórias-Bíblicas-txt"
-else:
-    PASTA_HIST = "/mnt/c/Users/Shalom/Documents/Histórias-Bíblicas-txt"
+PASTA_HIST = os.path.join(_RAIZ, "texto", "historias-biblicas")
 
 _ESTRELA = re.compile(r"^- ⭐ \*\*(.+?)\*\*\s*\|\s*Ref\.\s*([^|]+?)\s*(?:\||$)")
 
