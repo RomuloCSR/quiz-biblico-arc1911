@@ -13,8 +13,8 @@ Escrito em 02/12/2026 para os agentes escritores. Leia inteiro antes de começar
 
 ## A fonte é o TEXTO BÍBLICO do livro, não só as histórias
 
-- Texto oficial (único válido): `C:\Users\Shalom\Documents\Biblia-ARC1911-atualizada-txt\NN-XXX.txt` (formato `Livro C:V texto`). LEIA O LIVRO INTEIRO que você recebeu.
-- Guia opcional de temas: `C:\Users\Shalom\Documents\Histórias-Bíblicas-txt\NN-XXX.md` (linhas com ⭐ e avisos como "Tema pesado", "Evitar especular"). Respeite os avisos. Mas o livro inteiro vale: Salmos, Provérbios, profetas e cartas também têm perguntas (o que o texto diz, ensina, pede, promete; quem escreveu para quem; imagens e comparações do texto).
+- Texto oficial (único válido): `texto/biblia-arc1911/NN-XXX.txt` (neste repositório) (formato `Livro C:V texto`). LEIA O LIVRO INTEIRO que você recebeu.
+- Guia opcional de temas: `texto/historias-biblicas/NN-XXX.md` (neste repositório) (linhas com ⭐ e avisos como "Tema pesado", "Evitar especular"). Respeite os avisos. Mas o livro inteiro vale: Salmos, Provérbios, profetas e cartas também têm perguntas (o que o texto diz, ensina, pede, promete; quem escreveu para quem; imagens e comparações do texto).
 - Cubra o livro do começo ao fim (espalhe pelos capítulos).
 
 ## Quantas perguntas por livro

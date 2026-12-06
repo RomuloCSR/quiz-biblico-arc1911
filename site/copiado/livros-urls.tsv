@@ -1,0 +1,67 @@
+arquivo	nome	pasta	pagina_do_livro	capitulos	primeiro_capitulo
+01-GEN.txt	Gênesis	genesis/	livro-de-genesis.html	50	genesis1.html
+02-EXO.txt	Êxodo	exodo/	livro-de-exodo.html	40	exodo1.html
+03-LEV.txt	Levítico	levitico/	livro-de-levitico.html	27	levitico1.html
+04-NUM.txt	Números	numeros/	livro-de-numeros.html	36	numeros1.html
+05-DEU.txt	Deuteronômio	deuteronomio/	livro-de-deuteronomio.html	34	deuteronomio1.html
+06-JOS.txt	Josué	josue/	livro-de-josue.html	24	josue1.html
+07-JDG.txt	Juízes	juizes/	livro-de-juizes.html	21	juizes1.html
+08-RUT.txt	Rute	rute/	livro-de-rute.html	4	rute1.html
+09-1SA.txt	1 Samuel	1-samuel/	livro-de-1-samuel.html	31	1-samuel1.html
+10-2SA.txt	2 Samuel	2-samuel/	livro-de-2-samuel.html	24	2-samuel1.html
+11-1KI.txt	1 Reis	1-reis/	livro-de-1-reis.html	22	1-reis1.html
+12-2KI.txt	2 Reis	2-reis/	livro-de-2-reis.html	25	2-reis1.html
+13-1CH.txt	1 Crônicas	1-cronicas/	livro-de-1-cronicas.html	29	1-cronicas1.html
+14-2CH.txt	2 Crônicas	2-cronicas/	livro-de-2-cronicas.html	36	2-cronicas1.html
+15-EZR.txt	Esdras	esdras/	livro-de-esdras.html	10	esdras1.html
+16-NEH.txt	Neemias	neemias/	livro-de-neemias.html	13	neemias1.html
+17-EST.txt	Ester	ester/	livro-de-ester.html	10	ester1.html
+18-JOB.txt	Jó	jo/	livro-de-jo.html	42	jo1.html
+19-PSA.txt	Salmos	salmos/	livro-de-salmos.html	150	salmos1.html
+20-PRO.txt	Provérbios	proverbios/	livro-de-proverbios.html	31	proverbios1.html
+21-ECC.txt	Eclesiastes	eclesiastes/	livro-de-eclesiastes.html	12	eclesiastes1.html
+22-SNG.txt	Cânticos	canticos/	livro-de-canticos.html	8	canticos1.html
+23-ISA.txt	Isaías	isaias/	livro-de-isaias.html	66	isaias1.html
+24-JER.txt	Jeremias	jeremias/	livro-de-jeremias.html	52	jeremias1.html
+25-LAM.txt	Lamentações	lamentacoes/	livro-de-lamentacoes.html	5	lamentacoes1.html
+26-EZK.txt	Ezequiel	ezequiel/	livro-de-ezequiel.html	48	ezequiel1.html
+27-DAN.txt	Daniel	daniel/	livro-de-daniel.html	12	daniel1.html
+28-HOS.txt	Oseias	oseias/	livro-de-oseias.html	14	oseias1.html
+29-JOL.txt	Joel	joel/	livro-de-joel.html	3	joel1.html
+30-AMO.txt	Amós	amos/	livro-de-amos.html	9	amos1.html
+31-OBA.txt	Obadias	obadias/	livro-de-obadias.html	1	obadias1.html
+32-JON.txt	Jonas	jonas/	livro-de-jonas.html	4	jonas1.html
+33-MIC.txt	Miqueias	miqueias/	livro-de-miqueias.html	7	miqueias1.html
+34-NAM.txt	Naum	naum/	livro-de-naum.html	3	naum1.html
+35-HAB.txt	Habacuque	habacuque/	livro-de-habacuque.html	3	habacuque1.html
+36-ZEP.txt	Sofonias	sofonias/	livro-de-sofonias.html	3	sofonias1.html
+37-HAG.txt	Ageu	ageu/	livro-de-ageu.html	2	ageu1.html
+38-ZEC.txt	Zacarias	zacarias/	livro-de-zacarias.html	14	zacarias1.html
+39-MAL.txt	Malaquias	malaquias/	livro-de-malaquias.html	4	malaquias1.html
+40-MAT.txt	Mateus	mateus/	livro-de-mateus.html	28	mateus1.html
+41-MRK.txt	Marcos	marcos/	livro-de-marcos.html	16	marcos1.html
+42-LUK.txt	Lucas	lucas/	livro-de-lucas.html	24	lucas1.html
+43-JHN.txt	João	joao/	livro-de-joao.html	21	joao1.html
+44-ACT.txt	Atos	atos/	livro-de-atos.html	28	atos1.html
+45-ROM.txt	Romanos	romanos/	livro-de-romanos.html	16	romanos1.html
+46-1CO.txt	1 Coríntios	1-corintios/	livro-de-1-corintios.html	16	1-corintios1.html
+47-2CO.txt	2 Coríntios	2-corintios/	livro-de-2-corintios.html	13	2-corintios1.html
+48-GAL.txt	Gálatas	galatas/	livro-de-galatas.html	6	galatas1.html
+49-EPH.txt	Efésios	efesios/	livro-de-efesios.html	6	efesios1.html
+50-PHP.txt	Filipenses	filipenses/	livro-de-filipenses.html	4	filipenses1.html
+51-COL.txt	Colossenses	colossenses/	livro-de-colossenses.html	4	colossenses1.html
+52-1TH.txt	1 Tessalonicenses	1-tessalonicenses/	livro-de-1-tessalonicenses.html	5	1-tessalonicenses1.html
+53-2TH.txt	2 Tessalonicenses	2-tessalonicenses/	livro-de-2-tessalonicenses.html	3	2-tessalonicenses1.html
+54-1TI.txt	1 Timóteo	1-timoteo/	livro-de-1-timoteo.html	6	1-timoteo1.html
+55-2TI.txt	2 Timóteo	2-timoteo/	livro-de-2-timoteo.html	4	2-timoteo1.html
+56-TIT.txt	Tito	tito/	livro-de-tito.html	3	tito1.html
+57-PHM.txt	Filemom	filemom/	livro-de-filemom.html	1	filemom1.html
+58-HEB.txt	Hebreus	hebreus/	livro-de-hebreus.html	13	hebreus1.html
+59-JAS.txt	Tiago	tiago/	livro-de-tiago.html	5	tiago1.html
+60-1PE.txt	1 Pedro	1-pedro/	livro-de-1-pedro.html	5	1-pedro1.html
+61-2PE.txt	2 Pedro	2-pedro/	livro-de-2-pedro.html	3	2-pedro1.html
+62-1JN.txt	1 João	1-joao/	livro-de-1-joao.html	5	1-joao1.html
+63-2JN.txt	2 João	2-joao/	livro-de-2-joao.html	1	2-joao1.html
+64-3JN.txt	3 João	3-joao/	livro-de-3-joao.html	1	3-joao1.html
+65-JUD.txt	Judas	judas/	livro-de-judas.html	1	judas1.html
+66-REV.txt	Apocalipse	apocalipse/	livro-de-apocalipse.html	22	apocalipse1.html

@@ -1,8 +1,8 @@
 #!/bin/bash
 # Teste no WSLg: extrai o pacote, abre o quiz-biblico, salva o print da tela e fecha sozinho.
-# Uso (PowerShell): wsl -e bash /mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911/app/linux/testar-wslg.sh
+# Uso (PowerShell, na pasta do repositório): wsl -e bash app/linux/testar-wslg.sh
 set -e
-RAIZ=/mnt/c/Users/Shalom/Documents/Quiz-Biblia-ARC1911
+RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"  # raiz do repositório
 T="$HOME/kc-quiz-linux-teste"
 rm -rf "$T"; mkdir -p "$T"
 tar -xzf "$RAIZ/teste-desktop/QuizBiblico-Linux-teste.tar.gz" -C "$T"
