@@ -38,9 +38,9 @@ SERVIDOR = "https://www.biblialivre.app.br/"
 ARC = "https://www.biblialivre.app.br/biblia-almeida-arc-1911/"
 EDICAO = "versão com atualização ortográfica e gramatical 11/2026"
 BAIXAR = [
-    "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizBiblico.apk",
-    "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-windows/QuizBiblico-Windows.zip",
-    "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-linux/QuizBiblico-Linux.tar.gz",
+    "https://github.com/RomuloCSR/quiz-biblico-celular-android-apk/releases/latest/download/QuizBiblico.apk",
+    "https://github.com/RomuloCSR/quiz-biblico-windows-app/releases/latest/download/QuizBiblico-Windows.zip",
+    "https://github.com/RomuloCSR/quiz-biblico-aplicativo-linux/releases/latest/download/QuizBiblico-Linux.tar.gz",
 ]
 
 
