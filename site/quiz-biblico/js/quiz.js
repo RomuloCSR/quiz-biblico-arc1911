@@ -21,9 +21,9 @@
   var ARC = "https://www.biblialivre.app.br/biblia-almeida-arc-1911/";
   var SITE = "https://www.biblialivre.app.br/quiz-biblico/";
   var BAIXAR = {
-    android: "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizBiblico.apk",
-    windows: "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-windows/QuizBiblico-Windows.zip",
-    linux: "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-linux/QuizBiblico-Linux.tar.gz"
+    android: "https://github.com/RomuloCSR/quiz-biblico-celular-android-apk/releases/latest/download/QuizBiblico.apk",
+    windows: "https://github.com/RomuloCSR/quiz-biblico-windows-app/releases/latest/download/QuizBiblico-Windows.zip",
+    linux: "https://github.com/RomuloCSR/quiz-biblico-aplicativo-linux/releases/latest/download/QuizBiblico-Linux.tar.gz"
   };
   var LIVRO = parseInt(document.body.getAttribute("data-livro") || "0", 10); /* 0 = não é página de livro */
   var PRE = LIVRO ? "../" : "";

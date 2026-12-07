@@ -1,6 +1,6 @@
 # Quiz Bíblico - Passatempo Bíblico
 
-## 📥 [BAIXAR O APLICATIVO PARA ANDROID (toque aqui)](https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizBiblico.apk)
+## 📥 [BAIXAR O APLICATIVO PARA ANDROID (toque aqui)](https://github.com/RomuloCSR/quiz-biblico-celular-android-apk/releases/latest/download/QuizBiblico.apk)
 
 **Gratuito · Sem anúncios · Funciona sem internet · Sempre a versão mais nova**
 
@@ -30,10 +30,10 @@
 **Indique para quem precisa:** dentro do app, toque em **Indicar o app**, ou envie este link pelo WhatsApp:
 
 ```
-https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizBiblico.apk
+https://github.com/RomuloCSR/quiz-biblico-celular-android-apk/releases/latest/download/QuizBiblico.apk
 ```
 
-## 💻 [BAIXAR PARA COMPUTADOR WINDOWS](https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-windows/QuizBiblico-Windows.zip)
+## 💻 [BAIXAR PARA COMPUTADOR WINDOWS](https://github.com/RomuloCSR/quiz-biblico-windows-app/releases/latest/download/QuizBiblico-Windows.zip)
 
 1. Clique com o botão direito em `QuizBiblico-Windows.zip` → **Extrair tudo** → **Extrair**.
 2. Abra a pasta **QuizBiblico** e dê **2 cliques** em **QuizBiblico.exe**.
@@ -41,7 +41,7 @@ https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest/download/QuizB
 
 Não precisa instalar. Funciona no Windows 11 ou no Windows 10 atualizado, sem internet.
 
-## 🐧 [BAIXAR PARA COMPUTADOR LINUX](https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/download/v1.0-linux/QuizBiblico-Linux.tar.gz)
+## 🐧 [BAIXAR PARA COMPUTADOR LINUX](https://github.com/RomuloCSR/quiz-biblico-aplicativo-linux/releases/latest/download/QuizBiblico-Linux.tar.gz)
 
 1. Clique com o botão direito em `QuizBiblico-Linux.tar.gz` → **Extrair aqui**.
 2. Abra a pasta **QuizBiblico** e dê **2 cliques** em **quiz-biblico** (se perguntar, **Executar**).
